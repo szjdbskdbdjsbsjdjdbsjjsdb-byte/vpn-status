@@ -11,9 +11,9 @@
   "push": true
  },
  "update": {
-  "version": 2,
-  "url": "https://example.com/test.apk",
-  "msg": "🚀 تم إصدار تحديث جديد! ✨ تحسينات في الأداء 🛠️ إصلاح بعض الأخطاء 📱 تجربة استخدام أفضل شكراً لاستخدامكم تطبيقنا ❤️",
+  "version": 0,
+  "url": "",
+  "msg": "",
   "force": false
  }
 }
