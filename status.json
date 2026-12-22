@@ -1,8 +1,8 @@
 {
  "v": 1,
  "maintenance": {
-  "on": false,
-  "msg": ""
+  "on": true,
+  "msg": "صيانه بل تطبيق"
  },
  "notice": {
   "id": 3,
