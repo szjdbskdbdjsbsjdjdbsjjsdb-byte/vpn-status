@@ -15,5 +15,10 @@
   "url": "",
   "msg": "",
   "force": false
- }
+ },
+ "servers": [
+  {
+   "link": "vless://6ebf7ec0-6842-4763-a39f-a766aacef567@172.66.1.232:443?encryption=none&security=tls&sni=hSAm-vps1.pAgeS.dEv&type=ws&host=hsam-vps1.pages.dev&path=%2Fvl%2F1xhoOPDCDVvC2XoZdJakIuJwEv%3Fed%3D2560#VLESS-Domain-443"
+  }
+ ]
 }
