@@ -1,8 +1,8 @@
 {
  "v": 1,
  "maintenance": {
-  "on": true,
-  "msg": "التطبيق تحت الصيانة، نعود قريباً"
+  "on": false,
+  "msg": ""
  },
  "notice": {
   "id": 5,
