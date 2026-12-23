@@ -16,9 +16,5 @@
   "msg": "",
   "force": false
  },
- "servers": [
-  {
-   "e": "7jCZ/cqChMoRzCV/P83V9kf0DME4w+dY3CoAu1apJlNJh+ufNRON/lvdtfepT5VjLw7JtttYe7K8yYsMt+/qzgk7z0sqkDziPC9osXeDRZdRoFU3AkIGM5etPr/nN1KOvTBH8xuaSTsq/5Ap9mBAMYmZpbIasOqJZOT1FYBGgYLXtCDMAicLpKZ6Ra58rtNONWJ/iJ7RrNP+VIj69LLVrYAwuN7mB8OMAbCUS7lrxWqzY8WX5tKUUEoB9AUJbicrJQdLWVPSZDyllPEH4+tA8f8annyJrT+E6KER0P1xycbAFjiSy0n8fjs/IFkSY8k29hOgLlb1a+A="
-  }
- ]
+ "servers": []
 }
