@@ -11,9 +11,9 @@
   "push": true
  },
  "update": {
-  "version": 2,
+  "version": 3,
   "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-service/releases/download/build-37-1/vpn-service-37.apk",
-  "msg": "تم تحسين جميع المشاكل",
+  "msg": "تحديث جديد",
   "force": true
  }
 }
