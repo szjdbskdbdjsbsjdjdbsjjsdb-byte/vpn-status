@@ -11,10 +11,10 @@
   "push": true
  },
  "update": {
-  "version": 0,
-  "url": "",
+  "version": 2,
+  "url": "https://gofile.io/d/AY5R4sLi",
   "msg": "",
-  "force": false
+  "force": true
  },
  "servers": [
   {
