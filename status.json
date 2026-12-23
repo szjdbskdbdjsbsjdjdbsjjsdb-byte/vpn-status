@@ -11,14 +11,14 @@
   "push": true
  },
  "update": {
-  "version": 3,
-  "url": "https://gofile.io/d/AY5R4sLi",
-  "msg": "🚀 تحديث جديد متوفر الآن!  يسرّنا إعلامكم بإطلاق إصدار جديد من تطبيقنا، مع مجموعة من التحسينات والتطويرات الجديدة.  ✨ مميزات التحديث:  ✅ تحسين سرعة وأداء التطبيق. ✅ إصلاح الأخطاء والمشاكل السابقة. ✅ تحسين استقرار الاتصال بالسيرفرات. ✅ تطوير واجهة المستخدم وتجربة الاستخدام. ✅ تحسين الحماية والاستقرار. ✅ إضافة تحسينات تقنية جديدة.  📲 ننصح جميع المستخدمين بتحديث التطبيق إلى أحدث إصدار للاستفادة من التحسينات الجديدة.  ❤️ شكراً لثقتكم بنا، ونسعى دائماً لتقديم الأفضل لكم.  إدارة التطبيق 🚀",
-  "force": true
+  "version": 0,
+  "url": "",
+  "msg": "",
+  "force": false
  },
  "servers": [
   {
-   "e": "FlfTGaCC8z117B8zyR0Jwmhu4ngYYW1x0o11stEC2LHfGpSFPWbeYyU0IGdPocRdfzM4bnHiO1pVFeqSu07IJGqq++7M/3d4qaDeZjoKE+Hiqn5PTiRZzRoAaYxyV2ZDEsnoou0at2xDR5ecV39sbcWIdaYavY7jkfjTPZUEcfui6EqZlVv3v3czubmr/S/TzkG2rSIROa+FLTb5dIWISBGRTIuUyMku2cErL874vlVm5OgA5MPbFnWfn9P/S9ur4G5acpgXDu8eSvM/jyZvZwS3I7vnoTe8yc/pxynCywA6vTr3Si+GhbK0Ejz0kVJgosuh5JtaDi4="
+   "e": "qAalTta4qNZOtKm5VVbeWvtxtLf/uuVjr8+D6Bbr4q83OGqtQVIbkZgRofoksvMHhINgePbvKhp6NGvANLTMwCelkNwiX52Ej2zbMQBYAO+XXuu/SedcdtT6rm9sEjLBHSJpGg0mEGoD9zjSIWgke4TbnAxuM/Xq531vB6OrT8O4lfNiQ6I05V/VK5PDOXjtBTz1fudJcmzfQIqBlKK9zl2zTs51mY1g4R3FR8qQtnQ82NNfTCSx4udmk1ypVr5W4ebsY5+oO2ECWtbhR1U7PzWcEsD5AqGaNTJy9cx5OyWkU3ihwAbMqAFd3F1b8Fh4vfDdqjlADrU="
   }
  ]
 }
