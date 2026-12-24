@@ -16,5 +16,9 @@
   "msg": "اصدار ال 3",
   "force": true
  },
- "servers": []
+ "servers": [
+  {
+   "e": "BZLJ/okfRJHZeYttPg3pQ+VQeMMVSd5szqupPThlszmBXRZrha7uMOc+B8uMOHrzhy/WWlSB6BUFATHkP14CVG+bR31X5aJnYhSMHffYkEQberUYsewodOQpuj/iPW6MW8bA/jDTJM+nKrtTBF/IWZwATHxonxByi4VfVutEU41bQlYoWgzdvfMnVlBibXdf2f/aM2B157kaJpF9y4byyKHf6+aSuk5E9hGW0L8pFznsUxP/w0KSXCmzfBTfitSHYUeebGkgj3ARq3j1vc7Z2BfPMWgyW24gp/WvZEY3tz+eKjxk4QGuT1w07EKxjqdYRrMy0+Qo+jFVJfx333U1oNEH1d+OkDJTvfaMQkpBcdHucuwyQtRc24wchU9WMRM6eDzInIKaIe1qWuwViJjJskSW5EiDBg9bh4Y61g=="
+  }
+ ]
 }
