@@ -16,5 +16,10 @@
   "msg": "اصدار ال 3",
   "force": true
  },
- "servers": []
+ "servers": [],
+ "lantern": {
+  "id": 1798098606342,
+  "on": true,
+  "text": "رمضان كريم"
+ }
 }
