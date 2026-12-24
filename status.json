@@ -18,12 +18,12 @@
  },
  "servers": [
   {
-   "e": "6tUUfg5jnf8cosg0WCyGgSMCHLcyAGxvu+XsvEDeJgPj9lzpq7B+9K6GXmbq3wkS0xoogoOUWrTrsR26B2glzQMpzBuO+KQKzPZe6DXTxkobTBX7SK1KGcg9aEM6CJmGcdvp4ZLmYtUGvfidgEAI7Vuz/OncndWj6KO+9a5nRAvQWU8CJb/GLj1ufgOgJW6ClCDIm9TpXTaIeiux4BT/vZMerJB4p+ZXn8VfdWqMMjmM0sMdEFei3aTGAQoftdovp2KIq5O/c4qKJOXY9vftfWz+Gv7ZMlNFc/w/ne1cFXh1XQ+oAOd52cUpRRk9c9dWyABQg59FWSUTFrWumY1EUcQfgrYaBbfqqgrEStO3E1gfGGzzZgs2BQgSCC4SjcZLEg=="
+   "e": "vWe5J0e+IbY/zHV/NyV5kuFDMC97GOTBe2mu59/Bz9CU6OQQx5l+bl76se85hkBQSehA4ETBcMIDTPsPhcThtggBP3+D/PBa5x11wRkVWZXRbgZC4MZ62QPU+5w++ci4/uuXityPylNjFnEXTgNWvOmYrCL6DNG2/FXyU8bRYCVNGyRqeMUBBKn7rBlDI5njJ5ReuftjC/l5tx1jX1rKQ/9i9xd1Tzv7mbjERSD8p/2BVxNk2i80Aj6XnZD/h8Bj+s+14rZH+2fhlMlRkopYAwgYlSySiqL6EOqcd7cpTu3kysG3IgbVMdeU/TsIdutTrZsTV+HBIrh1R5UqXvBSa4mIxBuM5pN8MgElzch2hQ1EZZRWCYhXt+z0b0ELD6jkgQ=="
   }
  ],
  "lantern": {
-  "id": 1798148551154,
-  "on": true,
-  "text": "تم تحسين جميع الخدمات"
+  "id": 0,
+  "on": false,
+  "text": ""
  }
 }
