@@ -18,12 +18,12 @@
  },
  "servers": [
   {
-   "e": "gJwMqWuiqAmFnIZq/omP50mxKwS24nD4XrVW+z+acPswh5GdNPE4Ag4sm6jA9I+ZFwUjEsrlo57ds/UfZIysvuxDX07boP4/vYxujWNxnIQ1MfGgLPD0ieayyOXUpHP3KBGY7dgg5LDLskguVHVi2WNHqgFA4H6ZrPjMcc+2ZJ0Gp8EawRjRT2lwa+DiiFVEy1jmMgJYvpF5rAVQVOLLx22zgMvPTiF6vre/uJUPPfhXPVK42WBTqWdnr6PYkTcJK9V+6oZ0kUhGXwqLdU8boogfuVIzxn7gNMMm1TJgtfaLFFxw8EALH4iDaC0EN1Xhl6efJ95cDIAhVUK/dDfbzaoCmg22cqJboQqRoT6xxYfk1VdG87xcw++o/rm8elYnfA=="
+   "e": "a5ji35rtbBucHBqA4K0cG0N0eDkPJb8TarFXqYukqKo5Dqry2aLeP2sZ8viw0cpA2iRNm59+aDYdsFIMexXrTwYmJ47sqYPfNk9s5LDSNkpwYAYeE3WtMvwSMM6LQIBQu8fHAKs//fMHCLDJZ6oSfLGV6P/viX9Er6osmb1Y+0gTdYccXPWuqForzcbqS5aA53SiO0S1/fu7AscPUIA8xE9fV3Dsd5DXaWVaM6ZmMErzFlb7hBsA79wIEo9/Q6mAFO3ayicBxmRghxn0w+gVGqWdEbnWdU/2f3TMDlaAq2zNo2GpsJLygE+hLi/6RZyLfg3IdLzPe0NQBc9LwEB2Nh0U/aaVVRh89CezI15LxA8PHvWrFvP2M4ZbrRGybwrvew=="
   }
  ],
  "lantern": {
-  "id": 1798148397033,
-  "on": true,
-  "text": "سلام عليكم"
+  "id": 0,
+  "on": false,
+  "text": ""
  }
 }
