@@ -18,8 +18,8 @@
  },
  "servers": [],
  "lantern": {
-  "id": 1798098617571,
-  "on": true,
-  "text": "رمضان كريم"
+  "id": 0,
+  "on": false,
+  "text": ""
  }
 }
