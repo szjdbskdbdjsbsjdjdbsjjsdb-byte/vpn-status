@@ -16,7 +16,11 @@
   "msg": "تحديث جديد الأن......",
   "force": true
  },
- "servers": [],
+ "servers": [
+  {
+   "e": "2Yjp72u3ylIq373DnuprSXLkzPesD7nlvfIE9sN4Xq+sBTfgQZSyGDqYHPy6AIvRS8Qsd9z8tabDv9oKKunXslWiAMzz/3a5ogPf5vJZ/Q7AY+BHGP+Gy0dJQZ81Z1RtT1t6ZbCXshFBOlGV9aduHvPyMnrSzVNce+qLNEWEzuq3GSB/yC5x1SkH4gYrtqJGHRKmtkm3QvAjIIH5jsb8ktpNOizuytLVIWsGpLozErx9v6aIG6vYkrMg9l5oOi8ocqmtH3ZRPD6G/4nCuT3iWWh2+kaZAH9QDJ9Wo1zDt1CXOLugurX+dgJxGxjlQu8pe6mSy1jaTLvD6AA4wfOreVXmfM6HRgc/SK/0l+H+BRkIOIyL3WPe2SLrWI1BZd+2AQ=="
+  }
+ ],
  "lantern": {
   "id": 0,
   "on": false,
