@@ -11,14 +11,14 @@
   "push": true
  },
  "update": {
-  "version": 12,
-  "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v12/VPN-service.apk",
-  "msg": "تحديث جديد الأن: تم حذف طلب كود تفعيل فقط هاذه الجديد 🆕",
-  "force": true
+  "version": 0,
+  "url": "",
+  "msg": "",
+  "force": false
  },
  "servers": [
   {
-   "e": "8nD8Rf6hJzzVJmkAYXj/VHwdi/K5NL/EZxPnxtht2rf/SZY3icdDvWNHVUFhCuFHaTlQwrMEvMchke/vy+TNbHV03z+jwHnektkqg0oOOiesNua7URmdCNGYVVwf0Onr90nPQLmArVtUnwR4MQVtZmeEvxQYYQev6y71rkX7wjnBp15qR78lxXQLIxI7w5IHEmTaajSSos5oPjkJjb55P7WcIrudP9L2rjhmTjPJfTG7Pa1qVOa87I0vRiP4b+hFLeioEFmNp3poWM1HuiAjTeo9Us7cYgcU5yPq6Hm1hvPhQqJWUPcRWeGDWVScmoL1GBid+A2pln4l1gpD+6r6DRcUEFvQH/sDT3kgJCGjfRkX0j1o1Ytb+26kIgPUCGObpQ=="
+   "e": "l+sn0j8Grawv0Hl8K9bRn3wmPKwDoAG8H/TCNmFse980ZDw+J9jmHCVzCyKlC4dgQpzHAPLNwIYWJRhp6/NijLILIrjYQjNZAcCibQwo7DuYT6qPDRi1woVCK2LFhNsAWUvh6z1ltduP98Otb6Xh9Io7BsG1dRF+5alPcDIWxWnv6I5+TQyYp/DI8tZ4XHEA0aJ/hwkJw+pAY6wpjWlbppVRTsJZWEAYuDO3zshIYk5izOlh5rv5AlXKXfgpmQ/65H+0cr8SF4Lq/oowjMX0z4ZOC0XlVhOOrUwUAfsLlWX2woOllVUf21JOJ3cygZ8/7HOb3EYAT1i5jlM+8dc4Y3CuX2k+e/FgE1e6kHr/iXv8nDLirHVV2Qq/nnEcw4NBxw=="
   }
  ],
  "lantern": {
