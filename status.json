@@ -18,15 +18,15 @@
  },
  "servers": [
   {
-   "e": "7yVi/G7cj979+Rpt+AE+83YrccCMJ3fDPgTy42FZdyYS6bnzsW2SGqyfo4duQBnhF3W7skL3IkS7YC5U72afwyaeE5GxAGqfF2vnkxjO4QSD3o6JSb52wxYNOFC+bw5zILy6PG2W29ciIt3GVGDpWDRo80+a+FdBkYdDqRxRpKK9Zhx/sTXQs+1JNIXvSqfAVmc9sd9er5RruHuu8r6qKsdTyBOphBRFXZVyMxZpyfJx8ks+GALQkLcgCIx5t2hMQ2Nf99Kt5TZRjOhCBvSAxt4+UuvP2hBA94rl5fp3iZIv3oAbh55Y35HJ/ya5Ez5MDJRoZETREJdGc1ZGJErfRWWKpvhqVYQRv5e+/8VnUpb2/4fS4LCFNk+40Hs+O+IXxg=="
+   "e": "Fhyvxt/wZeJTFzgDziKcpe9D8EtomJavArGmC7obcD/C8z+OR2gCkDZVkG2RcSh+Lw9CWVK1O7PHLRz0WKHY8/RZGLkOKA0Sbtv09i93SjbXBHYXr9qPZDXTIWqmv8wQa0uiiEk5W9vq82N4pNys/vyBeBswbohKRwl57futCNbj+1UVRHh69fWLG6D0Z3Z97oxvtVQdIpaJ27JuUm8gyB58ZFq6A7dgju71bX8AC/nLQBbfWcwXuPlCn/qV5FoKS9Zt3CdsLfrw8N5SKD7elu91izsjk5oLAQzLwOCeI2qtPTCNRSkhEpErdmOz4oOn+uZIdt/SDjBKFWlojLk/nQ0BcOi+Cwkxi+iXqU9Fp39A276xTOvQHikjcm/q7LIyig=="
   },
   {
-   "e": "vyt0dgsYDCNaHGeH15ni33+nMfgez67fqOcrhQMfiCFj9+FUtJGvzfWwXTqu+sHNL6+HiBGpzxpWV5g9fXhoFCB7FTK43U+arvDq945ki5QCL5Awovt8YKGRIT7fcgE8snM9/HcDyEjj0eW+AeCp+J3fhghKMZ55oRprkWI5Ou/gt3vZSLUsbvMvVvB8Caz3hsl9Xb4HlY0vG9WsulN9qJrabkzPf74JfKuZWfb7XZzhVmIljLP+2fHacK1XEiWgHWdglOv/0DljNckt29Zvz9b/GzPc9G0KDGseVqRuPjdPJ2rEL6F/XZ32Vpsiixqqv23fLcHNYwva+za1zOxXocFLK78IknMZxNEUZksbHwFpaE54rJ1tavktG7tlfG5GTdVi5CQm/xm+PjblC6A+c833cjjeNtkv06BmI38HQJvJy9PgzNnR5wXktci4pwoTSZlqYhVQNnD5nFu/yffIj5a4TvwKYc18O6tcleUkvXPFmcLNxyr4t5kpu7Vq73JHYSPX1Pcf3iGlUPSixSU6OrWSCAfCrDU="
+   "e": "LKFHQpgrD2RiDae2MPi3Xks5vCNUHAV7eBBDB+qTR7dee2YUHMULmasiPfxaVooOqmSvRj9ZrolZuFnoyTGkUjmA4Abug74bBLGQ1p3dGuzZnJGs5+vJ5f/lOmmUAGhB632AaW9VmfZtcfILaEiBbrxozI+E2Tae4nBG325esWbhVg0mTaEdTr5b6KrLMe2KHz7FlaXgSjcvPu8Di5cMDGuCsmcNg6LyIs63byjktpt24zEwRW/NJUr6QmqXWy95ox4PQ6h3MQYrYTGBfe19QVeY4Ut9fJWNgacz/8a3vqq5N7ahJ3KzuRsaCrEM5emhE/GW8tip3llmzO2y392F/wvdIBZUSKw72JbM4f871pxJ7Ces9gDZdg2F1JOFLQZZLXgFV7fyGqVEqJ6Mqb4g7BG+fwGitWUtZXixX0uQC8MrjeebiASb4KSV7iG/SAStmB+6rFWnReRb04ntnShMqPt7tP7TYfdre6cYke0GWISItCyk3biadfGWePT4HB/SM4gZ1DsmOi5K8ZrZr8jQsIC9Qt3BwQk="
   }
  ],
  "lantern": {
-  "id": 0,
-  "on": false,
-  "text": ""
+  "id": 1798220078510,
+  "on": true,
+  "text": "سيرفراتنا تعمل بشكل عام"
  }
 }
