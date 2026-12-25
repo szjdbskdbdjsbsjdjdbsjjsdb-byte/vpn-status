@@ -6,9 +6,9 @@
  },
  "notice": {
   "id": 8,
-  "title": "فريق الدعم",
-  "msg": "✅ تم تحديث التطبيق   تم حل جميع المشاكل وتصحيح الأخطاء. التطبيق الآن يعمل بشكل أفضل. شكراً لثقتكم بنا ❤️",
-  "push": true
+  "title": "",
+  "msg": "",
+  "push": false
  },
  "update": {
   "version": 11,
@@ -18,7 +18,7 @@
  },
  "servers": [
   {
-   "e": "9BRxjOflztur50QZMcw09s8uQN4iD2cv9V3Zs18cY32sk+N1xi5FiU3pQ2v2wtfjVz9mW7ZO9GlFScL8L1JQc80AscBrrnzojbIiAZ6nFvAvSX9uwbeAYuHN+AzgjVWxJojpjaarH7quMEoYBK4OwXwuCRQISZmJztdKqq4V8BufoyWeqXbnZT9jLuwH5qLtZ94hARg/bly93fkht5e3bW/OdlWAteuMN+erZFoSki2Bcs/5mEyVX6JHDw7vbd32phmkSB20kS/7JpGPj065T9N42ou1opkhmQlHobbKyFwCmEBhsYUSS5iYOPYAWGTOcmqg6rR+BVmC5+gJ2wfYzTN5vUocL8ESb4C7LezW134xtg2zJBHQGUevMDbS/cduKg=="
+   "e": "BPgJ5p7mzKXDovI1+J/nBOYZAAM9EVHL9kNlmNabXBSLDaBJxzhy1lN3gWf43cV8rG1IEaX1AeiJwtOWHu7iJQsdLvA+WrgaSCZdVpIOTuMuuc7Utoge+Jp3gayIPG50TxvlGeZCY3mVpfzCN3B+wnpBJWKPJvA3q0nHjbrTOq5mJswq5gIghNTTO80XK4qCgI/zxzQUXp77sTuRDdDlmMOGDGWrbsRBSAlOZjZ36/vdlggkg7IcprGSonpoZjDt8ENG7Z40/B3HQbvMd66TUFUD5vuucoOKoyyVNAA35DN1jqqRBZeSCssLqVWvMkhHRIVhw6BdV4okKj8zDtIEqIH+7uBNTbevu98l6N8ZRtn5Xx65ShtZTTvvIacwZfOlPg=="
   }
  ],
  "lantern": {
