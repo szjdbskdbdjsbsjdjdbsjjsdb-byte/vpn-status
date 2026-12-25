@@ -5,10 +5,10 @@
   "msg": ""
  },
  "notice": {
-  "id": 8,
-  "title": "",
-  "msg": "",
-  "push": false
+  "id": 9,
+  "title": "الدعم الفني",
+  "msg": "🐶",
+  "push": true
  },
  "update": {
   "version": 11,
@@ -18,7 +18,7 @@
  },
  "servers": [
   {
-   "e": "BPgJ5p7mzKXDovI1+J/nBOYZAAM9EVHL9kNlmNabXBSLDaBJxzhy1lN3gWf43cV8rG1IEaX1AeiJwtOWHu7iJQsdLvA+WrgaSCZdVpIOTuMuuc7Utoge+Jp3gayIPG50TxvlGeZCY3mVpfzCN3B+wnpBJWKPJvA3q0nHjbrTOq5mJswq5gIghNTTO80XK4qCgI/zxzQUXp77sTuRDdDlmMOGDGWrbsRBSAlOZjZ36/vdlggkg7IcprGSonpoZjDt8ENG7Z40/B3HQbvMd66TUFUD5vuucoOKoyyVNAA35DN1jqqRBZeSCssLqVWvMkhHRIVhw6BdV4okKj8zDtIEqIH+7uBNTbevu98l6N8ZRtn5Xx65ShtZTTvvIacwZfOlPg=="
+   "e": "1OmhOjPqW1hReOlyKIUOp1lyw3GTDYiUJuvF9hvURGoh6dJzQHsa+rCzTBa5wGGG/bW4hUEWg6Owfe9NyyVWFkyMmujlBRKvSFm8tr8MhpYdhEn43Rnapz40fYVjXKAncUPPHhBt5FwjSQZUtciyxYytwaU2znZ77JQu8kQDSRchN0e9spvCysw9Da+rztvABuEMa3/k2cItC77HXSS6R3jBLlKjJunSNduwSkWftyPhmURSNbZgHYnfbZy9yFMQnYirBJMCozs18MULaYEWEpA47g2cmJOqIwbwR4rRc1fEVoT7nTt+edVvfP5KdcVWrwXKh5Sm0Ey9CnqwFBzMDOh73RDFA8blZf4ktlZL9hp+6m5Js4OIpAxXAH+dVS0W4w=="
   }
  ],
  "lantern": {
