@@ -6,9 +6,9 @@
  },
  "notice": {
   "id": 10,
-  "title": "فريق الدعم 🔇🟢🔴",
-  "msg": "تم حل جميع المشاكل",
-  "push": true
+  "title": "",
+  "msg": "",
+  "push": false
  },
  "update": {
   "version": 11,
@@ -18,7 +18,7 @@
  },
  "servers": [
   {
-   "e": "HUP/0v0dhSFSAIx9C0N0gXSXCyyABXbwU8/Usnj+ejW3JQqqvPYnZenrJ3AMFHgdUkkNLlO7XfYVrhtnXh1l9936ijMF4oz5FyQ9Anw6EyCpnAxi2qIv93pq4vOsKfs22nzcp+VsN9JzO88u8Y37O1otanGRx1hkk279oMZ0z3At/8wrzFctC7egPuTH0yeYe+sFYDMkvDWXBXy4by/8xRIS+SbuDw9Q7o7iUO/XKNWOvNshWv4+ij85GrUPBsnj700RBIRXNRC+ckz8rMUW02ZSaw/SdEHh1OXMrOC6PuSLxFIlQ405lQFBYlgVCmTMFp9fZ78iOvHHQDAMwNx9I7E3fkYjH8sHnZWVpUwf8b5uQ8IrxypIvtWAO/DdzqGPng=="
+   "e": "CslwfgNhCj+kVNF18+MJfl7XH3oGzlwSkHEyOfbZuf2VXm3OnqL2jZITXT8KxiShzUMp3iB7edHo31SzJJI31LJ/FTZoqMySJHv/G/G1QLJWqdu9qShZR2daWa/pLxuekmj/A4hBMN83bGjAPZkfXTex934zCOQQym+E9fH+83yKTZ0UwNNrHPZQEEnTZH+cJnvxnpzXmWeUPws555bIbFrbqIa4idar3HhtPgO3kwvRvwH+/q+kZF6PVw0y/AxAAsccS4ZG+rTDfBBPr+SbYA9tt8FnFajJQMwWTQBHRsMyKYZlQFhXhI0C7qR0ckNqnxp7Ty+xRfkWCl9V45O01s/OjFzLLBd4PSxBt6lbtZ02TNxbjiOn9eWLlvXNJY93Fw=="
   }
  ],
  "lantern": {
