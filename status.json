@@ -13,12 +13,12 @@
  "update": {
   "version": 12,
   "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v15/VPN-service.apk",
-  "msg": "تحديث جديد الأن..",
+  "msg": "تحديث جديد الأن...",
   "force": true
  },
  "servers": [
   {
-   "e": "kvHDD2EzR5wJ1/BnrxN9oFXW4VdaUlqAGbzQKMsvuiH/hXoW5FkLU6ZGpxIlazQe9E6rDU0tqouqJNruPhSifTDCk6m0q+8FYD3MrEhZD9HjvQxNTXnziHzWr2WjwgBCEU+zbFVWOfzOz4gmc9pQJh1SD1Hy9kt+3DXCEy6vms6UXHiDDftFC0DrlGZk3M7C3x08yxX4d914ZP6t0VccFL73EGkb+pyNJ4JjREEh/cj4ARIkk4Cmm4F+KKwz7AuVs4RHdXlaZO7KUi9ZYfhjbzoj2tcCBxj4pS75h3L7zZhzXhWlHTF0HMatmqwuYcREYNZQT2qyiE9OQuJT2y2pbI+4ZHLUmHd0OLYkNp7SzG7nZO2065xtvaB1GtVcmHdHb4nv9mO1DQ=="
+   "e": "kpn65413wgrmn6dt/yxC2c6FPNQfNPvyiWV6tIHm1yNmgl5yPPYOU8rHhYO9HmHU8doSipsNnRpb5vXLGkCD+Ja+aanX9ZraELDDucdUplXf2NRueit3JjMAv3RLkeORtCaA8l8xoiNYlLkFhcQpNvADnXz+j1EpGib1czuYtJWkyhhJ3dYUcA1MZAActzc8R0JsB1lN2ifmAtsoZDo6tYmuzu3PmsFCSSkSFyOLvcVBwhzB8mmohM3vwRuYiG8VpGDCkYlwWzggWHCnWf9+HdNjvBajsD9jPituph4rRYo/1sifG7aOmayhzmu+ntBoU2tlLfxyz7zA0DJHWtjPsELVjFEbDX3VE6ls0My6uPxEdpV7A6JDTl+88MqH/QuHt8iKrDwMeg=="
   }
  ],
  "lantern": {
