@@ -11,17 +11,17 @@
   "push": false
  },
  "update": {
-  "version": 17,
-  "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v17/VPN-service.apk",
+  "version": 0,
+  "url": "",
   "msg": "",
-  "force": true
+  "force": false
  },
  "servers": [
   {
-   "e": "1jB2gLD5dQbzUWjZrL4VvcDnVDj+n6d1NJ2BQ+3/nbEbU1BWF83lja5/SXeTN/k5GsHgbtXUpHP0X/yQmC9Oy12VaVaOC9Bwajg9QSksblRjYiURoV5iWEN6IUS/IXHA4TAHAPAFaNQkjMftY0q+QdixdHBLbEN0GQqTf5GROzNofbiHSCkT+FTDF/AQuqoY1rFqv18qhI3zZ3Hj1nod3zHZLIoEFs9osfhLRQoS3lCLFu8GJ1aS2QnAu+13PTv4dycEvnhLXE5B/V/Tnlgti2w7eyOStOrVirkbLMjxmko+ND1q4Z/6a4JKTfqVSGL8dY6cMhiKafz0yqf40QBgz8uMLUQAZb7+8ssxTs1LlDWMoI3G4/1kHk7nlJb0SPedO/9nOT7ypg=="
+   "e": "ipm8Vh0PeET0iJ8h2zOILV8Wk7ebmWG/TNgiLwDeT7jabugR10udFZQoWV3EelnwIJjiNgITDnbVjST23XXcPC+Db2fI1NeOmMa/EcJ1qFedxQPjPDeOoQpMvPjoXTv+eOOX3QzxcZPtGLy/IaSQoiCGCg4aD9m79zWBFwaBtNFyVl5y8WAKPLJaimrXWxXGy71ksuC9HQTcobc5t+pH8ui42SxldMOuiQTA53+BbhwjQZWDq8V3QQlfBysmBY1XlEbgkV5L6GLhxcCTOvI84RvxaHFCEb4zO/PsudGIKdDhAM3WLdu3l3zlBX11kMxFdIS1um56dI7roZiW8I8uBsj55UkrjNHKFBixr6A6OKnw9OO/91f03cQtNaU8btWMJrWWbrXxYw=="
   },
   {
-   "e": "mRLuZwIxx3KuR/t7KIVEpzzcfcc5Mg7OAS2IcJs/i3ikEltx/5aBYSdN8fj8lGdo1fzLQb6nWCZp9q2k2tcADYq8Sn2zgSMzSGp2ZfOgNYu/UPSpVyBF/0ypk8ePRUYlFQkafZ5/HMSrycuWQBOB/HRzSNR9Ny+60Sd1yY2zRU1YUUGNegbhwH/YgvOcCCYP06mJEPrLg43au4QY07/xUMIlguYtkz+fTdmVHKvt8dhxxRRaH9mjBvKs3I/zJwL/iC2cwlA6VhMZHAwyjwyhQ5a1TnKpKom5kUbzln+KHZOg+OKHf1g96YfYC0ap6oQOmO7vaAomc59IH98Yl5MfTWrOcBkR3BnJh8B31DJyRTJLhzQXzB7cbRrt0h4qLrH0CoIeF/bHNJ0AfX98XPoUlkSnPXDHh4gosL7CzANx6CVa+Myu4E+35Bc41nzajGSqyY+UBR+ouggnWG5Q1ujwXWKCYpZI1pS+f0YPmUYyokZm5yRIZ2opbtuldvAUnW4PmGERPd/9yzcG31ruYkN7dbwB3VbHAxgqRtA/wHGNSsbe4MpRo6DP4pOtYPD/HY0AHmdwCicu3SjVN4XKYyPBbwZ9iMHsOPiZNO0w4+7WcGEQfcuf4VDZMjgdIrdxiJv+CHC1PEu+99YAeLAEsvJGmTS8B+p2DEtATMhTwUVTl1uk+MiJG8fmjhjuHRllJVIs+9CH8ymFaIw3Zic7za0LDWFW8TNF4T6g+SLp7sf/9QK7RoJivSCQkf+nvl/pO1u56l+7QI1y3BvtW2Hh8AG8uEGKN8YbyQ4Z9XZ5RJc7mhUriyvRLEtlLclulaUX2VXag4g="
+   "e": "rjTlLM4wfxHrW/fE2oyEdjIOto5GKuqHpHnhGWCdtogM/acZnUyMkBnepyL2UW6WIVobWJUra1z3vKxo4da9QJjlcqpBiWgMDRPCE0qVBN8w7hjqykAnq86vumsMB4IRG3C22s9CGiGWse58aTSh+dxV1J7ra867yPyPlnq0k0vY7r50tpBy+Tjx1K0tGxEpCnW/FeYGsfuU+96X7ZTH+/PMQL4rbxXy//tAL0129i4eJ4SmEucIRdM2cgHZn/M+OoIAY5sHqOPHhc7RfVzxvcSCYpvj9Pur2KyhIAt30NeAdjaXd9e6PB7Uv3qDLVOjkZ1EpPEXtrMcVViJVClFuK1NXhD5a/FffDGFzc9sesTdZp3G6VMWAGh7srWg965GuywhUAszr1Si8xxMz+huNgsYMFKU7QJT2aNy7mbLLjw6XaeQEwZIgwLMW34riCYdSnpIfJPhaFK/9twzCFzp/fY5b1clYpP+FnebI8uWsZL90e2OUx+hN3d7iAZo+3ilHlXHCVF6OKrymiAqPpLVNQjcsqsuF2Y7t5NrGCZ+S6tTQ+BYxqmwLZet8LHgkmOsRFfFTz0qMnnqJfpzpCuYbItQw1mRhifofQUyTIpslPT9cZ2usFIjdcB1KO//kupy2c9zPuq1mDafaksr/L1XjpFOsKnm6kRm1Rt3MfgfF12Yw3pxyJl/UGxCpU1ollJoP146J2jhmrjQ+03iMjVmeOKTyM2AQRA+U6VHbPJ2ZVuEGviTbNiqGFMmslgngymV6y4dnsZ09VLeujU0oOwsLgCUCwynpBeiLuUyn/o9wNcFDqoZNVIi8bZdkRhns9h0hjs="
   }
  ],
  "lantern": {
