@@ -11,14 +11,14 @@
   "push": false
  },
  "update": {
-  "version": 19,
+  "version": 18,
   "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v18/VPN-service-v17.apk",
   "msg": "",
   "force": true
  },
  "servers": [
   {
-   "e": "O1DtFItLRjz39IUufL2nO7TS9zhKS2hjhjRk7v32HiBBTjNVyzV93pPL/UxIKr6arMaV/XEARPy/KtvDTBn8ybDDOsHQXXx7OI2T/TC66syIe2lK2rJRLSVmJSuLIPRK8X5XqNXU+kx0tOsqHninIjJ+8tMzqcmc3QzFrQZTZjr90LUDgi15dPZkQtA3SjDlmQi54g7VAOoh2WNhIAq5XRRXwumCoutwGOd4kuBjjmGaI6MeNSTaGElvOl3C8n49uDbuEg4XxIvChn6pqzULsvNkaRXFVzPPErKKmay/EXSWe4Iy7Ix5hsl/fmvwAbtbEyKDi5rGfn5edqksuFwwuZZxUjZimFNkEubkwajGuB4c0EPP/Am1bBCyTcHXnFjaOAglzZHggg=="
+   "e": "vmqX7YCK8YUy/kiSdnN9XfKJJUqOBpuQmnc/2QZxQnJISbPa2c+GTQBD4CQl6YtS6XMzb2C6c9aIx7BJ49zUHdb3F/hnC30lJ+acDnE6U6x5iQ/nwt3SLaXyxVj5OWYBo/XmdmlroSEUr3qFSGvP4M0BI0WQq1MwN83+jT2k5m5Be55cGVmj8Lf9CxsBs8c3htsQ2O13bQqEGEe9J1wHBrhHv1peEOnUHtrIGELz6GXworfro+bFiPKNhjqZOCP+9D2wbJH7SAvI53N7SJ5j5Ju5DUOY2nBOmwYbACxn6hVxb8v8l5qZsuUn5RLQnhYq69qayWKZ55JmhrHkFuuZLY7WAYSIbBEPfitrZ5vQYu6gDJJ3yJzK7VenXGQzkH3M2Tg93gsJ0g=="
   }
  ],
  "lantern": {
