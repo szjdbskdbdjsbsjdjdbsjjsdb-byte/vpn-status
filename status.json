@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "ZGpKI9ZZ3iu0rAj5Q64jBk86w74BBQNoiALUKyv7fYuxsb09ZeIib7ol4Hbs72MJiE6NCqNQOU+QWrXeZR5kE02w+wz214vqIu2AwJ7gHrnHF5jxx9ay9pfMGT+0uepdbxchzM11Z3z5xnKHg12SvEiSBC825SmPOOZiv+2fvUT9v+nDTGuYWy7LxHBTikjfWlZ6Stcs+P9YzWH6/Miio1mYurertKcSWYImRpIHEKYFlG7iYpV9UqEzuxhOLJJO4XKCODQszypsYU53+O5rtCb3bED2LdrVuVGospyjRhMHK/fcKpS+4cU/Jdh67fSAh2EEX8+Xj9DPNK5/CofMFl1C2fWzWj9ZvsFH+B5OBvohAPCS/GgnRwbteknA7OmiusmWwI7FMe8lCyeLsgX1ONZa9NzFDlc6/gN015Trzrg7ajmeAsqQBzJmhPfNtYbGUt2H4itp50qXKNYtIF0yQNNbNw=="
+   "e": "F6Guv72d97Na/XGWabmq766VsI5RjXvv2CYgU3kFuuVHJZYMNjNL1/CnjqGDGo3QPcQ060LwdzD6T1Iue2uZM6Pn7JWTNVbNpVUDIZ1LXiMntFDwIkiG3LSh/ks/FUo7E50fA4/tvXrJbifWzKG2dZor+I6e8RGyiOxPjdQutv+KSpFVproRcNX3egIzEUWms4hZT2u4oR6bheC1q0PV6QOFQoby8uZdVhNSId0PE6AFK6tExXPzLS1g3JSKyo62yYv1K8HjldlOKPZJZC8pGN04GXc7RfUr8RiIdtmzLBXYoPsq+s2Ght3UX/C03aS8wAlC2usAeFd3PsVshqyecU7daKKO7ukz2X8BpwEYaTm6Sco8Nnj4ppexdOgK09K1DpIeWU60/aPgD0o/cWAnubpS+NiwXUZRyTKrh0WlY/uPBbbe7AOXpHnilmJl2SkDEWM3cvFm2dsf/j5uoW1UZJxwWQ=="
   },
   {
-   "e": "xn6CGdP+VGdA5+qQWDEbZtqD5ooBS1O/sAZQxZU6giO2f2Iaen/BaONS8yAwFtk5z8MwUeWTvbjcUOekjJgLsy9siSywkKPUPICMi+GsrwrGWLWRuHOtbt3sSBTLBhxuIpMb/d6Bo72XsPYNtwc0t1jejyDIa3QFDmCiW3QWZ0/StN4xQhzphKlFZY6OT0y3vM7JkCN6WXAc9bgilbvH+5CjBMCa7VJyr855QgHRzEO/v4tHtcscrLmzu4XaMXlGVsc4eF6rUBljn7cKxI2kDMpgJM0YyWnX8uxErGhy4+C2PN34BD/J8gVTkfPFPXyNGkyy4oxyUGg8f+lNDntXQQQeDvXqPYZjIHLmnjzjla242zh53pZulWhQuIpxnO8LNd27853VnDy93lpQtY/aFbjof3dDqo6aLspeQ5bQesk9BmU="
+   "e": "zvm7RG34C1bgIyTHE8yQwVzw6M7uABXJn4gF8hZg8Ya1yPXxbsGNy9ZX2dpw14OTFoWmmVMR9w535R8nhPtzRluCbktERzly6kuFa0j77bPY2b0CBqsvwgPZ2qAupxfkJw0KWmUrKzUCNE8gASnkxRQWwTSOUqvmHvNcVgfHSEcBPCj/3eo6R8AUZE39qUd5mp+06SLcuatzlaMx2YU0yLwL6bEoysEDS6mfw2N+nHB0nv61ZLKCyHSIPxqXPKdZfzP+9eY09tQ8EhVL5ND5dMLQgTfmHMHgP6pGjuhz9tEsHxRkoHbzMWXWvIHUpEYrZGmSY7HXMUpS/npU9rNuYPfJQzvMBmVcIG9+cxvmnLxOJ+Vycq6B19ATC+YUwm03qojWF3nHui7Wzh6/Gm2mvUzmDadGyfjdrpMcyiByzWBilsg="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": "",
+  "css": ".hero::before{display:none}",
   "texts": []
  },
  "custom": [
