@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "+dhCWtj+aFPD9tEU6ORLKXPaYVsOD0RMg9DayIsb3pgD52T/EGd5aA4+Up9qoTroru8K6q1O7Owy6O3OwtulvK2l6sR0pVUmyxvqgateaBiTuJFjIq57nkpRZFF7f4Et7jtFIzk78tN+E4d4tOUcKoOWiqKdbxnl9wvnQmtuHc6alp/mtgBCrHfQ4M27v37EpunLnUFanB7Gtdf7FS78F6bv8aDUUYwYt68xENtbssPv/NBdwiUp7aN8Ix2s25ZOCjieAsYzRYA4qhdIJqsfpUzc7XzX7yNZWsErhp32dagnCmCQ/0BxGbiEJEFYVGFVJ76Xiqfy3PYJ7Me8fS8s9V2fceROe4ehraFBeRrMUFp5zakMD8S6ldBp5BJJfIjYoXGraAqfLbn6qEcV4sSNA9htR/tnt0ONiDjXepixiIw7cs0r5cJnmwnM66LC0XvHfVNqBnjgm+998do/I3cJ3Nd3uQ=="
+   "e": "zgvsj/37OHWe1p3MJmSi52xC8hTK9hV1YQOb0aB6Xi7J8Byz0FYLOV0AIA/WbGhY/fwgNShle+Xi3nqBuyQe0pRBJe3ZNPNIEAB8TcAnZplA7t4R7qS87en1Lyeq1qn5RP1HfMrXo7WxvMhjirCE5atKjJ2acwB/H3FDCKZSFjYOs1IoOqtyEsOksaWlHm69a1aGmMn5cM2Lhgpk/YsFE2TSg68zWgY1RQ/79kaQ6JZ20VIMfxiqidBM6luZiHO0eJMfvFgvyNjtErzcD3F8uEcr9Q2h3J5ndRBVnO66UrgoW75xD7FvuhEACHAPTvTQv7tu2mC0zxFgKfbQfRieieUgdkAXcyFkEqJ/29cHyQVnt7G0RqBHXgF0AlCYj6c7SVuZRvTUheFkVFAQLDyUVjYDisgSMUWdPGWnpQZ6qcoKUGs+Q7hs4Kaxmo9z5Qr2H4eZ/XAhW/r/tLJI4JhGXz0blQ=="
   },
   {
-   "e": "r3KztsdGToNsFKsUS5HS7y2oclrVybLS+uBlp3PpX6xlScqmDYmMwvTVkn1FjsSeGftZpWu+J2Qn+HoXy+BK/bVxCgKIedxUELcV86wdKyhRZcc3+tIWU0mcwUNKfnOVqT+WtM9lBEsrTO8xl49fhdG4EaDhtwyslRxXDniYzpDYk0XkVdhm4N45b0Q8HEbraYG6YEP8wWHq00WzOYyQwp2vY/+VaFNgjiTjRFjuRynKpaQ305YE0sXU+cMNkuWvCQTPqtF+8wa4pWjVjqKSSFrdvGkpk3T3s4MDQpG1O27RxUXXVah/a+7GVHrrxwgmUDXGqi4cScEVeANlHnRGUqBVOajDg7woo0nYYIqAlvAURTqkpJ7mF+OCGPVZ+9l5e32APls0tG26A5RpDreNdFg8R6z+pH+4IruKHjbq7otxIjE="
+   "e": "QVMUGWWKNOWlO6QbizA8oLTv0Cdpr8aDrTwmhMQjYNM7pg9PdwuuPj9lMaj6DL4firAz/hl2bamiXaPww8MMxnIxKrpGSFVP2snMtz/UoYr+1Vm19cyausWmn9IPh4H9ZyYt9VPaQGMg+2VuTVlVFmncO3RCWvJfh8BFTGlHwZEQB0qxnV34Sp7LAjw8++8J9GSn8k0SMY1DJzkBJOFNkEux5zijdKu5kx91SFoJ6dlsISdbejZXvRBzkTwbeefx2hMv2KtJSlx/g83BnpQ0HgIXQ/rBssl1n8J3MK4mz3DutT5QURVDhdEZTlnwl2/ISO+yqxR3qcbUg9cNwspJe/j5aLT6fWTLwoGHxOerbCmXprXlSaZrCA5cOcnYltsmnmk4XjuLvnvcCIUsBiNCvy7x45MKG791Zq+Rkgnp+BdD/r8="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": "",
+  "css": ".set button { color: #22c55e !important; }",
   "texts": [
    {
     "sel": "#srt2",
