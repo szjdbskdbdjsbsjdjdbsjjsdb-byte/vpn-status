@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "btCEcV/S0oEzE5tWgb2eN2Vl1tNdB4wv9Fi+HQ2ED83G2t634nndfm9keHqElZyuxmkqd8UkMxLlrTyR2UvirMbJ9GY5PFLObnqrVgevG1FZCKQwTXH1GFgN433Bb2ssLUhnSRSro56sTyGuXaTjp+tKzkUo96t+ztUTZIZ3iGXKCRYYyrJ3eDlcJotaaxPmChisTEBTTPPwktL+LWfvXFQfii/bYp0ymIVw8t5xvtIXVEmaXFpcRgFtkmWAh50yPlGoB2p/eUdkWG4ipMxlrgNbhxb7SoqSLUXaZihl4Sfz9KcnnVwTUS5nlzww1x5G0dMgAIKvMzQamU9sLehbDbhLtVca9PBzxTizh7LggY40+bs23Z4kuKcdDi6Ko+5MGoub7Sg0sxl+urVIP8cIXMUuQGumGcp5TAnAxFkRxXAzaaB4KnP8qFchRHZ6iXt4kixq1uZWhChatu6oqOKhQTI1Rw=="
+   "e": "lhRa/Bbjy2X7jSl50dycPlMs6cWpn341r3z4ff5H+Gjf2R3+f98ndAF9Qr2wOvVOOH2OJb4INT2I+T+2Awb0ccqVdVQjCsO+hOWG4fgjzJHCf7151lhqL9ji1xvahw8A+2O4VUl6zQ8btxY3YEgxqshyqZG71DL1+OL3D1wdl6hTHiUy3qlnnTb9J9OGxrLAQ+B4surQEuxY/w1SJO+JjYLRMQlpIKx8ot+it01l8IRBAkN5nGCPenzKfDhc/Agtqryal2LY2kCGIKBXJU9kvZqIR/lS/tTNZ9I3/eOyhFhxHR2ePSaKVfCQTTc6exO5vzAwFCPqXnsIP5c6ipdxn+JmyZniZb+VsQJVQC7Uai/8DwPsrDodarPZ1YG+i5TACMqK37s2hazrPJIvRQfvGf2CQZTQIuGDRq3gOlttBn64xdq8uNP1ymAClkz6dBd6Q/2+iSIERNfEdm7H0tRU+9QPlw=="
   },
   {
-   "e": "Cc8Fi39i1t8v1magTeslEJ1hoWV/8UVatSIMqzbVa/shN7xx+pzfE8hUkJnAmpjY9OJfHyjA6NQjfd3284lpF97W6IT/LWkmNNtS8wdNyvJpntPnF2dEq8/1KNPSgMH9x9G6crNgvpPSLRd52XM4VpaOhRJ8KLZtbncUlR03UCKaMeRoCwJnbOb1GS8LQgn7a7rIpVUMtFaVuQbaGjK6na72mqJQL+xkaHCbMi1n+srlQkvRqgdM4XEoq3qzSunbwfy+TUDriNWTgsqGqIw0gHmhOhsV3Eq4g1+9yTL5dH/7M+aRaM538sBPJLy+GnrMICcWBaUXmBtJIj465c/vGR4J5IZ3Op80muHSVYwNa4wrpW/sfBQpjx71ITpk5GuMR6IRt0Rm4OM+SkReg1nD7WmnSg00tJojaZ5vWbVw5WarQhc="
+   "e": "hwi7JIgOeDZYNw6IJ4yxYg/8KG98n8TQX/PrAxEYcpYcmPG9G6qulkHHvxaJ2nYdpFS4d+Yd6Ml6J4iuoAJeiQvUqdxYTsRTPIQ42QSYAl4D7hzCizyUNw1R/XdGWjdR5nuM3unFvCEY10YO4q4Ddj8wV0DE1Yxo+5XS2pcjgxl70zUONo4gRUwFGlQJM//BUUo5Bg8w6bEF166dcORsT31PtR48VOK6QzczEvxvx9krvJJ5FTdnKRYlm6Oe7JauuL6DTvRI/n5Llq0XFa7Ey3LdkVKH3fQ9LLWFkVEW5Oe3vUKDzxMxkgyxLsozU5oKdEO63bV9wb37fjK3otFaUKCzHx+tkPxgo2t4/OiJ0RZ1Hz2bCn9pjyp+zwsqGIiuAZkx0ygcePuxQfYPla/PfMsI82lzOWVyIMCnBa0RVQl+veE="
   }
  ],
  "paused": [],
@@ -35,11 +35,5 @@
   "css": "",
   "texts": []
  },
- "custom": [
-  {
-   "title": "صيانة خاصة",
-   "html": "<div style=\"text-align:center;padding:20px;\"><div style=\"font-size:40px;animation:spin 2s linear infinite;\">🕒</div><div style=\"font-size:30px;margin:10px 0;animation:bounce 1s infinite;\">💻⚙️</div><h3 style=\"color:#f4f0ff;\">جار العمل...</h3><p style=\"color:#a79bc9;\">المهندسين ديشتغلون بكل طاقة، انتظرنا شوية!</p></div><style>@keyframes spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}</style>",
-   "h": 220
-  }
- ]
+ "custom": []
 }
