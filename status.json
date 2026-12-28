@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "KPLE5C13weOgo/qzEVuFCE+c+n8UYHuabVZogAKHVpkzNr9j08X9qmjmBi6Y0XjJ+szdPpURDBx3IieEyfTB3yq/gEtMc4lpRNib+0+4GG90yHHNaAS6wJh8qMxB3s3WEGn9RDGkXlIcvQiayFnBOthNldDj1Ma/wwDebD+75FkvL0xbsYsDudDfaL2XdQ3p0yA5nLyxIkkVzePi5MujSE5HRZBZK5MVDFnCJiJMisol+076RRYsjJyP+c6jngZxjeDjvD8rPPaD7qbkQKvLbw8kLnF2F+LvJjdbRyRD3E872HxGU5+3W0LnRzHXpPXDV4c2xDG7HcqBZ/xlO6QoM6HLCjGo+tGvNxLoGUN5fif/AdbOpA63A9No8KnKSomHCJbwvg2ViHP76yht4e68biyN3nob1LZhv7KsRaKn5oALn0/pFcm0irBjCbS7ziZVLHVi2/nT1tMJQZrJLWj1NIUXhA=="
+   "e": "E0rRxBMslJKKoozRHfhwhEGUT8iSP1kDOP/N7L3/dtHMVQnAMKDASZWvUcdDpekd+d357b7djgurHUu2YnuaTXCvfq4cLk66snDxNq9ujn5AcYM8RH87spqbgBFXOqCc0gwiXcBFbwH5EkRhhudVCUENB5vGjVV3zEjc7xr0LnzQNyKd6wNqw13ej+Upp5xZVJS+8VmeLnIvqDQgbCKge0/Xr9xn4bEIsQ6VL2xnF3xiMNTgJs1WDEF8PdoHm5akA9CVOgxcEkDAGs006WqSRPafeNIVk5Dh4DyX5QCXF1zLO+nG0h+xk6oqPQ0E6O7Q8Ke4FHQirzlyFp/y/ElfiD95NhKX5zQG/pyeIAyfiLkdJZVyXR8BZn5aEoQ6NEf3xDLaRZvb9as8cGGtseZg+LHJkf7sii30aycJUWnZFJHV6qU37msT1rMdVyGOSViXt+S/4yVJjKOWTPhw5eclHAIKRg=="
   },
   {
-   "e": "HUaBroIGsO4O1QCNae3va9PeoddXP7m7oPn98XXO1wTEQ9rVCLu6jgCFy2AeIdiyB4B/xTPl1eu9sTexfXIa2i3spBx3mdb2PTx/YjSyvShfxw+tOzuN2WrZteBLkznj9KSUwSyT5ZnyQ0XoVRRgIk1cnvnDmKtAoRcWzZuhThZAXk1PZ9FIFqosZ1fN4wiNz9CRGsl1LzRnQLKugZGauhgd/K4dNX+40KgwRr72CyrmJNTkucds3YassrtOx/bPan/SpDmbUgrvCilnzQ1KA3Bb/krfkzDfNeK/PotfINx8H1zUOgCf6LWuwroYCpvgPYZ05Ej/jJ5yxR57EGzi0iwuuYSMdJYSN1kMDT8yQbCBtVLr9fcX7f2vkJuvhFUCmiURoP4V0UCq9/lyFb0vBDkYXE2wc1XfnscWJdwyUUefU+0="
+   "e": "rgbEmj/rS6RlUW8ppWuuhGOZopSlbKwXgdWQUwccvHC2JB3D2a0DM2ziVR3zJBRgG1+fap7aWM966+G+YUo0nxeNn1Rnu/dLMTg6HZTXnv83wWPvgMxxb7Bxzt3KXsSIyRWwafvvm5LwIoxvWeUZd3mfLbRWXTWrRniA2X3VIJRMnmQ0GjbG6ljp80xF+bclFsrtDxK9jjnsBXP39uuIJQZoC2Wy4gPYniYJRdvorRimQpbR3FV/d7YQtA2tO70K4OvpTlh77FEJtBxu1jwraTudm27atw8LmZ/Fc/jYubNfh8E31e7NnZks+SKNyVO1LzTN7OqaAYo00JiB9E3cXGjstYsvQCfRHrCBfcaL+7QuswG6Qd38mFrQ4QEAutcvuWNnKk3E4KY1mzpNBZWPGZo2guqu1YOLDfTxrDzzptRDCbw="
   }
  ],
  "paused": [],
@@ -32,12 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": ".set button { color: #22c55e !important; }",
-  "texts": [
-   {
-    "sel": "#srt2",
-    "text": "ترتيب السيرفرات"
-   }
-  ]
+  "css": "",
+  "texts": []
  }
 }
