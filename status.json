@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "ijMQt2mPoZqZxOJVmdlQxbcktfCBiQr+2LSOJD9OVa/E5bP1RfFlAG8f9oVyRiYfSvpNqnKnbAbupnd6Site7reVOjxf40IQlii3XD+4vJl0znQ0nBOy5XBC3aOHLG09Y14Dkg3Yxu4iioB+NS5zHoQI8XiSZUj8NxPUVcuhystIrC3ZZSlybfK9yEb9cE31TiBvIlGvTBO/C548ixR3cQVo4+kAd+mhZvP1xn0BqMhmb4vcfFspE1vpysQlbYu/DSSjm/qLcQj+YfWaxkHhBPbN+n9qIG50MGclDkpB6ibEZaqoBH7uL5gyXAlndXHEIze2eA1zLGacLDhy2deGWVMp13Mx/Nj+ccN1Une4fOESBc2uwCyRYyf5JdB1nhmnQyPJFKE+IgsPF+pxtQvURGYDyPlgpbxlVDZ04Ae28nVsb1vlDho4AZ+Ef//SktWW913tW3PHmdsr6uuCRPzboHto1g=="
+   "e": "btCEcV/S0oEzE5tWgb2eN2Vl1tNdB4wv9Fi+HQ2ED83G2t634nndfm9keHqElZyuxmkqd8UkMxLlrTyR2UvirMbJ9GY5PFLObnqrVgevG1FZCKQwTXH1GFgN433Bb2ssLUhnSRSro56sTyGuXaTjp+tKzkUo96t+ztUTZIZ3iGXKCRYYyrJ3eDlcJotaaxPmChisTEBTTPPwktL+LWfvXFQfii/bYp0ymIVw8t5xvtIXVEmaXFpcRgFtkmWAh50yPlGoB2p/eUdkWG4ipMxlrgNbhxb7SoqSLUXaZihl4Sfz9KcnnVwTUS5nlzww1x5G0dMgAIKvMzQamU9sLehbDbhLtVca9PBzxTizh7LggY40+bs23Z4kuKcdDi6Ko+5MGoub7Sg0sxl+urVIP8cIXMUuQGumGcp5TAnAxFkRxXAzaaB4KnP8qFchRHZ6iXt4kixq1uZWhChatu6oqOKhQTI1Rw=="
   },
   {
-   "e": "KZzvGRwV8yLxXZvvagSWDWso1Tdb8r1G4sLu20hF58AyBVJsMQOMYF1q9wLcH3MgGeO88TsjkXNmcTA7DZ+iLYA3Q3qRAovKWUmLDOUGoxYwFbxJKACzfejiC/siK/n8JEnkoaStF//HWzobKpFoj95/Zmxv+bfatoBrlM0FzEc2G24mBbIOyQBwuRIcpM2Evz/cTBXJE5zRQQnWwPxCMcmy3A7e/0AfJLMiUsLPC+tRyfixT6Bi75KxQG0JfJwUjIzTiie823MsHx+9/vjrQMx4JyHv2GSWiy/a1tdeIMAOkaDZBQCk8Fnlba0OVXWyRc6Udj5VdnwMpPPCTxjvCr9kBzmx9L7q9ObFnZhB7NhtuEL4DnP6gs3klQxnD93r60u4gTJL7TzIbe/iL9YmcgTVjTblp9RWmq148Fpq1qoOy7k="
+   "e": "Cc8Fi39i1t8v1magTeslEJ1hoWV/8UVatSIMqzbVa/shN7xx+pzfE8hUkJnAmpjY9OJfHyjA6NQjfd3284lpF97W6IT/LWkmNNtS8wdNyvJpntPnF2dEq8/1KNPSgMH9x9G6crNgvpPSLRd52XM4VpaOhRJ8KLZtbncUlR03UCKaMeRoCwJnbOb1GS8LQgn7a7rIpVUMtFaVuQbaGjK6na72mqJQL+xkaHCbMi1n+srlQkvRqgdM4XEoq3qzSunbwfy+TUDriNWTgsqGqIw0gHmhOhsV3Eq4g1+9yTL5dH/7M+aRaM538sBPJLy+GnrMICcWBaUXmBtJIj465c/vGR4J5IZ3Op80muHSVYwNa4wrpW/sfBQpjx71ITpk5GuMR6IRt0Rm4OM+SkReg1nD7WmnSg00tJojaZ5vWbVw5WarQhc="
   }
  ],
  "paused": [],
@@ -35,5 +35,11 @@
   "css": "",
   "texts": []
  },
- "custom": []
+ "custom": [
+  {
+   "title": "صيانة خاصة",
+   "html": "<div style=\"text-align:center;padding:20px;\"><div style=\"font-size:40px;animation:spin 2s linear infinite;\">🕒</div><div style=\"font-size:30px;margin:10px 0;animation:bounce 1s infinite;\">💻⚙️</div><h3 style=\"color:#f4f0ff;\">جار العمل...</h3><p style=\"color:#a79bc9;\">المهندسين ديشتغلون بكل طاقة، انتظرنا شوية!</p></div><style>@keyframes spin{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}</style>",
+   "h": 220
+  }
+ ]
 }
