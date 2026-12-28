@@ -18,17 +18,17 @@
  },
  "servers": [
   {
-   "e": "AQ49KQQqsr/PcCFaoZFTcItm/Z2vTdD9rNujuURMtTd6RHoGf462/BRBvsvLgbyj73FTKY6BoJ9WfDvN0h38vaxXNm6u/jBg0pmmZ5ey6C/lJHI5YTcc9Uoi6I31Fzd/i4BkT5ynqJD4QbAol3JqgUGnr80sdT0fgMrbMfFGmQMUUUlqT/CwBbVyitTgloqQeA7LHar6NqtZPpND4ILTmnhOQzZofgzB4I1EnnGSXOsOE6L86Et1VR+O4wpt5/ooSXjTQWR2mgphxgM61a8wz26RvGTBamunaHRGc8EgiBdwPErfyvOQl9tFRzeyTzygAatA/Pz+hFl8VoOsBLmh/C2EKHWPR8je9PH/7/3ccNb+XODKT5cOb8g0zzo/f6H3ccmF6/So7h8kMG1gfCHrJdzRjVaPTc/6fRZpLF85W5Nh26RSlyO4RQ5v5nj0IdAyEKTXuxiYbbStaYVQtnMACyh2tQ=="
+   "e": "Pj9co2h/1LBZ8o0qHebsmbPoE+g79l4JYqaN45e/weru9swzJMeIPbMK5+xjstsVjWoL1Ybwf1sWrR4gqmYgxwQPmv/5xMV4txJdrU/J+PYkAKqgniuCstUl+eoHG9RLnSQS9q+ZehUhKO4hDbTiQcC8irlvhOu+685d+2CeXfcwXj2cauukmjFBVfZCfZ9ZeELJHMF8OsXJoHSijx1G6k/H6kIAXJ7V7NSRPh3UgTKuJkMywy3gPMu5ahc7Bw9QtO4oTBEdxB2KOso26+/9mU+t9r1jDUgRoPGFdE3FTvjBCEZ0bny6IuaXS792cQC6I3fDK7AUBVykMX+vG4G0hE6OqdCXVnfoN3z75cmtUd2vxNJ1MIUZDd9q1/GBwZSANsd7Prf9Bo2fnt3eqE6ohpP4V4Aco8dssb976sMaK3aU1EVwUExASPmDFfU0ko+94mUTs/+DMRXUOZJ6zK71SjGEEA=="
   },
   {
-   "e": "XvAY5hGePq7QppX2y/u0VXI5MHNj5uKW8UwIkS9Qz32S/dywHk8enY50/H7VTQSn/lDKrSAemI1Jg9cQvJ2xq/QiEZpO1yWSf+t+eMSuM8aMuxafpDjYGcABqOF0rEpJSqJGILtccKmy+xX5FZZpgp/iHV++BQkQvvj+FFWO/3kldu6nSCj81PXJK1eLvOQSu/3FqVLCsxxHVpNqIkAsgI4lelxnRucfX942xMaFbiI6xdIjsx+1U3I3mA5SGpXwWzAHOfCu4IznUmdsXCi2KHzPWPLY+kedIUoQzfRGtoBWH3t25fcYt/8LD/OCZcNPisM4dTaea2ySgt300RNwpdlh+DX3Smop2qDNfjY6bfJg+08MW0hHBs11gt00E9z8V+Wl5MzFSbqWxiEkU2MpmnJNmgb6NY+LSLzikd9cRM3vZLY="
+   "e": "nDdZbs0cUvx3cyoC/8J8Y+cuTGqBrqQKQ4FIiseLTTDvJSO16LSB8Y7CslPlMzpPIhsEnzo9Q+AyxzVUAqvC+jNq611GyKuJ2cgI8N2tJAXv5zgOakX5smoHJv4iLbl7B/pbGFthm7I2ZfBw8t75ruGeub/lfsG6CgvATIlvnrYjvZnuAuQNtGnT/G2dAs1PxAzsZ9cpA/KNS7t08QL56oysc3gw760PKietMfWbFs6cLcXZEjpLPwQmBOXE1LGhHU76aObVtsQF61f5VeszU2TR9UnAmZomdunh0DYmMsE7qT87WMuY3q2+UQf/uki2ofFzxbKfKOgZUmiV2EZfbB5voAjQ/yTQgg70SaFVTVQdThNcmA/iCS4eXErSuJ8Xl7YpkPxgvxeffgbYthvhUs7C4kFRYpxbr5oJolaysNpNvmE="
   }
  ],
  "paused": [],
  "codes": [],
  "lantern": {
-  "id": 1798490012046,
-  "on": true,
-  "text": "سيتم اضافه سيرفرات 🚀"
+  "id": 0,
+  "on": false,
+  "text": ""
  }
 }
