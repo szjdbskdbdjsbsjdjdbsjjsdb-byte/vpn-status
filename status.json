@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "F6Guv72d97Na/XGWabmq766VsI5RjXvv2CYgU3kFuuVHJZYMNjNL1/CnjqGDGo3QPcQ060LwdzD6T1Iue2uZM6Pn7JWTNVbNpVUDIZ1LXiMntFDwIkiG3LSh/ks/FUo7E50fA4/tvXrJbifWzKG2dZor+I6e8RGyiOxPjdQutv+KSpFVproRcNX3egIzEUWms4hZT2u4oR6bheC1q0PV6QOFQoby8uZdVhNSId0PE6AFK6tExXPzLS1g3JSKyo62yYv1K8HjldlOKPZJZC8pGN04GXc7RfUr8RiIdtmzLBXYoPsq+s2Ght3UX/C03aS8wAlC2usAeFd3PsVshqyecU7daKKO7ukz2X8BpwEYaTm6Sco8Nnj4ppexdOgK09K1DpIeWU60/aPgD0o/cWAnubpS+NiwXUZRyTKrh0WlY/uPBbbe7AOXpHnilmJl2SkDEWM3cvFm2dsf/j5uoW1UZJxwWQ=="
+   "e": "XPkOqPMtD6p8cW5+VCOciskiTbtXevvURbqndgJkWB1X4fS/l60LD7Pu18lwREHW/WVFx4k0gpid9vJCt/bSiNnWzf1ACP2kyxCFcypGsUU6WYIvxdE5exQ9W/gR3YI745/lWGLCCpY/TXxqpmk34RPk9czQTmL003aLAV5hBEdn4mR+AQ7td0XewqBruFonOq0k4pJMqxix+3hRkB8Dmm0K9xuFtp7oyLodRtE+bdYqlRBwk0CTo9c3QODyUt6SpfGX0xhBnUApNXPyLIcK5P/y/w4L49iCyydOdMuBxOpi3PyPl6yCx7LlhJXlAEMuXLygdnCujFXBufW7FVjs6Ah66I/i/op3CPFAI+VBb1LPryngV4g9Ncnb8T90bNUEURJ13ndst9uGu+/o4o5lLz+KXlseYsfXtRwTgji4bnZecvQN2C7n9fhu7V0bU0mKwUCvXswNEI/wC3pOvtrjC6oygw=="
   },
   {
-   "e": "zvm7RG34C1bgIyTHE8yQwVzw6M7uABXJn4gF8hZg8Ya1yPXxbsGNy9ZX2dpw14OTFoWmmVMR9w535R8nhPtzRluCbktERzly6kuFa0j77bPY2b0CBqsvwgPZ2qAupxfkJw0KWmUrKzUCNE8gASnkxRQWwTSOUqvmHvNcVgfHSEcBPCj/3eo6R8AUZE39qUd5mp+06SLcuatzlaMx2YU0yLwL6bEoysEDS6mfw2N+nHB0nv61ZLKCyHSIPxqXPKdZfzP+9eY09tQ8EhVL5ND5dMLQgTfmHMHgP6pGjuhz9tEsHxRkoHbzMWXWvIHUpEYrZGmSY7HXMUpS/npU9rNuYPfJQzvMBmVcIG9+cxvmnLxOJ+Vycq6B19ATC+YUwm03qojWF3nHui7Wzh6/Gm2mvUzmDadGyfjdrpMcyiByzWBilsg="
+   "e": "3Z6nJvk1GNjciX5iRrOeZZ+NGxlYOuecU3/RQU+4MiJ6d//9WFwyPGG7MTXaG4hQHR/9CX/waOjC86DE7V2gxGLdogBNuluP5g/7vAJijcSj92tgG4l8R/p0YjlfpLWh2mk8jKBezpgguQvtYSej7Pkjf6PnHFU+BUhOKG8tDOwnrtRtSmhI3ArL9BjNneR0X7wFVezm9irnAiklpXOvp1kTS1Y2z6e0tZkhqaOaEuGRQB5NGfVsJbx+2Yal0bUaaEL59RFdd4S0GHPqtgUAbLeGbVv0kJhuCk6nUYNfH1LlhKLBG4ASgVVsLLlj7P0ad/+g6qFR/PRUIf+rGmzkuKd40FdN/sRVCLjlxtwHR5FNXyQbffvLDFSISP4u67aQa+DwMSRXsAcpd4AkO+ekGAdqN4gFgn2rH8qlbRYWFM9b/WM="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": ".hero::before{display:none}",
+  "css": ".hero::before{display:none} .hero::after{display:none}",
   "texts": []
  },
  "custom": [
