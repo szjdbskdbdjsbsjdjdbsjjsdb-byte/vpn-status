@@ -5,10 +5,10 @@
   "msg": ""
  },
  "notice": {
-  "id": 10,
-  "title": "",
-  "msg": "",
-  "push": false
+  "id": 11,
+  "title": "❤️ شكراً لكم",
+  "msg": "شكراً لثقتكم بنا، وأي ملاحظة تواصلوا ويانا",
+  "push": true
  },
  "update": {
   "version": 22,
@@ -18,7 +18,7 @@
  },
  "servers": [
   {
-   "e": "QaigZElW8BtAWhBcxsfHYtVQ/u8L6/uVbU+gghIqWSUkM+62MD96Pu58Rellm+qz7aiDbi3hpm7KwiJRRyadfaRYzhJ/Tr1zQLNNz9pgU/Q2lmOPc3HOnNmgNyk6Wa9EfuCJ/327x+R9g+oaidbxBmUHYqwpagsQT81VT/gUSJAIH2KulO9ELujbKGq5k5hwfZzx/WinGerU0zl85DJwweSVeOjyNOft9ecChfKK5mSlE7+GPpz5p8orzrK4gUuVwZW86GsR30/z44MaNUGwr5hIFGun2aqaRrwvurErMVxawYatcqdrd5qSxjNqIH3m0K1W9dHNLJ1HvMfoNeaHiuWwEn8qB1NOW7b9ZTZH4KWw0FCWzpk4oyA1mPbNoeIywyVoR2XMMyE1LEm/3oaC94J8dUQkHMFLVqvaWqQsRBRpCgi0Fqe5a9zoBNDmgi6RxWsmECp0VCARPyT11Qq83PfM/Jt6QSyAlA=="
+   "e": "uJ1vJyRQWf237QwaVfNHY0+qSTE/jbrolHBiAv5vq7rCoXxfp6zKIVH8TVjI+66DunAM8JBI/8UUHa3WLcg6wWvDfHlV517BOCjkWKG9owERudQs9KdMI+36xHHHnWF4G984svXXwfLjeIh1fS3/i4/BuNO88vjlQsv/Qp58W4K2IQJ3yyro4XH4+JGvSjjAD+OTnSELncXUnaM4iHGdHwXRhYolNP9Ud9aqQmm/DdntYx8iyM5TN/hqTh1kza1U/Y9TSwZ+RNfG0YsEmaAtdVlSeag/dwUL+lps3J3npvOsn0+drvjXVMhCgmJmO3v33RRMhlO12EaOJ426tCfAZkGLeUvroREKW+N50P5JC+SnkySidTllkwMg3bgnFcKqnPYCTWJgiVf869+AkxyxvvIpRa+V2mZ+EfdPlEfKYbzmxizGNsI+bUm65dEzn4woFbA4fYIwbxm+pK6satoBBjQiItNTODlh/g=="
   }
  ],
  "lantern": {
