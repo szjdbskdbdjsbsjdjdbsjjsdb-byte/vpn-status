@@ -1,8 +1,8 @@
 {
  "v": 1,
  "maintenance": {
-  "on": true,
-  "msg": "جاري العمل... ⏳\nالساعة تفتر والصباين يتحركون يمناً ويساراً 🕒⚙️\nراجعين قريباً بقوة أكبر!"
+  "on": false,
+  "msg": ""
  },
  "notice": {
   "id": 0,
@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "G3UT6bVP+4E/K+fY+2IyqpQGnSppUcTB2q4PHwiWbONIXg7CN8KPglzakoTQjPFcH2hF5lK5H2Ee/b3GCoFky+Tm5eIMIKYEjDN5lb6DpUMQtLS+gJ62kK4e7Pj06cUAEGjB2qF9iw6VFVdKOZD7/GjpJ9VtGVTxex8uPD4IO6lJljB9iujyvoLsg+EEG9/i0nuq6H1cDJSiflEwb9O+pe7kkbwa3R5QR89koHVN8K20dfRmtchStMuFWiGoJNufzUwgsK97qe91QdaQMHIF23pI0TxmLRv42agi89HhM1YphBEV18/+v1oKKihpm8vbw8hOa/sc3PdZrDepg808csydnb/7joSts3N2LCR6lKDB2OIgdYHFQe9Nvdp5aBCHXrHOIazsPYDQjkFbg0IFDYtLnxJ/1p8+tt/SqVHgHhKE5ibm4kFxnAwqsJDWWmTcC50OfLshVI04e4Expi/ViUHl0A=="
+   "e": "aMKrabbnp3SspjxwKKk5/CLEVlbr7gtALJ4OIXwWwmSR2gBLSJTOHmfvl0f2ha67CVKdI6uTGfr6agPe59V9xcyB3GMlelajXNNku6CkWVGBVWpllHaFgely4NENRXrZoTYGhMq+UOHh01jwQsC6Yw+XnnEgZDw2igbcZuLafuR20ORnvPrsJkLhEVOnDHG4GP8cIYwY21KKcEcDKweKrUeXNJ8Z7IvTFL4/iQK+LnuxfxjdaqdO/joWbIfQGLql+mOeHyKMiNFRjmC6aXv6exrrt/Smtut3mUW7/VvhsOp/FNqyTqoBBnooTf3lLHm3x1fTH5jcYUwGY8ocoO96VgWIj+9uo3llzkDgUA1XqB0Q4t6Z+LMDnb8MgCu2kTnzmoK87PBznIWgwcfWs3aE36eonKyNd/YhgEDbvO1m2mHvL3l6DgP2zvu2PN0OZ+YGvG4TDLF/CunszZUNA3Jnp6MdVA=="
   },
   {
-   "e": "TwEMLVVm911/eJng4X+g+d68PVbHb3sl6s2Yiiua6mC3mc58qWcjnR78kZidkpy2qsWQfO1JVd8RLbFVi90Rlk4SUwUpdlBQUY9cTfOIcAkxNaspJS2cMzRApa8q96ZvsgVaF3WEyGiK0/4rdLFLo2CMqVdGrGcqikWmDW2JAmuYQktIFDXWOZ6Rs30Wyrdpk4F29M9NR5k+1tIBhKOn0AlV9iSGSBKCuMqier16e3fSKt93mDFAO8WXLD5t050le5fOqcklS5DiPFwmj9FxHVVkwx9C539D96Q9U0tfOaB8zkaDCli1EauSh4VhzwwvmZiK+U/eQNCOlOUVJGQu4baWH7qXEd+HFPc1IfL/a/YafHlJD7YjrQqgES4yR6/3IGIPE0YRhh1YbyrrjH4jWiSUFU7wpYzvGD1TIhBzqXPFKE4="
+   "e": "bPRTCG/pOZ/FkCUK0emUg0bRGFmrEVBHFqMvqFhQ+Pr8XkMH/Tkva62ZGrzQfuZiv8HslOriZgfs8vRHF2xpXQ8VU9VY5TyOEGVUz97STnzRTGLmbAEBXLw1WnvP9vArr6isinyOg4jV2tnnQFzwgWV5k8sk8lqCiAeEjlaSGkotaL466/Dvu6a1N/DpZVia+gnOU0as7njPuesxvNK3dJqln/CUt6LdxclOQrrHFWpF8znEZ0zWllaM7UdXvHzadyMe5C7pLytBYRwNN+MarZyPKtpHKqDhKIX8ucL0qKU/ymfZz5+hRboZUWDgC9r8j20rZE+Lx6Oy6KbAS6DyQ3DPex7NkZHwLLvrKQkBICAS8kFuB+6GMiEVquJncesv6eCJyZWYaXbUJ2T7+5U0AFlILTwInuuhjgaobpMv9fv3zHU="
   }
  ],
  "paused": [],
