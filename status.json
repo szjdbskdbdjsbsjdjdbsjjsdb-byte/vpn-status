@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "E0rRxBMslJKKoozRHfhwhEGUT8iSP1kDOP/N7L3/dtHMVQnAMKDASZWvUcdDpekd+d357b7djgurHUu2YnuaTXCvfq4cLk66snDxNq9ujn5AcYM8RH87spqbgBFXOqCc0gwiXcBFbwH5EkRhhudVCUENB5vGjVV3zEjc7xr0LnzQNyKd6wNqw13ej+Upp5xZVJS+8VmeLnIvqDQgbCKge0/Xr9xn4bEIsQ6VL2xnF3xiMNTgJs1WDEF8PdoHm5akA9CVOgxcEkDAGs006WqSRPafeNIVk5Dh4DyX5QCXF1zLO+nG0h+xk6oqPQ0E6O7Q8Ke4FHQirzlyFp/y/ElfiD95NhKX5zQG/pyeIAyfiLkdJZVyXR8BZn5aEoQ6NEf3xDLaRZvb9as8cGGtseZg+LHJkf7sii30aycJUWnZFJHV6qU37msT1rMdVyGOSViXt+S/4yVJjKOWTPhw5eclHAIKRg=="
+   "e": "R6y/sIA9FQvwkLHyCdr6fqGXt+zqyX9RuGbsWK0fa42eE8lsgJAn3TvHFX+DqzTUDTDNZsHhChNBse0zig5ewR7ZVhkA+YRFPJD7Wz5rusN79E4EKnEbKllm6LOU9dWHgNL5+YOdLTyyXhB3f5dtAAeuh4LLvzTkwsssG09il6hLSk/MkTjFMNP+z9dv6Tdq1lfIUuDWJhfOGV7PMG5WQ9/DKd7fi7BmoQkRjOY3e0EIVEHEhbumin7vVKWIBYPCI1x4bPpWOKGevJPdldRUTz2ftqT1mbimzq1mNIPhm3IqyxRxAUVFWvFyA94+jvDALSTHz7KVKEl4j+hA3pUrqY5UQyXZ6HIn+Z2wE4In1e27sqV4j8N6BM2DhwaAq2qC5kSb0w+wmWcG2nTWyz4ZPLalGkfvPpH84cJHnikkEGgHJ60kznoku47LzIimhRUj+FeYplHXJK3EZaTo9XlKycR7qg=="
   },
   {
-   "e": "rgbEmj/rS6RlUW8ppWuuhGOZopSlbKwXgdWQUwccvHC2JB3D2a0DM2ziVR3zJBRgG1+fap7aWM966+G+YUo0nxeNn1Rnu/dLMTg6HZTXnv83wWPvgMxxb7Bxzt3KXsSIyRWwafvvm5LwIoxvWeUZd3mfLbRWXTWrRniA2X3VIJRMnmQ0GjbG6ljp80xF+bclFsrtDxK9jjnsBXP39uuIJQZoC2Wy4gPYniYJRdvorRimQpbR3FV/d7YQtA2tO70K4OvpTlh77FEJtBxu1jwraTudm27atw8LmZ/Fc/jYubNfh8E31e7NnZks+SKNyVO1LzTN7OqaAYo00JiB9E3cXGjstYsvQCfRHrCBfcaL+7QuswG6Qd38mFrQ4QEAutcvuWNnKk3E4KY1mzpNBZWPGZo2guqu1YOLDfTxrDzzptRDCbw="
+   "e": "ofH8Rtz09QP7Mp6QvxeWBOJXBthOMR2kBssOXm8ybx9qrlAQnT5hiZD1tqUvXsQg8aqHylyiM9mWSs2RmAh2cXohnc1higLfSmBHDwt/UZ7Rj7rlyU1VcXOwGZdR1Kkt/D/s33KLK0gA7/tJCiH9L8HcH7TCy+oBGlR6OSYt0jSBpBW+0Du1BHSUdtLnipri9/ii5De04mzhfFaRmdKMFWFWAYwL6kZTPk51STD4tC+Ak3OkXAeKkL8Dsa/f5dn7rhO0p1pVXJotWTykelSSMCujFxzFykEDvJ6B7UseYw1TN+ZKXHUWSI9tf8jRZ1+hEsqwKKVCFV6ZOu5NIiHTYWM4NM23+yS/4QE7jlz23NPw8B1E2iTHdl7ae14RAlSLGEuSiGJJIsfXmymmmQ1ROOeGiueYo6Cv5Y3EQZZs5P6AbGA="
   }
  ],
  "paused": [],
@@ -34,5 +34,12 @@
  "app": {
   "css": "",
   "texts": []
- }
+ },
+ "custom": [
+  {
+   "title": "إعلان هام",
+   "html": "<div style=\"background: linear-gradient(90deg, #ff007f, #7f00ff, #00f0ff, #00ff7f); padding: 15px; border-radius: 12px; text-align: center; color: #fff; font-weight: bold; font-size: 16px; animation: moveText 3s linear infinite;\">سيتم اضافه سيرفرات 🚀</div><style>@keyframes moveText { 0% { filter: hue-rotate(0deg); } 100% { filter: hue-rotate(360deg); } }</style>",
+   "h": 100
+  }
+ ]
 }
