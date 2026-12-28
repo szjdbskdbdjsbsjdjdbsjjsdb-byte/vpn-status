@@ -11,17 +11,17 @@
   "push": true
  },
  "update": {
-  "version": 0,
-  "url": "",
+  "version": 23,
+  "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v23/VPN-service-v23.apk",
   "msg": "",
-  "force": false
+  "force": true
  },
  "servers": [
   {
-   "e": "nWYIffaYy5xGsYKqwnGG5E6m+ttuQrhbZylR4bYp3bSfre/pE/GtjDLzlVTESVX07Z9Jvx5XHp8FCUaQ5Yc5fKqeRS0DHeUmhLUTWi7DCOdzncbWvRunmai7XYi8XV6sstOCF1IpigSha4JyRZzGEXlnXsCkqTKDGTyogL8Lm7SycenwGkw9Wd8q550cw0isCCoz9shQr7OJjKc+nR5k6ng02w/1XfkLh/l+AJrUqbhFX4lYT0PZu1nrMQkwExDhgQknZVUdsr8shYzN0hZEJo+aw7TVvvKmdptR1T1CgNSODAD7iMiUmfqVWMtAuURs4KEKzafb+OjwVFloSyDtAZuBXiZpSw+3W/RpUHi4DSJ8k4o8ajwe36F5lMQz6px/PNxn7ML46/EPFqhBaI7TTQJEt2FyvG3veO6GuHXRtdSbNHYSC5dW7rPbOqIP6qBfo6KXwTZMyoXnCTA6bjBF02amkA=="
+   "e": "5ZZayKfizTJcmw6HtS2CuWRMGB6XzL7b+7Ke7b6jLGJByBpQrBT0Zu3T67zaGPsOzFk56UamTtRVK7spY3w4dazRjLsj6g5VzHtgOTR/0/moMvkvCi9yHioiqP00rjCUzv5ccOo85OqlZnIenE/Pf1fEEt12wZlyeSRO+vlf4VAizH6wVQSJwfQj1Rqy0Q2oTBum+aKUcBB4338LjtSVBUEUzIk5KsLTf6Dn2Kr/sssApBZrZ+BaCGkhjW4rVQ4azncerLqI9z4zKH27QSPYG+AW5LrYlG3zIc/jw99I5OW/P/URnlJM9pbjKoZKkBPZqkKXj7AjjKqQQpcsxUgr7qn5DS/RAvt9dLcnaFp3reYtp5p24T5lFBZEzwSQGn9IOcFckFRhzIgTuTHnizVAel9rdruVKQA6oHWZB1hIoj3Pk4eHHddrd0iCYepiQuzqivHxLmaEURH2emCEWQs9RYM1fw=="
   },
   {
-   "e": "aIebQzGWDagMx0dilpwLhs11SPky9CDM8VZVgkVVe9WNAKlX0ZPqHbUbMQVntRdIhanOyp6I4wpkof21WH/Y8e7YIthAUbUYM5B73xXSbh/m/1axFdBMVXAvWRjang0xKBFHVNs0Y1Wng3hQURJ5kyzIZWM4JSEjMi92xkkiNUqmAE+6+fB6r8BOGpDD1z9Oynsfo3JDRoIZYhQOfE+U/kYlZsxEDYGW09HR/vtXzI7CukczhhmR2tpaj87BEHICz5xj14l+pgldYOblN4AkPNkAcrbH6A44wrUhW/svP9yN2MdH81OqToZ6facCQRcOGmRqFUXLZwFH7OxRLF1Dke+QLMyBfVkAtBeotVF34NA7exmk41O9EiucGcii2htP+1ZfS5rCvt1BO3vGxVdBDB4+W1MDQYfXupPesf3RxoNIWMM="
+   "e": "SED1Cgcs9kRM4WLV4//sf4ALz9H4f+UIuNo+KlEkhLD4jLP4Zfwq/nf/lraj6sx4oEzSXjF/EagBnuUEfHx0ub4LtVdqByLS7ttLw2Ed0PbxUlVzLhn5Xc7hELJSRkPaE5TqVJ26IUcrdtlpMzQE0SQr0xeaiaMk5pdijd9ohTQ9IJOj2PGkPSDgF3Rqgp9bgB02YqlzY1LogPcgXFeEsmQoxzXh0Q1BNNZeb+/QZkEDgMWmgMavI11/zde3ilBjElWi8VPOUeyVFJxTaMbZXPIrvXNYhrQD3tBujEnejJ+pbvHfpqkFXYJHKlnkz75QdESiw2ow7OLBjNZs2blx6remwvF7djZc/CBA/YKrPAHp+3k8Ab6XSrskDwvIL2k5Oz0qAXZ7/DEy/98Rp3TEFYC6MESdMcbflXcI3KHmkY4fuyc="
   }
  ],
  "paused": [],
