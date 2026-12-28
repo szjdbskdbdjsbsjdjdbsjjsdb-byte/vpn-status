@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "qZ6N/oYRtym3uOkSlxJicL+bbPpFFiVvzoQnzDVA6/GB+jA1jwP2Ean95+/BQWZG+oC624ukTSUX6tHnoycBdwSJC1n7VuFvKRGuYW7iwqBqdWey2o/GaWZ5eHMLyplBvDeSCr3s0CB9KlgJEQ8ghhDM6yC0nHH8yA4z2xynDRbdkbbXiuHj9f0g/W0gkgcG9+dI43ihZNU4KHjwHMezViSCxeUO+L21Tl8XBLAFGe9R1YuiRqYUXM6DNw/DbWV15S63AO8gbgDZbniY2opqiMKtRsE4FCueCJiJiQ9YEsoFqe7i/Q2vqZJ/MZ+fuMY3UL39drYUxtte3qDRImKcwXtn1Gd0X+TdRYYaud0aDOgaa21cg/nHUne701tguqSRCKH+wQbqZkE5sjEBhaFnqVci5n3hPpegS/XIV4BnmGuwNG/oA2KKIgqgVIURNdaQnHGHkD1zBmbEgplqWtIKzs0gwA=="
+   "e": "RfCjIWWeEIm87ldGl1irlQlFrCtEcvl6FGBCF+e8qdY102Dn6XSIHnStQ4vIQZ04eTahvKh3OFSHFEf3LgKHTGfFTfcjgrlSyGyEW+5IiOa4kTcAC4rFHtL6nJqNimNhsTCDCSUsDyzxZVnMEeuvtAkRpFY1m5b5Cw1dTIqlLaW4V4K22zw15RV1y85acQoMgZl0AyqWBVrqSNNEHcRu9FjvPowWDrneZJtgJ7R6iYdGtJPPB3P6xUFX/XTk/bNzuz4k6wRZOrOCN+RRyFsl5GcWrg1qSgM+4NEKM/5jOg3JuwI3OcTRnpm6e5H+MBEq9zyTr+EZLg/Bo6KCScIiObhCt9UfWEX5HEfULlZ/+J6Dlei4AElp6ivmaHKSpUUEO0lJG1dWVVoCnZk6rMRiHF4CDnOAy89FTkuVzOtchL5vRhK3lX0g25kgumXx2RBqDxW5ub0BpAEo4+55NdL3eMsAyw=="
   },
   {
-   "e": "EdiU8PVPPT7sjx/ZeUjhOtbDUKvn91GpCDCOIwvpxW2Nma6m5FrZ2djV3jVavTsIt3MwqAaFWMtx7mJ/qaUPNrrZU+GVmYhBY5rnvlax/HqDpkSarCrwdrMIHG/FsZO/xHUdbfD/k8TF0KKyAOGYPQ3SbrFFDCRpQTn6HGX7A1L6SXjYCoe2yH/vWdb0LycoMALDdy8vWI9Dk0JPUKh2RHxYW7XKHqguJcUsY3x2Wj5GW+pVDxKj1z4jKh27BW+T/YqbxK+xpx8b1wxPyzARI8XAoQCiaylDswqwnR04DdRSUnIo20yV+Iqn+uHjY0eZMZ+1TReXWalCIv5Grxahts899twKQbLnKs2jtjoWTOuYkCdAGOnkCKfcSslVHr1DRztqKVUuVOuiXjAXI6r8Bh6hZwqpm5V3nmdIor6beeLsQlI="
+   "e": "jFm0TTiGeyScX3aP1/hHZaSPHjjnzt2SuJ6KIAI3IbemIhjfebYpod72mBLjORUD8X2AmYAV2/myORD57530ZMxMR/N1AqNGn+R2o0Avx/5wayPQ1caE4xIC3ue1KuVz/Nrxi7gmx1JON+jsLVxAN6u3gBH8OjCws6ZfP9iaUMAAbbAN650ndF63GoMOIHdQclGGlOmdvlqFT2Q0EIDHGP0ZVKcLIlayzmHJTJ8I3wwSKidXcXGQxgqGLCh4Ldz5pCK6QViiPAxFOhGpp48E5ftaHPjP9CIYby9Hj/MOOAvGy3iSl95KAAiRBCfVKXPcb854kF4bDEQllgTcuvIZbvtSy27L+YJvEqbEs5YxoX4NvcaIQu8RTVooONrppVnjxfP9WItnYZ/hturDiLueOUEhegq39dROYsNk/dxzX4MdJeA="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": ":root{color-scheme:dark;--bg:#0b0614;--card:rgba(40,22,72,.78);--bd:rgba(150,110,255,.35);--tx:#f4f0ff;--mut:#a79bc9;--pu:#8b5cf6;--pu2:#6d3df0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)} #lan{display:none !important;}",
+  "css": "",
   "texts": []
  },
  "custom": [
