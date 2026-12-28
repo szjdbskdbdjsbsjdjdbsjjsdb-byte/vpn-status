@@ -13,15 +13,15 @@
  "update": {
   "version": 20,
   "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v20/VPN-service.apk",
-  "msg": "",
+  "msg": "تحديث جديد الأن",
   "force": true
  },
  "servers": [
   {
-   "e": "h1cbVobUITKI4tilVx276b82sqlSyzzo2qevc+5kFUo2zqb17SFvFXp73kwHl1+suwhBXzVWnC5CYQThM75NbcCpNdetS19XrRFLcV8ZSFb4XmPnXqQREXH2VNBqOWa2suBwHCSD50R1aZXDRdgQm/AbWcliZ1cH8ocZgBI1BGL1XoOCOF5cktWwl4V/fHbMDK6K+g79wzPmIMonT4IoL8ax40qzCnTKYD61ZLDn65N5vOZcShMsOpKoEXjLUw7Xewqr4Y97AXCKhbmByA0v4rxN6utAKBCLSVAzCOXa6NxmC+MPU98hr6X1LtML2HopRQ9vxe5owurZ2QPDfTK8UI/lpvpdHhWpz9GkDoOyq1qNcCoAHu3eE8YDhRjRdQA3HB8pwC0EkSfjjpj+OXBB0xbeKczvI9+XVtCd/yRKv08n+lbGLORMRssc8HvPDEPRrI1xE+zYAOQlkOp/cqoPOWGMKSub7wcuAw=="
+   "e": "7KNBRxMawVkscHaFhlShh/Itg26G6cWz8gHy1Rddgfaie39HadbIHidlG2Ge2aQruCpS2u0YjIYRBBUhJ/vXZ1B0J1Hy4flJ04XiNgE4OqEEDzGU10z35twQRqr38YYUZ7qvEDV5yYt2T2knVp/GHw66u2Vf7hdGCiIFhgW+pwA0eTRcfeYhKx6erKR3c0ixlS9JOjeS2bPHIpi6NKJwcOmcN0hDoMOsKMqEZ9MFNA6taMvDRsJ+SC30imshTfAee3ZwKBHLEbMHuREhDGfBXEIyGJ6dumkQ7ZTc4afvebDW5efmMdkAhD6wdgrvkBisPBK+sdPMaaUhgM/NvFM++N9IqvMo2ZyhRX84yM3JWfSLrN+7UpvpMmUcQ19Ep+V7nN8ZRHZYPLTwsu5gBpw52ktQb90GqUygc9PFN1Rsanz5aBuTmbZsICDg7iY3YH7pMhZkDXMa0nAZPKvMh14OtpGcxwXc0ZiF4w=="
   },
   {
-   "e": "lPDKU0MHN+3MUi1FscaW4Kc4OF84P23qWtCjnVZryfN3/doUmv8zHkDx/rMv5I8evaOxsaZAklTxaPshmmxn19wFcuANYIfQNwggq69feAd1ZOkzjo3VIKzFxcqPAgFGvVoRI9kaxog0sqN/+KDQe4rYXWD8juVsEJ6HMOK03nQBcUa3uAlN55yWvwyXdI1T4OGvQ47FRdWPdYHpC0abcoKqAieVcXcZXnWXl6fK0ZnjJuXUaAXX7aOlOemvEtM5V5ODDaEcKVIAikfpor8uQ5dWxGLIfFSM0JPIeJ7JgJTRf3gjLXFLz8WYdr6NAPsVKkjEGsrdROleBFZF+meq37usxMCpT7qM75fY9KnKn8m2d/vYLWWm4INhEfX+q1nNx5AhxmCn5vYXAFw2akzU2BAc9G6QJTqBhP3D+iUboyNcqhmpWy1NO4KxfFtE4PN+2IQ="
+   "e": "N6u4bBuzJcKjqiDGgAPsZMAkmwD1uy2ac4GoBoACWZ4i5zeJeFnEitHaPpkV+MOYlYaOlKhATKgg1r7/4eKLuBqNNJzOikpH8vRARYgDavw8mA5yfjv/CvIRKc5H4SmazOaaJvSyAv09LKVcAhqgzWXv9Djtb8PAKyUmm2KEr1+IT5XvQYr4cyhck6vBYvJPONXLnRAikRguxOG1c1GxpGtVBo3R4pImO8f5EZX8nDL7zri3X9rirsFPeI4S0659S3O53Yv+s6Z10YU9TNQR244NAhLKe/reYV5ETateIkoT9FfMjlxBy2x/R2enNrq3980ts6NrQQ/YoRfoxxz4Wn66dYWnhxGHRp9HPxTHSVSIbd9JHop+wbkSVJGmDF3EqIeVrB46omIJu5EPM8i8KiCb3REqdBwn6budbj6gMPsedwqPB4Y14bikmt2wAYCFrao="
   }
  ],
  "lantern": {
