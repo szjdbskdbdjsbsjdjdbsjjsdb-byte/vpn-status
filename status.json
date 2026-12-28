@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "2XxEtVHP0wPI5JpQOHaXXNnTKkk97ZDLnaxIGh1i9d039mtMh2zSf+bqE+LMZkmnSFpcimoKK1ADjR0mI7P/cOS2vaAGID4v7vUrCgMolfdsRmvGlD+9ibWOX04gP5vk0Rt4xuclKNi50oMDFb9PlKWOU9rYhRT09p/nFuTWHQ/KYFej9HKZF+/NMGw8j6z/QySVkeZE5DvNvIoSlNfydpxUSMxpNSIwRyQuCODCjk7Ix7+yTkHeisEOlVfl3ldT2+jut6bOH4uvHOvsXgURoNFhZLIHm+Yl0OzlczGXmUlKmR7k/P3MqSG7wGiXOcU/WpaTb08kEnnrA0xE/EqwZndvw8e1MwrO6thlJ5DHVJ7jc6ONp/XXGLYZP/uKOZMxKEgI4WpGyzk5UQVAjEnl1wQXTg0XGf5kwF33HFgR1bKP69W1W+DaZJzORgGF7WOFbNLaCL3lQWCXWrzHDUw8UnVMQg=="
+   "e": "ixLuy3kNuUiBzeiieSa6Es2MOOjPvqEfZ4gaFsU10TH//QwRJIiIYUUaidDxCH0r3JD51q4U15mmEHGQBIGSgHh6mKr39dcZZ8s4xe9UaWySatebTV5AnIx57HLKbXRsiYmis24JA4EGJD53x8EQdLQgTT4Gh+sfLUmXzgoQiIkjUuJ1H0OGuPQi+ypq4IqU9lDCnI3rgdLBe/6SMvNs3aLxilXUFf8CM8Zl6f+gALkXEzE3tzlyto6a6PdgeG1562lRJx6Kt/Ei+W5TTz+RlQfJlDCy+iWAVnHBvfy6LeP5JYEG18W6WReSvkcT7G60qbUxQ9MKZEdUTUOYw8RoKKhLnTygr6XbKpPqiSAqBHSnKpW1lASUsP+o18b3LgWIah9SUG5itFeOeERvTkuFVVHH5IGYVYbHowma5DtN2XBncssXw391Hv+Gt58pxOvwdOvsYIDfNA7I8KK9a7hHMi730w=="
   },
   {
-   "e": "Q5sIqSD9k8nAX1CifpUcaPOwx5d+Ba0TfdKci4bbJ19c11bLaObRfhPrvqV6swilG619Yq1OaB3nwqDyDnk5ivUOkW4eVfEmh1fHYdYBpq/B+zQ8HgFuFh5LfJapYjyeAssmrpEtopPcyMIKdfd8/LEpq78y7/2TKj0E4VEiQQy5TP0lkGPr6UR3XXmnE+GhdDURyQiAQeRNLw53TrCR1Ez/bb2TsfMxV8wr4LZYF/3VK4OZtR1aj1cEI5sKBIHhiHFLejSyCeEeFsLwTYCW1AoFVrvItx+Sy0YNciE4SvhNnop8BR4oeY0ytvZuqbC10M1Vik2v8Bk0xgOjFbMz2XTgEmyZglVzYysjUZUTpqnIu36GZr6WcwjY0FsgO/LTn2qQW8u/gbCl2OQFdhtSfSe2feHZXV0GpvepieQiuxwk83M="
+   "e": "afEaqAjp5miNYj67Q7djcr2iOhbLzh5LS5qJ6jgoldujb9AvBeg/eiE16BxRDiEVjl9IbddrcaPHa3PjfDolQ1tRVM1lfqYuB2lEZtsV29pXMK6WLII+rDN6rGnUnq/O87kWdiJ6qe/oMDtGCtMs1ytFXfVdGwH6rlnkj2tBVCWfwRo9GZfGsLIaWYeDseoqhPjghogtQATeZb+AZ5oAQTQZfSwVA7IO0UshQcEI5Hr4bvKj52cHfOqItBqAklDbyX06q/NJ59Sv9La/uHWn9r+DNAZLzbaZ1jfN0AF5NsoKGD134RzzQtZdu115lnln6nIPt+E+VYovg58n4ANg5JVdxpY/8+uZEkqE9N7aRDH+id/A1oH3Dfm7918vQEjssxxq7fBChE7IN7zG3djLLQ5X0WlSOU29vgb1yU0ZJsqCLxk="
   }
  ],
  "paused": [],
@@ -35,11 +35,5 @@
   "css": "",
   "texts": []
  },
- "custom": [
-  {
-   "title": "إعلان هام",
-   "html": "<div style=\"background: linear-gradient(90deg, #ff007f, #7f00ff, #00f0ff, #00ff7f); padding: 15px; border-radius: 12px; text-align: center; color: #fff; font-weight: bold; font-size: 16px; animation: moveText 3s linear infinite;\">سيتم اضافه سيرفرات 🚀</div><style>@keyframes moveText { 0% { filter: hue-rotate(0deg); } 100% { filter: hue-rotate(360deg); } }</style>",
-   "h": 100
-  }
- ]
+ "custom": []
 }
