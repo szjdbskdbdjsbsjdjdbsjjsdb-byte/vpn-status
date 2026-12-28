@@ -5,29 +5,23 @@
   "msg": ""
  },
  "notice": {
-  "id": 11,
-  "title": "❤️ شكراً لكم",
-  "msg": "شكراً لثقتكم بنا، وأي ملاحظة تواصلوا ويانا",
+  "id": 0,
+  "title": "",
+  "msg": "",
   "push": true
  },
  "update": {
-  "version": 22,
-  "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/22/VPN-service-v22.apk",
-  "msg": "تحديث جديد الأن",
+  "version": 23,
+  "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v23/VPN-service-v23.apk",
+  "msg": "",
   "force": true
  },
- "servers": [
-  {
-   "e": "uJ1vJyRQWf237QwaVfNHY0+qSTE/jbrolHBiAv5vq7rCoXxfp6zKIVH8TVjI+66DunAM8JBI/8UUHa3WLcg6wWvDfHlV517BOCjkWKG9owERudQs9KdMI+36xHHHnWF4G984svXXwfLjeIh1fS3/i4/BuNO88vjlQsv/Qp58W4K2IQJ3yyro4XH4+JGvSjjAD+OTnSELncXUnaM4iHGdHwXRhYolNP9Ud9aqQmm/DdntYx8iyM5TN/hqTh1kza1U/Y9TSwZ+RNfG0YsEmaAtdVlSeag/dwUL+lps3J3npvOsn0+drvjXVMhCgmJmO3v33RRMhlO12EaOJ426tCfAZkGLeUvroREKW+N50P5JC+SnkySidTllkwMg3bgnFcKqnPYCTWJgiVf869+AkxyxvvIpRa+V2mZ+EfdPlEfKYbzmxizGNsI+bUm65dEzn4woFbA4fYIwbxm+pK6satoBBjQiItNTODlh/g=="
-  }
- ],
+ "servers": [],
+ "paused": [],
+ "codes": [],
  "lantern": {
   "id": 0,
   "on": false,
   "text": ""
- },
- "codes": [
-  "a5297efae69039784beb806c|43200|30013714|1|"
- ],
- "paused": []
+ }
 }
