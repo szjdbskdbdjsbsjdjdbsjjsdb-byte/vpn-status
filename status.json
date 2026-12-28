@@ -16,11 +16,7 @@
   "msg": "",
   "force": false
  },
- "servers": [
-  {
-   "e": "z9X1TR76ZKs0QhXU6VqgqPPwPdBsV3Y4sj1QOTgB5qEPT7S3zkipfzcSR3+gNgH4TgnFRUlZjW3U/w0qEJZKhnlaZ8sf9dof+o17X//5GrkNuyGXQsXgGNSu4E+vycxiqCKlJE0Jjnhs6wLkH1gIUWRhqf6wQ36PxakaIf5umLgQidFdBdMrdSjaj5IekvsMkGxjbVVFQMLaeUwHh0TmiDGyIT8kx9Zncd/KI4dxvCrVp741MOGS088kv3stCwI8xd3oYV3XUo04R4cD5esdcgbx6/ZTdsZizvZ04kHSsoNkN/IEuY8d5dgsp8HUNJEFm+1mqyzt2cCCWbu5D9/Ime1gFQ+AhMFbu3niMO8+ujAo8hsNmA4LmstNPrdOfxTSgFM0aaWXumwK3S5t+URabIwryoqZNScuH8kJmASVHeLDxuq1PJkPrQ=="
-  }
- ],
+ "servers": [],
  "paused": [],
  "codes": [],
  "lantern": {
