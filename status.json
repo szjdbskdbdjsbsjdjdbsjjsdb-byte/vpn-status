@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "uJBbag5pGtMHWQ+5w40v2USBMP9VLsjv2NPuBdZoKeM+qqwp4x3ehbcoQy/hZVwKrvIi4/0Ku4ovKpd8XyVMGe55jNptUuT3s74weYH/G+7gOvvUZlF33TCr01/QuH5O23ND+fUDap/ETbjWFHjDM9ov31I4hgjOT+CelGAIZwVGz7lhAZefxtx5u0/1vUG62KqrXqzE63rX+mZhCPMKGnvnqM19B1gWejKRg42b1L/BiNkxZXLi1Wt+IvbQptRyuxkOrzdiVVCZ948fS+9T+fWP+htTbhQ0qXiQREhqY85tWygw8CFzD79Bi70pFYcn3Sz0n/1xggAhUw/UqSExde7fMsQpOYfvzV3b/P3uOVQsK0YLUZc1K1UKJvmvr4YChAFl5cDQ7MiP5eKiCBkVcyy5lr83+hKOTeSQw7lnLJWbvHUGav0TT5L8/lLeYRl/YAZK0Hfb7NxuJ+7MHozHihj3Gw=="
+   "e": "y4gHnjzMz3TCA1zb14LlRFTSjGnNnWbGRX2T2KNerGRBVf7EZGz8mJM64gWar6Y4CapvXx0YTEyDbZzp/LJwpI7umpNJoPgJmdatQLxtOTCe/KBf+fOiYWMLV4maKZXCMjgRYXbByjkxrrUUoAMupO3H0XMzqyLE9fcZsgVpC/0AP3mlCTrm1MjPukAIeEEUUrBJQz+wkC1WGIGeAxxE2Qvf3xGfMwDQyTLYu50AL7bhgWO7B6p3f0gyWygu6gE02cY2tAbmokHWE65qSGvCx1chBIwOXYnzWq2eTBhyxo/CyB0qAO0SftNEcT/DlS6mDprZEOYrV+Js4wiMRhudPNy4jkym3CpFaQCzq8EnqfZH1RX98y48Vb1lksn5i41eEs6xgCWc8vIKFUZ50cBxuOGnZl3BLIwv3a1w3K6aVf6OayHYw+LJHDPro8nQfq8VDvcGZF0L0CnS8mnGQ66RO7M4EQ=="
   },
   {
-   "e": "xzQEmjnn5VwRRY8KZHElW2urndQqpNqGhuOm7oSSZKUDBT1OR3bfS/Dy4VJB48IodBnpF18EujPkcdjzt11WWgAxl1U8gf9YiQU8gibhwJvWA0wZ3ktGCwr2n/FkfzubkVYO5FPCD8L6FpRYDeiIckMtgnwqDPIrhzjiEPu5DhEAmh14ORqyuVSlBlJRLLMBITDKNIaxIjS+wMlikm9GPOWrXsdADC5kdwyexqEB2mIql4QgHWPQqrDIIHTettrkCRqPk9T8UULV1JuFXLNoBDssQQVJT8KlSp+RwGL4VNSiaPl+hhOyCHjvASbho0aY8rcSV6bGTAUiMmaixZdJmQxyYUwHDRfBHywDizsDdUcP+Xicn8FEp4YvusMfBffBsLZJjPI7Vbkz3PRRZsWsyI/OBUxqQjboQiG2KM9HtPbAKX8="
+   "e": "j70cRYmo4oaZhHyIiyHEpukx/6zFhfESfFFe0a+olJ6UxSnrRpT/2pOb2aRSjbsfh+HuLcqRz34weel+ZVstR7AKN4sVTNhpJbeaZEwmJfxS4KhUJA1YatHK4TSYnj6e+UWsdPSWtJv2Qwlfngq8dsQDZZ1uOVgBrzQ/ijy69QIAxP9ECKRQmCnHY+mZdARt4sqkcWaSnPe2xMCJBP7sGv3NiKbB3LuC5kclGcO0caicv/bz4UG0fnHy+//bKBxZODSGpv0l5IgcmmzaAW1/OkTTl4HRe6w2cRaZLFTjjyuKPIFHucyPBdde7pHTXq9sx90JPkOT7p/SY9n5e2qMPtoOKsvk8nyTHr9JYCQ0V4UEJGnmZrxQHzKsTnq0JE9hPh0m8AImJWQDgk8usKbV0ememmp6bs2DlvqQ3lbKZLoTt1M="
   }
  ],
  "paused": [],
@@ -32,8 +32,13 @@
   "text": ""
  },
  "app": {
-  "css": "",
-  "texts": []
+  "css": ":root{--neon-cyan:#00f3ff;--deep-black:#030712;--glitch-pink:#ff0055;} .gate#mnt{background:var(--deep-black)!important;background-image:radial-gradient(circle at center, rgba(0,243,255,0.15) 0%, rgba(3,7,18,0.95) 70%), linear-gradient(rgba(0,0,0,0.8) 50%, rgba(0,243,255,0.05) 50%)!important;background-size:100% 100%, 100% 4px!important;backdrop-filter:blur(12px);animation: fadeInSys 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;} .gate#mnt .gk{background:rgba(3,7,18,0.85)!important;border:1px solid rgba(0,243,255,0.4)!important;box-shadow:0 0 50px rgba(0,243,255,0.25), inset 0 0 30px rgba(0,243,255,0.1)!important;border-radius:24px!important;padding:40px 24px!important;position:relative;overflow:hidden;max-width:90%;width:420px;text-align:center;} .gate#mnt .gk::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:conic-gradient(from 0deg at 50% 50%, transparent 0deg, rgba(0,243,255,0.1) 60deg, transparent 120deg);animation: rotateBeam 8s linear infinite;pointer-events:none;} .gate#mnt .gk div:first-child{font-size:64px!important;filter:drop-shadow(0 0 20px var(--neon-cyan));animation: pulseIcon 2s ease-in-out infinite alternate;} .gate#mnt .gk h2{font-family:'Courier New', monospace, sans-serif;font-size:26px!important;letter-spacing:3px;color:#fff!important;text-transform:uppercase;text-shadow:0 0 10px var(--neon-cyan), 0 0 20px var(--neon-cyan), 0 0 40px var(--neon-cyan);margin:16px 0 12px!important;position:relative;animation: glitchText 3s infinite;} .gate#mnt .gk h2::before, .gate#mnt .gk h2::after{content:'SYSTEM MAINTENANCE';position:absolute;top:0;left:0;width:100%;height:100%;background:var(--deep-black);} .gate#mnt .gk h2::before{left:2px;text-shadow:-2px 0 var(--glitch-pink);clip:rect(44px,450px,56px,0);animation: glitchAnim 5s infinite linear alternate-reverse;} .gate#mnt .gk h2::after{left:-2px;text-shadow:-2px 0 #00ff00;clip:rect(85px,450px,140px,0);animation: glitchAnim2 5s infinite linear alternate-reverse;} .gate#mnt .gk p.mut{color:#a5f3fc!important;font-size:14px!important;line-height:2!important;text-shadow:0 0 8px rgba(0,243,255,0.4);margin:0!important;} .gate#mnt .gk::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:3px;background:linear-gradient(90deg, transparent, var(--neon-cyan), transparent);animation: scanBar 2s ease-in-out infinite;} @keyframes fadeInSys{from{opacity:0;transform:scale(0.96)}to{opacity:1;transform:scale(1)}} @keyframes rotateBeam{from{transform:rotate(0deg)}to{transform:rotate(360deg)}} @keyframes pulseIcon{from{transform:scale(1);filter:drop-shadow(0 0 10px var(--neon-cyan))}to{transform:scale(1.08);filter:drop-shadow(0 0 30px var(--neon-cyan)) drop-shadow(0 0 50px var(--neon-cyan))}} @keyframes scanBar{0%{transform:translateX(-100%)}100%{transform:translateX(100%)} @keyframes glitchAnim{0%{clip:rect(31px,9999px,94px,0)}10%{clip:rect(112px,9999px,76px,0)}20%{clip:rect(85px,9999px,51px,0)}30%{clip:rect(27px,9999px,58px,0)}40%{clip:rect(115px,9999px,12px,0)}50%{clip:rect(3px,9999px,89px,0)}60%{clip:rect(76px,9999px,43px,0)}70%{clip:rect(102px,9999px,23px,0)}80%{clip:rect(15px,9999px,67px,0)}90%{clip:rect(54px,9999px,98px,0)}100%{clip:rect(42px,9999px,11px,0)}} @keyframes glitchAnim2{0%{clip:rect(76px,9999px,12px,0)}10%{clip:rect(14px,9999px,89px,0)}20%{clip:rect(98px,9999px,34px,0)}30%{clip:rect(43px,9999px,78px,0)}40%{clip:rect(11px,9999px,95px,0)}50%{clip:rect(65px,9999px,23px,0)}60%{clip:rect(88px,9999px,64px,0)}70%{clip:rect(22px,9999px,110px,0)}80%{clip:rect(94px,9999px,45px,0)}90%{clip:rect(31px,9999px,82px,0)}100%{clip:rect(59px,9999px,19px,0)}}",
+  "texts": [
+   {
+    "sel": ".gate#mnt .gk h2",
+    "text": "SYSTEM MAINTENANCE"
+   }
+  ]
  },
  "custom": []
 }
