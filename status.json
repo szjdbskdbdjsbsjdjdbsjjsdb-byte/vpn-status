@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "5F/fvJcY0g5G51QO3uigOYaC91YdDj6s1fVdIo2R94DbEVGo5u9WO4aG6QGd+A6VzH9kXcB2h4MFG5ENuyIVNhMmlRzhFk9qpezPV/rA/2cYyR57neCvbn1smgnI/kzSaezTOi0+oXj+Xoyk64kCKcwvkn5JDCRw/HTkkO7C1RdCTLw+/4aL0JmXEzQsrlxezAlGI8qgKXo82rCWjwlUBdO513puK7n0xWZcvbvpz22yErtTVcUIoavs6rLBLfjmffkmKq7K/LVYPD84nWh3AO+0V2bmIG0eaJPsUopZfUWTQGTGZjY/WrCCSb1pnfKw7CgHZIaf+peYeLT5X3joNb8yUPF35tp6e2SPH46qe078ydy9AXFtRAitpLU3O862Au+Fzqvy1GDLBXZQoWsdTmBTckhkZHSVA6AamlpwC3uexBzPuvjw6gfRD0HsjzcGZPVC6UpsbQrxI91VhW5VFDvpAA=="
+   "e": "/XTRt1q0WT/3jF+MhEfjf0RQPOfNKa7RxYyxqk/Ypq9gpOI+KUJ2lLt3DxJwY+3O/Ld87rMqV00bY1Ra5ZsZnGCowuBcaYpNlwEj38aL/5am1tuRw37LXbzBzZP2zh3WEaNp8d7ujTyxSAooaFLZgZfVu0fXhxBc2nIOzyQ+LG2bzZZtzjMABwPmEi/+ZsAVItJhxttjZ8K3wqiHvgerfkxhB8qn64UGcuZ9d/ShhrPb0ISv4DJFGa6RGx+nXt37A2Esz4aqIcIBttiSzk1h14A7NmLz7q2fx8/MLcG8NgIz1kPXrpPitavFQqkQVoBVJtdaYp6fXChIoXkGO9Nq5OyrkwRissannBxsVkPLD1TZBrVKAuIe+293qI4u/IhegEwHXV/nQRTI3S5U+4VN2JBqptmEjfBZ4zBpphvBUgw5qrUGbWdzs+cgKEMSBdKYIuO9GqGlPxXZsgldI64HlLoW/A=="
   },
   {
-   "e": "6SWijhhfWanw8zYLaJxr5MXAiiNeT9Os4aCKCD9n4ZTKXV7qoLlQUThnLlIbMW1x6mYr8VH6U5n/FEUe6i5gxhZsPHMu81L0TIt33lOwyJ1gwjbg6XgUSt2xpL/oq24ETzAP3+A714BPJvYbR5etc3i/1tl8F7bcDm2iPWxhTHp2Q/v1vwnqrji0Y7wSHgvKkYetCEbjThT6XijNrGWmsa2roRIQzr+z8yjz/6LPE/QHpkrjrAgtWGb7IfWINI53m3uIrLsPPWeFl2f1WPP7K2T/u9vcWkJPlRQSuWN+0bIuN2lZXCp2XLvY2T4el9dyXcgTM9RTyG895GdXti+p+IVqw47F2XCTBW+GlOjaHLiSRQjVOBJveblss3Rc7UJW9e84dhOtQ5mZ2IKhaldwu1sQdsWA+MnhMkj1SBwe5t0ghe8="
+   "e": "NH4Td2NyITqFnMgb5hEl6od50nmc/aMJYhA6IfRE2Z8+t/JusK6I8M79TpBZDsiSCUyrg3pgjcYKuClBJTlWy78J78UQflGEa+O3dd8jMILQIzvz7clhqVzfCC0chD3dMvKEg9EwxK5GhXJ1AwKebdGWHbeOBkkdbb1vP9c+gydnwPRa0CCw1B8pXd2upVR/qfrL9LXc1b4jm8u+Fz0AhnxBvFtw3ul7PUVL6bIfZTAih7KvcgG1H21CynSH7tismWFK0WrLwCanEVPm9BidXaoIDklBizRq112fVI0iqqM5A+a1MoLN83c0geJ1lDflHv5L2xF7aaNOYgmCVXM8xdsO7vc2HnWRZH0vLOYVZP1ArSfhFJPEzYNLhv1CUyYXZid4bba6YczKyvxs5isqyL8+K7cpJrYfiTV/HPyi6Mfl53Y="
   }
  ],
  "paused": [],
@@ -32,8 +32,17 @@
   "text": ""
  },
  "app": {
-  "css": "",
-  "texts": []
+  "css": "#mnt{background:radial-gradient(circle at center,#071a2e 0%,#020710 70%,#000 100%) !important;backdrop-filter:blur(20px);position:fixed;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}#mnt::before{content:\"\";position:absolute;inset:0;background:linear-gradient(rgba(0,243,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(0,243,255,.07) 1px,transparent 1px),repeating-linear-gradient(0deg,rgba(0,0,0,.45) 0px,rgba(0,0,0,.45) 2px,transparent 2px,transparent 4px);background-size:36px 36px,36px 36px,100% 4px;pointer-events:none;animation:cyberGrid 18s linear infinite}@keyframes cyberGrid{from{background-position:0 0,0 0,0 0}to{background-position:0 360px,360px 0,0 360px}}#mnt::after{content:\"\";position:absolute;bottom:0;left:0;right:0;height:4px;background:#00f3ff;box-shadow:0 0 25px 8px #00f3ff,0 0 60px 15px rgba(0,243,255,.6);animation:beamPulse 2s ease-in-out infinite alternate}@keyframes beamPulse{from{opacity:.6;filter:drop-shadow(0 0 10px #00f3ff)}to{opacity:1;filter:drop-shadow(0 0 28px #00f3ff)}}#mnt .gk{position:relative;z-index:2;background:rgba(4,15,30,.82) !important;border:1px solid rgba(0,243,255,.5) !important;border-radius:24px;padding:36px 24px !important;box-shadow:0 0 35px rgba(0,243,255,.3),inset 0 0 25px rgba(0,243,255,.18) !important;max-width:90%;width:360px;animation:glitchBox 6s infinite}#mnt .gk > div:first-child{position:relative;display:inline-block;font-size:66px !important;filter:drop-shadow(0 0 20px #00f3ff) drop-shadow(0 0 45px rgba(0,243,255,.85));animation:cyberSpin 4s ease-in-out infinite alternate}@keyframes cyberSpin{0%{transform:scale(1) rotate(-6deg)}50%{transform:scale(1.14) rotate(6deg)}100%{transform:scale(1) rotate(-6deg)}}#mnt h2{font-family:monospace,sans-serif !important;font-size:22px !important;font-weight:900 !important;letter-spacing:3px !important;color:#00f3ff !important;text-shadow:0 0 10px #00f3ff,0 0 25px rgba(0,243,255,.85),0 0 45px rgba(0,243,255,.6) !important;margin-top:16px !important;animation:glitchTxt 3.5s infinite}#mnt h2::after{content:\"النظام تحت الصيانة حالياً\";display:block;font-size:15px;letter-spacing:0;color:#a5f3fc;text-shadow:0 0 8px rgba(0,243,255,.6);margin-top:8px;font-family:inherit;font-weight:600}#mnt .mut,#mntm{color:#7dd3fc !important;text-shadow:0 0 6px rgba(0,243,255,.35) !important}@keyframes glitchTxt{0%,92%,100%{transform:none;opacity:1}93%{transform:skewX(-14deg) scale(1.02);text-shadow:-3px 0 #ff0055,3px 0 #00f3ff}95%{transform:skewX(12deg);text-shadow:3px 0 #ff0055,-3px 0 #00f3ff}97%{transform:none}}@keyframes glitchBox{0%,94%,100%{transform:none}95%{transform:translate(-2px,1px)}96%{transform:translate(2px,-1px)}97%{transform:none}}",
+  "texts": [
+   {
+    "sel": "#mnt h2",
+    "text": "SYSTEM MAINTENANCE"
+   },
+   {
+    "sel": "#mnt .gk p:last-child",
+    "text": "نعمل على تطوير وتحسين خدماتنا لتقديم تجربة أفضل"
+   }
+  ]
  },
  "custom": []
 }
