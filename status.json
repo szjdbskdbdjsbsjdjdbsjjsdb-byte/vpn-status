@@ -6,9 +6,9 @@
  },
  "notice": {
   "id": 7,
-  "title": "تحديث الموارد",
-  "msg": "تم تحديث موارد التطبيق بنجاح",
-  "push": true
+  "title": "",
+  "msg": "",
+  "push": false
  },
  "update": {
   "version": 24,
@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "GTkL4m6CQSXuh+9bS73UfIu2Dy8+BwODW08NPDabNOMYZzlqOIaeAqxGYOmO7yS8M3+gmrAGcYwxdYFK/WZGNcaTVQqXhHuTCWdcI6ZvKhAAo4Cvoq3GpOzn6b/pI6Ykti9+MOmcfc8wT8TdHKBKkQ6I2mGTUJuQmiSFlVX29fourS6nX6fiuX8aj9LQlWCwci/QhlLQKd0agvTlbN6ZEyQrnHoi9GMeGktzi2YsI4Yt3HD1V3iiNFGam+E8+KEW7bghLdWYCBRjC+/xldn+02YnBUCUXPVr7l1imAZikvlod3m1aNHoB7ECxvFZI2Le9RzT1iVXa16RY9UVRGw/XGhdDckCcl9r6inI8G0ZQO6ZmE8zyzK1QZ6VoQZ1tZNH6hAfbA9hxsZEzUm7KqEfvWioL9eUuRG/SGYibXHe5sPlacll/OFl73syJJLOz0tSzOot6E6FiPXOFw98HjJGHhf2Ew=="
+   "e": "5d6qsjS9z1uwQCCgCHE1yeWo2VnwswrqLi48a7JOQ34DbPQgi0biOBcIKqJFe9OE5gtXxc3F91OshYHIBFlOLCxnvqnfe4P+nnNDm7DfBJtKyLyul8YRi2Yi9T0Zs8I8sPp21TLWIu1U0tRiPyDWCfjpob/9X8Jc+49L2J1RBz+fQAFWYj9f/RkRjwlO3AUnuDLiuN2iMyYNNofa3Vkl/g7LOvtHr6S3PS+kjycJ07hrqp4oQuZgDK19evArhgbMgZerODKDstZsiHucddRnOomfbOkm/NBazuK5uw76nO8X8rFeIjKvQY2wsNO7xNQ8Bbv43dNlH8sAcSyUvpVSJ4PyYZ+mBq6OY+ZCBKQWLugeCiYee5NMhehCGwm7oHcU924D1+TA+XHquWBUteFD3cI9EP1/gbgHf9yGSC8qSoVLGK+h2H+dElk6XDiPd2BHtekX5keImP2g9vQEMpByaK5p8A=="
   },
   {
-   "e": "GEM/6BnnpKvwLwHRmkFwuL9w6Q9gIqzcNZKFGPUhph/I1M7ff8lI8A0+wy/hlaXhTNmewq2pRXeG58FWqTEKYotN7HHFEnHE9ocAxQDErsu7S5fPRldrc5WJ62bkmL43251tGULxQH+xzxJRQTgQXuYyl9doZpfHoUgK8s5FXEyz6tAo7zgyIi/4fTFkaWE0oMIimo0w8q3mTqXWkVHBWKEa5mHHPsFg9II9drjbHtUDxZZBxJFx/icZ2H9EEBO2CPS2KVQI6/zEIyqfKU5Mujd3GHHiLIBq1LH9atC+h8NJ8GhVziq564ocWAv/LiRqGWIvw8U34lpDBEtFHB8nH2NeobBnudjrK1IiDghA9X4/v1DV0E2N+kwOtT1hdnAp87P+PFAwsM/GSdRZWG25yvQ2BhtQFlOi3rwCn8Wd9sTpi4c="
+   "e": "TYDqFYGNxibarHI+sN5tt6RJySf4ZT08vtp38PmeolJv5ApfYJM4QNQWD2mk8tFN+5MPW7jtA/qi/jMoOPGENoVR7AWiDgtgDAMxU1LmC3HBfqFDFcm2jccPCWislEcgbfZmfw4DXe7DcD8kiKN1PTsNpnWOS1uxc81+Sj/gU1iJTXlgW2mtU6XgxWTv9bOrX+YXO8O6D23PAMlLYipisTqby0yy/ShWoN7c1mfH3nkpqRLv5OGZmC2/QcKOKm2pYCARXS+5c9cxtEzIL73dy8Wae6qU8cY1ExT6EAq0RKJ/m6PdTs8nihft9P1q4QCeyPI3Xm3vhCYLF7Lj36qhuLAVfGXtQYYgNmCOdIOahPyIMC4c06SOfe8NbPTqgz6ITrJ9IH5FBa8kC/OtXdOJDcYXrJVPwGJmu02ap8u1Lzgdh1k="
   }
  ],
  "paused": [],
@@ -44,11 +44,5 @@
    }
   ]
  },
- "custom": [
-  {
-   "title": "تحديث الموارد",
-   "html": "<div class=\"card\" style=\"text-align:center;padding:16px\"><h2>⚡ تحديث الموارد الداخلي</h2><p class=\"mut\" style=\"margin:8px 0\">جاري فحص التطبيق وتطبيق التحديثات...</p><div style=\"background:rgba(139,92,246,.15);border:1px solid rgba(139,92,246,.4);border-radius:12px;padding:12px;margin:10px 0\"><div id=\"res-status\" style=\"font-weight:700;color:#38e1ff\">تم تحديث موارد التطبيق بنجاح</div><small class=\"mut\">نسخة الموارد: متوافقة وآمنة (بدون تغيير APK)</small></div><button class=\"pb\" onclick=\"this.innerText='تم التحديث بنجاح ✔';setTimeout(()=>{this.innerText='فحص وتحديث'},2000)\" type=\"button\">فحص وتحديث</button></div>",
-   "h": 240
-  }
- ]
+ "custom": []
 }
