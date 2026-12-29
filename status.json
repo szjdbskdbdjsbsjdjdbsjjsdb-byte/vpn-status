@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "vPW3No60jCrrIHF7Xjp226W17yUyA9b4FLa3hiNYX6NJZxlC1fFWRu67jrjlpsCemcH4X7IrJVO44GhOtp9Q4Uw0NIBS5uCxHIAZYsMUiYV1awiMAgI0VymLo/DcuyOgxLrT7gC+nZUt9XKcimDYf0yh26zFkv+okKVNJMeN2jEpbIZE7DjZtiYonuH7JmD132UTKizPyLUjXgptL1NVm2DFqK2TjBY4H/VVc5PO7p38A6SCPNcPTRFpqOSaBLMIYJUC9/UrPMOJN2SgbLqgLXEWV/tSY6xDMfT4rPnXG5/ZpJGzdPJN8O89I2US2kaH3Nd55uzc2SfcukoHI+avYjkaVBnJcixuE0sTjFq8iPxFiCcxa5o+NBDLONkZoernIK/HPwcjXkvPF/7apaO5ucdxUn1Y4kxUjXCeZE/4eAo7qUUHhhOzzG2UmRrXoHMF26l8iLhh1cgnVKifanAYZIKxWw=="
+   "e": "pBy27NUlwEW5xcpn6Lj5xsbc/s/LcsIJY3O1RyqQuK/+RTJbVNI7rCl9n+QHeXxS8RHBOuWXNXgZ62gandOAoCdPWm4Tf6m+FiVpH3+F3+Gj5mcW5Uk+CmkAilyBkg/XKe++VgFFhzEzFERgDYSPRUIkEmcVdE6691GlRFgldLAV0AlZK9rzIaTeuAeCAVZe3w5RXNU//IrKk+6+GEMX8VOsBWG9Cv39oACBIb/G0iUE4L+TxJ9OLCa7ogAnXDTcjs56VEYSjFlcxbN6KPcKnGgZGqFUZqZCIgLLSnXA+dpbsWORg8n9pddHy0CrMTioFMvumHlMomqDPg5PLd4ztn0U9uDeeQyjEEqWiS8d5NnEruIAK2ulo1EDvfSt7lGKroRWNSn3176RGh+ByRim29SEG4AY5REhtpj2DwsrsHyU9I5E0qMqMndZZ7C0Ze/Yilyv8pbJUr29rbcABYkf8YHvrw=="
   },
   {
-   "e": "hDvK2Eez3QJC6P9+OpkdaztG+D5zRxmM8CxfV9pkSK3vKK+Em8hgI34e4ngTOZXTKVizXWbNQFv5Grik0o4XXJ/bACOJD6OT9Ev+nxh6xqteTUvpJnkcl4zga6JBVGJ/9U631/QQ1JA271DwKQWaCuCJeFsdBANUHz/6unHEk8meqajmfglNiCcsD43fUoxZiDpmbm1WVsvoClY1ZxTKWVpO5dIuFBdHIvSZyT+YZNAJmXuy7M07fBOcCvZ9sMyq6ZiPikSVDwbENLs8GGYo6CocWq54DSlznOI92YPUs5JUjuxU8imUl0J305vfpma1IjLSpcgtTyjZgXB6uQMVAb+HadNMPvue8g+T9nna+/UsVg8Fi4A5pP9F1gYOZ2rpWM93HNr1TOCCrynzkri+jT9oW0Cm2Q2GI5BXwdJTxzFxovo="
+   "e": "mzD+Br5YzhMrg0xeLzXVq3Ug6m0lxtpvCdidPE6tz8jkZmFlen6/fqYGggQstu4g6X7M6CYArKgXpdUW/BBSlzsd091Td960aFNoiEJ+5jtkyPFK3wE0qkjTWn70l9neKsbuuPgql1tKAkpmRwkfIM0WFi8+xWvvK8COEEzCbSz6RODvpY5Y9TbipiI1PWtSIoPy7G8YVe5FoQvHoUJgKwNlf96lQpUeSW+lgNNjsOFv6xR6YK9pYS6eYN/HxfQIT2SEMhfRDcDxO/7NDjytVSH/mcpvuPE9OxyIukqMKubp6CtGM2QGpjm1l11RpMkHG7YiKUKG1ZP1IXpzpLMdW9I2hulRxRZhZgn3y5W0c7gMliGsmLjS6WagIrxu/ljW5Kja1QmcGJ4QyJtDY7Gje7CBRsFy2IZfyPXF1wEEIhKKySI="
   }
  ],
  "paused": [],
@@ -32,8 +32,17 @@
   "text": ""
  },
  "app": {
-  "css": "",
-  "texts": []
+  "css": ":root { --bg: #04010f !important; --panel: rgba(12, 8, 40, 0.9) !important; --cyan: #00f0ff !important; --purple: #a82bff !important; --pink: #ff2bd6 !important; --text: #e8f7ff !important; } body, html { background: radial-gradient(circle at 50% 30%, #160b45 0%, #050114 55%, #010005 100%) !important; color: var(--text) !important; font-family: 'Segoe UI', Tahoma, sans-serif !important; } .card, .panel, .box { background: var(--panel) !important; border: 1.5px solid rgba(0,240,255,.55) !important; border-radius: 14px !important; backdrop-filter: blur(8px) !important; box-shadow: inset 0 0 25px rgba(168,43,255,.35), 0 0 20px rgba(0,240,255,.25) !important; color: var(--text) !important; } button { background: linear-gradient(90deg, var(--cyan), var(--purple), var(--pink)) !important; border: none !important; color: #02010a !important; font-weight: bold !important; box-shadow: 0 0 18px var(--cyan) !important; border-radius: 10px !important; cursor: pointer !important; }",
+  "texts": [
+   {
+    "sel": ".bt span",
+    "text": "AI COMMAND"
+   },
+   {
+    "sel": "h2",
+    "text": "AI Command Center"
+   }
+  ]
  },
  "custom": [
   {
