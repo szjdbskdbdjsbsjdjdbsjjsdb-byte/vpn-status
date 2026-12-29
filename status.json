@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "PF8nMuz2ZL0RSGdyS3d0n2plGgEgbfNZyKG3QvkhUfHviD1ATRv2LPpf07O5zPZGMOg0UOu6UY30LjPiEpT+MjSu6hxNqQQ2PN4WJWCNHQoqetOtPURNe356Tj3Y9fyb2ppGadFux8yJ1VtYeHj5x79v91YngVSNWFKGOitSLN/as1KwKOot/o4JweXu6jfurA7aQ+/KGpQWcLcZp/jp6tKqLe0UO6Y+zB8xtcyxOHqvHFgNaRDD1e9T3vSo9FXPaI+zTN4zgjBtgfsfskU189DS51Vl7A8uGQmUDGF/mR+xsPVVMIuX1nn4la0uW50Rkw/fWVqUEoIwocCtPMglOQd58Euy8X71fZkVZ0yFViy8RMs74LX8Jjo0lbu9VQbUCMNYNFtmKwYANT9yj8nsIsGsZQNu/WcqHWJNwvgT7NvzK6zjdlE7dNEEbVcXTymA6odHJcFKsPmG5k4PX1BUr6v+SA=="
+   "e": "SJ47vQgjYf1Yx4vbeBYPsFCVq9rg4IZofBE5EjRQPAzB3Loqs41ADFTq1pYCBnWal9J4JZmuAWxp/iUKea/1mcbtSDC5T2ymL1YwPnoxqzbJ84IFdU0p6mZkHVVZPQv7Tvp9YEo/10UfD19tDH6D5lkWGY/8wF8+yau6NzdH5rZs/sIIOkXH2XG0MMpwvLOjysLTjB8Gbs022YVp6eL/ryOguGa14/Ot8vktim6+2ZBH5UyvV1QxHU2Vwrh5C3HWf6OujALNEs1ouYAT99y3q6mNWo8VB41u/ZI9Wc1AMRC44eDHgDttJorZaoOaHyBqfq/H19temqMfJvpGdkCy5ERV6czItx17vhS74MjCEEg9ir30ubim+JB7j5xVlKnLx/PtD9L9byehrJhACFOK8qsYvey6uxpIHRYm2m8BkjJgF+KmWvE5nRD9LJUITB9nQnsN1InD4zBM5fYg3ZAdZkf+6A=="
   },
   {
-   "e": "Zu2UKNxYTo5qWCmqeVZ9v+rMjLQQXMrwvQw/vsH8PvBDgCKfs1erVjPun7kQ/2WmIfZODq4j+i6KMe0dTukHuL2FQtlGK4SN99rxyeaFJlRqrKH6nCz9tdxDxdFz4Bpn1u43Se5hqC91DC5PNw/PU1qpfuDMe1fYOYXzUC1Fge/tpoAFNEbtmqf4CX8uoOTYdiSUa2Dy6DSfFTBqUY/XsQhHHsystYcPUcGsiqUdq7JzKPQ/mczctxH/VjqRQ44N9nc8hFIbxUedgHZ3X1L1BHy/gBRhZDdMg7OR9BSBQTSW4ukGAp88CJwFPBvep2E37femluRSsN34ztbheHwQULqn8MsqtlhgeZ//tLBGGQLRKErlpFl2+WICuPf7CtIzoRysCbyk/W4rizlO++h1YSBOAMLuWHvHCKwhjw1/Ul5Xoxw="
+   "e": "lwpEH0idbocoF7Arr07V3FvMBa+CvngKApkK6qikh5ZlpJ8rlKEO6MjqyICh1uCTDFuhn53B/rDDFw26ldg8eAFdeBwaIhCPn7MiA5ld/7ECmfkoAMugHIUB+ggDwWZCzUCZMhdbaGGu6TzQssoUQJTPqHulHnaT/F0JRmSabnaN903QZHzoyDKWW0v/QHaoCoThu4pllrgwnN0+yhmdeoH9/WSeIjMV4lJRq3dRozxtedN827RF6jzeJak6YfVHKmEjDsoyIEjhzPWGOx5/riK607XvnItVoXqbQfFcHYPN4rwnvZkx0Xt+fhCZ/wDS29d1gip2N/XPqclqaHvh5LGC8aOgFwszKCLXLcDbR/4GpgHLDLrtOuQOnT313VXU1DXkFBClnLAeeVs+antL4uf3neAmILjJPEF4Z/MCexNev8M="
   }
  ],
  "paused": [],
@@ -35,11 +35,5 @@
   "css": "",
   "texts": []
  },
- "custom": [
-  {
-   "title": "HoloCyber 5D Engine",
-   "html": "<style>body{background:#030008!important;color:#f3e8ff!important}.card{background:linear-gradient(135deg,rgba(30,15,55,0.95),rgba(10,5,20,0.98))!important;border:1px solid rgba(6,182,212,0.6)!important;box-shadow:0 0 25px rgba(6,182,212,0.3),inset 0 0 15px rgba(168,85,247,0.3)!important;border-radius:24px!important}.cb{background:linear-gradient(135deg,#06b6d4,#9333ea,#ec4899)!important;box-shadow:0 0 35px #06b6d4,0 0 70px rgba(147,51,234,0.8)!important}</style><div style=\"text-align:center;padding:10px;\"><b style=\"color:#06b6d4;font-size:16px;\">✨ تم تفعيل نظام الهولوغرام 5D بنجاح</b><p style=\"font-size:12px;color:#c084fc;margin-top:6px;\">تم فحص الربط وتطبيق السيرفرات والستايلات بنسبة 100%.</p></div>",
-   "h": 140
-  }
- ]
+ "custom": []
 }
