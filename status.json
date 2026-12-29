@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "wOaU2tp0X3I7sIopYdULwkeIgej58fFmvsq5ToloiyyT8Lf3uBtcF2tjN6fJPTtdeXpjretwa+6sIf9ybTHY8Vzn6at9ENet7yNAGc1HdC5CwLIKXfw0PMtRDA9/ldQblFaEcokdKAjG31rlAXzGGLaZe9lIsG0xwgp4WA4p7j3V+T9WHGp2FHgPeNPh7MeiTkatV04gp7hHvj5q/y4Wu12VCph1HhCIT/L9GlPg0KhTDNIwJERQaAs/hsD0RHBGOipkXye5EpI5D6j415y4Tllp7hvIPtclkir1qEtlyB7lQRkWMav+wQbAiorTai+ZWzl6gtbhK4+sK/QZ9nB8sxo/zgN0Q8snQiBD3HVqHCLNzmld3barHupeD0lWgyQwdq0UltNKbpHIsxBmTxqoPGU4FLlwOv8wCBVlETzfcf6QxaciEKNjbA3NL1dpwnVM0q7idzetENbZ27FituXbGz8qSA=="
+   "e": "3AjD3KfhRiwJql/ysd3mhv/9LokOTsmi9rach3D4Zw6yf+x4NeZ6DjRtpS5oA2pqOBrswrqlX3qryqm7QXjGZxJJzmo3Snk/Zttj5R1VGCjNuqZTLuMSJTY/dbt61KTbPgeaulPOLQ64lCbVzSQxr5sjQlE+XnzL4ZTrbaoIzd0d5cQvs28N4fWOhKn4OCofTUWND6kJ/AKDaK5qvBPioECCl08AKZp5VG/rg2M0rZTG0Ad5qaaNTrnn2mfAOxuCJ6Bpp5H5O1DCWN72bgVW+XZv2jYdl8wVV0ye4GuCoh8gzR0SzAA1gHd5aZFz5gFZ+yEc3zkDTk+XgOh6NSiKbnHZjm1aA+MY0e1TQid16l9CaOSKlQVgL2Z7BbpfbOXZi74KFqeqhvaFRVN84a3u20pj8+5MqNjhU0QyrRJ6WBQr4ACaf35e2i4iM2K+JrXoKODY9sc1RGosWJp0QxDt4J1C+g=="
   },
   {
-   "e": "cJ7lD/s4COjm+p9LtJ9dyQxhrQ77GEaAlIQQySaHtrfHqFigAePaLyAWgBpOctQUPmx13LHi3hfNc3mvAYEoMe0QWJfvPB5A6SYsUGL7ObVpCPSZ2pUeCqh8CZYDa8TteQCYB6Fv7dthrVHZnfzD1O1v+EazzLki1F9E6iH5VIPzYx+SuOv11JHLwWkxKV+TPmUzkqD61abFijxcf/bMa6imNGXK6UQewg6Xbi+eZjvPvDOvZNsns5x6DLQs611hfikB+BfnPtgIkX2MH/5DKlM2knClRK24KzgrEWwaQ68eqNfETYlHwDSlUTomvm0fPImEDbL4S8bqOD1cXbJ52/2QA2apvJRzpbj3XXNpk6zAP5DhyvDHQLNv6xPTg7QF6AvIUCS6B8cVxp2sTGXUUOCkV0QrBU9wBYqnY0CADoQj5lY="
+   "e": "1hkHlFX4HftMqKkBg3AbvZ7mdHh0dZbacp8+fj8rDUzVhOIsMSPuKMMwm46Ip3OiTyvcFl5gr7wgeuem1eclXodddhOie9ynU+zKr7HIWTkP4mxpW21wF8Du+finQW1Oo6ao42JhCGQpVcoKNjamcFjNKxH8vp/lGYZ4prb/xFBrefl+aR6vC/5e+vuCVz5Ahn4+W0Nlseqd5FwZzzrDuzHk6Gb7OrisFl8KWNMq5vFp+Mvf+MmmC1oflYEOPusN91LEfvpB0EZq9MFr0GBjplm8L3y5kdwctjp64jd0Vz9I6tuKPYrImsenLtp7jp6VAlM8KG0rQib5CmYtcSUELELLK/IdxqkmC/V4Tq3KZ9dXhlGuOw5QADkpwpL4jx0zWf1E3NvHWd1CKIhCyyijBmO4R/W0GT2yaZMrruPEJiRGh48="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": ":root{color-scheme:dark;--bg:#050505;--card:rgba(20,8,12,.9);--bd:rgba(255,0,60,.4);--tx:#f4f0ff;--mut:#a79bc9;--pu:#ff003c;--pu2:#c7002b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}body{background:#050505;color:#f4f0ff}.app{overflow:clip}.hero::before{background:repeating-conic-gradient(from 0deg,transparent 0 5deg,rgba(255,0,60,.55) 6deg,transparent 8deg 11deg,rgba(255,80,120,.4) 12deg,transparent 14deg 19deg);-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 68%);mask-image:radial-gradient(circle,#000 30%,transparent 68%);animation:hspin 60s linear infinite}.hero::after{background:radial-gradient(circle,rgba(255,0,60,.75) 26%,rgba(200,0,40,.3) 44%,transparent 68%)}.cb{background:linear-gradient(135deg,#ff385c,#ff003c 50%,#b30024);box-shadow:0 0 0 2px rgba(255,255,255,.6),0 0 28px #ff003c,0 0 70px rgba(255,0,60,.85)}.card{border:1px solid rgba(255,0,60,.4);box-shadow:0 8px 32px rgba(0,0,0,.7)}.pill,.pb{background:#ff003c;color:#fff;border:none;box-shadow:0 0 15px rgba(255,0,60,.5)}.nav button.on{color:#ff003c;border-bottom:2px solid #ff003c}",
+  "css": "",
   "texts": []
  },
  "custom": []
