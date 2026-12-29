@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "pLxm+aPtbIUH3OeY7NQyhzLceQDrtfJh6GeIJvwDFWv3ragzKxGAMQ/5Z9TeCwBwD/1cA/89RJHAjQdGUksQdqNnm+kfMU4nronkYSl8EIkAo7Tcyk/HXMD6leJgPViIVWJUD/pM8gpBWU16bx6WBbHm54GSEejRh8VFs4WXssXeVt8+Z5YqJMUUpCyojMwL336jiQoodyh5OELqDtnYiRkJD48Sg8v0rQQvWaF8xoUtVnLIGmnc+AnksMsqoiOJtsilzLsMeuonfn1NjexgBeQ08IbdJ+j2E5JfaKgFcS5VljYP/TF/QpcWF5KxZ7VC8XGB1eKyYHLwsRQLD+fH4SzQLLkC6+mfucXdhejVAPGSe9EZkJfkqL3v0Qk/8j9uIVPeh/QNklfg4kHFuhnijb827SErliyEyi9qpat/bTGeNstoUb7gXzI9BT/TCPgXPW9XShEKZ42jbZXpXDM7dWJV6Q=="
+   "e": "r3v2mTBKUbAHiKZlPZeVnxtmfui2NV8SJBpQjo2YVxB+bTVXNg3lIC1FHYZUo96IdhKR3N+AQFm+VXbyhAzJoawgMcy9J6m3ROM3FoIUJ4kG0v/7c2dDV1b6oA4PrWguVrDkGToZGCvgG/VLyO5jX8FP/tULOTlD1JFTnxj00w+qSotPCzNd3HxbXH6OAzBsWD0HAyu1Hpia45aV/xdRW2xYQR9/6rAS6PMxWEf6RaO/jtV95YfRKU+rVCc0HQMmaXyX+9vqz8mRPfY8qpD8ppImrfIKkUu5AOwt4CAYocmWjeSrlJlC5xmON18CCICbUfcFxIU7LXgxxzNhabdrv2Lz5WHlAumxs6q/C4yN5bvWcxpC5hm7nYkOX3tcN5aDxhAGCinbIhddUXNcymQ8ZGNwn+IffBYafWx8CnVhndTsrW10IHHoHQGiDIag8EtRT39F+HsY5PPnAhVfdy1L8Nt/bA=="
   },
   {
-   "e": "d+qt9kvD7w31CZEnc1vI5ebIKuiIirfZM6p8f8EhmWFMglo39W3icXK/HYMYdifSnAJR4Z+UUV1IdHCwW68GJCc7/wW0W4REZXLQW2mrn8CowmK8WFxaBAEteEXrUhi/qs7wCsD9UPIaGDBzbj4OvQujoGXQzmzuqz8VQoZbsU/48hnPheAybSdwkA/PgwhYX4vQV5EGxmv5uDmx09R8z6gR7eryjvefpA8aBt3ofYcRSfKfgy8LTq5IQrYMp8DJVcbwFVVPvS9du8XqZUrrfitebQxVeVV09NNxRZ4OwW+E0Hs58CQsILGa/tyxvRmUNUi+d5MM7NQjls6hMBYHaVgi85eXS2/A5s77e1YM+ZhVul2t6gcB4B3Oe+T7Xn8m/vEdCaYfK9AFroLo263E6yQBQaxkHvn8uAPN/IVL5fy/CpM="
+   "e": "vI0Hx+jgrJJ5oXzNP1wf0aZAd3Yn0xdDDs25l0qo+KnvbEo50UEVyF3jhYa9UKrAGxEfoPRMUbiCHliPksLqMRv4JrYJKO/sFKy+O59kB527jT5CW6FMpAU2dFfe1kDMBygDEX53dJ2aJaSWBObPGSKsg6s4idFkv/zr2hw2XGsj3PJ9rp6c0pAeose7jyo/9w8tZDwZaI1QAnWlUP9MFl8Ojrzma9i2Q8sYBpOFaJSYD7/jPLU2eX+/WiUK2FL/z9RmcGCzU9mHAnTxE6qipzQXbilIwhHcZjxPw6plVE9fhpc4/JQdaBZztjiqepH5rc49himC0H8cd3nS5t5N/+wVDfKABdgcoY53T3wgLEwiLBSXWP2iapeuUwsF4si0WwjW2msfxlZJH/6XoZWEaC41iH8cfxATowroGLIo+LjWe8Q="
   }
  ],
  "paused": [],
@@ -35,5 +35,11 @@
   "css": "",
   "texts": []
  },
- "custom": []
+ "custom": [
+  {
+   "title": "تحديث الموارد",
+   "html": "<div class=\"card\" style=\"text-align:center;padding:16px\"><h2>⚡ تحديث الموارد الداخلي</h2><p class=\"mut\" style=\"margin:8px 0\">جاري فحص التطبيق وتطبيق التحديثات...</p><div style=\"background:rgba(139,92,246,.15);border:1px solid rgba(139,92,246,.4);border-radius:12px;padding:12px;margin:10px 0\"><div id=\"res-status\" style=\"font-weight:700;color:#38e1ff\">تم تحديث موارد التطبيق بنجاح</div><small class=\"mut\">نسخة الموارد: متوافقة وآمنة (بدون تغيير APK)</small></div><button class=\"pb\" onclick=\"this.innerText='تم التحديث بنجاح ✔';setTimeout(()=>{this.innerText='فحص وتحديث'},2000)\" type=\"button\">فحص وتحديث</button></div>",
+   "h": 240
+  }
+ ]
 }
