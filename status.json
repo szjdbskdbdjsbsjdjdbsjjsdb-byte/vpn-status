@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "RoPM2+Ljn4S6+npP73Dd69CdRCXi/pAU53Iwm2UaX463rSTAXHHK+eR6UcNlZPkME+s7M+dKWlt9V4CGLKPNh3KnJJdRJDRyd7tqlVmUH9HOwRgrta0EB/yy/aHN/XYHwRPDmmDlFtbixVW4PjNtPXh9u+HRaa9JeL2kK0R6Z0/dnKvEIh386OAUwocSCyq56Ouhf844t20dWi6axo2F+j+dMGLo3ZwDCzCq5NA9b0wcLd6DiUv6oqlk7la9109gmFwB6uZi7s9wPZ+cIvr4+BG1gDxOB7sVZ8c8u3I/fzYqCgMTb8KRkoLnEk0aMUnPCA6pBxEUNrjAA73HvvmmPLybgUtb6jR6UqAO0aZ8EoyC3hl9P3TrjsMzaWeBylGBW/v3CDlkgAE/Hfz7H/yTt9/tTKLZUGSA89aksCF9KbNx5DfXiPdf7jYh9kE0zsbxa8aT+C2uuDgisZIxpy2KVYP70A=="
+   "e": "I5F1nkeBv66MtLw44e7l0lTyfNHdGnsudYpZhwc/32kh2xiCzMsFLqI40VI9ks77pmklQc1Z8HxLSSsjTkzvhonLyCBdmS7Og0QzzDVKozvL//QJx6qUHRgTaT6zSsORBBD5j5zJ4uCANClB2PnCocjgx4ykXxvii6Wlq3AsAPfPT0LY0BZi3XZpvMsLtddCh64s+b/8nb3FcQIWM8vcf8+33CWjzvbcAwuhd5CxYI1uMcL84KDfOQm7LNVvTPWuWJk5Dy300R+2FjgSDNc4bpNNV1yCEBViUAdpIN5748HrKRcAF9BUc3zqbQnLiLwIDF6W+vHD5iJ1t0ss0X8a3a0H4EXCE1cVF1vLE0AU2WUmLDXk3v2IpBeqN5yKugZtgSnLEraTaFJEirFVJPgODPejH847qbagZ9hAFKv5s6q0dpTBIvxRh5yrsZw+EDj+05LBhbkHd9xzp5seXmxApy7S6A=="
   },
   {
-   "e": "hQfgbeZHnnQtFBauUZYD9Ck/7HZeozfIVbPKZrCKPBCAdpGf3+tuCuAcSiKR7I2pWTomjmg+evjMa5EPspgIg0LIQ8slI7vompzbo+KOvq+G5Uam81kBVH0Fy2cli71Ob/pHlsR0adewu8mEHjwZkl5uCSGhKTnOy1fOzR2Qj4ML8S66kZKK9knve2siVOKSMQ1vOe1onh57n3jcRrB6MqHwjGcshZTl0TUklwekMTQejhrjJ8sFFK7B0Gfpb9DoPWe8F0STug8jx5gKGGWIImBZXNzkAh8aDDOwBGXBLCJcY0vo9va+1jF02pKyX89gEyoFbydJ6iny5pANKBo0B0Y/Wzbp/IbTwkzKoJQvGI5VoyRm/lRk6apS9G2G8Z114jBVE8hTfl2gNRD2jVoDZtuvoqqFM5utK+D+kA2JSbc0oB8="
+   "e": "V5MpvIect+OmLJ9FEHvue+RSDzA+NabwhtYufbeNXkLsMbuGCIjt9wqWx1Fc1f9DQnyUlWmfgwpXr6CG7gaKufMyeD+E5z3mlm2rAjg0RghryWBnszThnF31vdUV/Iy5MydSWHN9XwNjQ1oNITwyimj+VASQUqDfhOTCdeMdYhoXipIfMxEyo0lmC4IkdCZ560m+eu+vDhr81efu6J4CAdUaG3YR2vcTypr8x/wuIOiiNLUS/bgKclG6OhbGCLw+PNhYXvmbRoxDIh6cYudCQLg8xk4x903keXV40PAMeEuKqwy4NvwMFacm3d0urgw3GMiPVP41MvDDPYeEN1ky5ThwqIu0YsErCAtwxDZNKDY30WsIUEiVUENw6Zhs2CrSZF8rlYFkKGgDGeVlmbo5VLAkfJploh1vl71zUgd7IgrLBjo="
   }
  ],
  "paused": [],
@@ -32,17 +32,8 @@
   "text": ""
  },
  "app": {
-  "css": "",
-  "texts": [
-   {
-    "sel": "#mnt h2",
-    "text": "SYSTEM MAINTENANCE"
-   },
-   {
-    "sel": "#mnt .gk p:last-child",
-    "text": "نعمل على تطوير وتحسين خدماتنا لتقديم تجربة أفضل"
-   }
-  ]
+  "css": "#v-home, .nav, .top { display: none !important; } #newyear-overlay { display: flex !important; }",
+  "texts": []
  },
  "custom": [
   {
