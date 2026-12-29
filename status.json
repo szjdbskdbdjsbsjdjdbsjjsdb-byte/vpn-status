@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "87W8Po4LqHH+2b7MMiXNK3nvK7/QbJVnw+kp20WL0NGl3j7b3KYO9rm4lCDtKL0p22k3wYOxySDAf+6AXbJiQTsSkT5voCeU8mNJQmk5qAtjYhyoBR538QNP5V6I6dJ9qK67gCkb3M/QaIcT6eqIciG9TTo00K4Eef4NVwhI5xcuXjWdE6OIp8Ze2yMZAr4MyiBtFtMulB6pMwb2OCPLyt752ksRu47fRsOd5Y4TN9UhzM4SQuv3ljCpwvhTJtwTS0zZykFoQIc5YC+GwVymv8+QtLgJDJ77+NJXjQCJ9IKm1zJjjnuc1Vw19dBCQlW2MkfAyOUOwJizSQYYWSf6gfuB6HuuXMCJ3MUkPpGKUVCdIdCK7FPb4REawpT01E9QePx+gI359eMa7NeMwobLSUrRZJdK7R8+hLEWHmi5yeg91HgGOhgM08VB2sgSmMNn5D+AdR0YIRp8bDNdpP2XSxJFFw=="
+   "e": "8K94nULXhIupR1Y4Q07baDXuydWzixGKnE2lY/iUjFIPBRxbVR5LBO87YIwvxyPiiVjS/yCXcmjLhSH/rp/ykVNJl6jKIIJqUAsjw3cz1qQD1ug4YRBN2BQKGKcQ4JI5mZdJS8xIWH+v+ncE8ED478s3cPwZ1nRcZxiAEqppFXfVzn1hHCZRIP3lGm3FRseX3/UA/7z8bZy3Oc2L0ImS3HFnrRlKKcbgKZ4snWufzDgLJY+kDRNbNWQbbz4RwzG7tCZ33hnEiJtAoLlNo0/XnTRb0OtBpHYHuB/w6ZzLfkjfiace20UTIZ+sq08YP9zraiu8X3BJrdWY6kITGAXXqlOSDeJZrbiwRfFpNeiFWe9xFlw3dGk06hxBxdGMhgsLF1Nqhe/FfCoF57T5Pws5FDefxqF9Ri5PDY/qCcM+Ew1M4oi8bOhXpqsUKcY4WExf0Hixa28rYtQjeylMU1ENBW/qcw=="
   },
   {
-   "e": "PBArKRS3LilWD1P9P3KAaddME2Hn9kRPykpMjY08JwSPBjke4TNpodYWNdGboU3BYTBiduAJlsAG1t7HpLQY+mKTc3YGA+4yiaBXWfDant4Che1pvUAYDPGzdGQVYPp50veA7niyzXQB9uTtGLdXKwU2MU9VUyF5PhKKFf1/tSE9UXDyDjp5Kqh8vbnK6+JO0JE2WWU+NwZ2NQYrOcqCPnUNhpIpVAF9PyyTpthtuSYNJcLNXrXEwzYzE2/SO7AOw2qn2oUAwfzAwt/GphBAcQX55MVd3XqNBNlnnRDIM9OCzPx1/0qPwTsjXSkesFYn0JJD6NR2fhnNGFEqqkqW6y2VhNy1NjfLQILbuWiYHRVMXo+wC4TWAOsmF/CrmHiIltl45RlbPyOdvg0rV/6sdmy/E+b6Ad08kqAAT2ZmBU0TUC8="
+   "e": "hCfGZXuMYo6ePc3P0Mo4UJa0z8mHDDdZZzZ22f3+cgaB2hqtjtKuVJlb2al5cQ15LyPoZ2RmfRhQNLBptw8qLUocqXP6g0i1ruFgRrPhBdeG1JAHvw8AYxqLTgtbM1WshwA+/OzUKoRi2gTz+xQkn3H7FmbynncjiMKLKQfbTT/2QnFzSwD6z5CuSs3usS1qzBvBbE4k1TZmNsJju9ba713qIA/gEXQVwA/4Zi+WHcbiIA+kdz/cLN4k+A+zUgS5RHXLlYOjqW5CbF6JElYa5539HMLTBlpQogjlFFKF/utJAd1bJVgx/vp1v3fr/RHZggGh3+FNCBhhePUxWEFoviqhQAkekKIb45hKJBhrM0zlP2T8wIdVyhVxGnAI0j2riw5kdKH38zqaHn3mQCR/wK5YWV+0Q84856e/pc7ziFNkqyo="
   }
  ],
  "paused": [],
@@ -32,33 +32,8 @@
   "text": ""
  },
  "app": {
-  "css": ":root{color-scheme:dark;--bg:#050505;--card:rgba(20,8,12,.85);--bd:rgba(255,0,60,.35);--tx:#f4f0ff;--mut:#a79bc9;--pu:#ff003c;--pu2:#c7002b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}body{background:#050505;color:#f4f0ff}.app{overflow:clip}.hero::before{background:repeating-conic-gradient(from 0deg,transparent 0 5deg,rgba(255,0,60,.55) 6deg,transparent 8deg 11deg,rgba(255,80,120,.4) 12deg,transparent 14deg 19deg);-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 68%);mask-image:radial-gradient(circle,#000 30%,transparent 68%);animation:hspin 60s linear infinite}.hero::after{background:radial-gradient(circle,rgba(255,0,60,.7) 26%,rgba(200,0,40,.28) 44%,transparent 68%)}.cb{background:linear-gradient(135deg,#ff385c,#ff003c 50%,#b30024);box-shadow:0 0 0 2px rgba(255,255,255,.55),0 0 24px #ff003c,0 0 60px rgba(255,0,60,.75)}",
-  "texts": [
-   {
-    "sel": ".bt span",
-    "text": "نتكس بوستر"
-   },
-   {
-    "sel": ".bt small",
-    "text": "آمن / سريع / مشفر"
-   },
-   {
-    "sel": ".dev.fx span",
-    "text": "المبرمج صالح"
-   },
-   {
-    "sel": "button[data-v='home']",
-    "text": "الرئيسية"
-   },
-   {
-    "sel": "button[data-v='dev']",
-    "text": "المطور"
-   },
-   {
-    "sel": "button[data-v='set']",
-    "text": "الضبط"
-   }
-  ]
+  "css": "",
+  "texts": []
  },
  "custom": []
 }
