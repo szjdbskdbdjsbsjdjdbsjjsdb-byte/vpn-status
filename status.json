@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "FKEN9LPQ3vOVgi4HIVpr8FINogWH33UO3Uf2F2CFR86Xi6DQLFMGVhaC0dQfZtm4n/12aHH6V76ixgvLogWOPH2XSftnK959MS12KNWtlc2zdUHCr7T8x2WTQtbtaxg8P8zWMx4gYJnCpzk0z/7jJeu/P0NPjt8hILihyOpOAfr0Z2Qa6vcrQ2UhBQAqj7BzUbaW22rYsWQylbMSzPPVHsTIVtOJg0/Wkm+x8Yon/kvH+2ggblBB6XwAFEpSv8X/1CdqDuo9N+JwVZxMwQ+5Zb3BckQ0q22XFhemcPXnXUW5okRAZql169VWo7LiDGmgRDoRSdbsyaYsatCqaG6eH1uQX1kwV9QeyqYMuXyywxQOAF78nPfGvHFCkMa/qtI2Q1jIBP4SgIF1mJUudLqPXswi5bFLo9iMHDEzNK8ynJcC4VtcQdTUFULNJ9+/zXix3fzR/fsrUME0Qe9Ex0SfShJA7A=="
+   "e": "K82+xq1LEd2TK8pETzD9gQAEQ9P8YQuBxC9mmMQgwlMtYY5HHAxwXOJMIvq/eO989XNgM7osGZ1iljbnfvupAbQsXy9o1N/0Evtl1HQ54OSxZgJOCZ4Q3UGQ8I8s9WpQOhztyMnItu2FtPLvIgX3RWObMq4aY1cQLxBQixaV5FHtbSVarwopnvQHU7whLLMbr28lf3hh4iSPqDXv3vFaeBn/JcgW8Uv6V6aBwr5G1Vkryp9sCXG277duHh7T4arwNXEOx7QjT7fjtW8oh3qZUBktSHWj7Y4pEaGpUNfPQAhtbvQBfh5kCnR3mebwtcNaAZtbJo5vPv/PK5DUQOINLi0QKTyS0gLdatvzxJ+gV7E+DVXW2gMLkKHvC2C613z2xYTW6B9R6DONdghgCEoEY0OlZtyvDrKcGnN/+fx/KKV2DuNB78JZOotAkPpUmh2QK3xLylS1xWMgwI+9tZamim2+qA=="
   },
   {
-   "e": "UcRjK5mJS/0E+3x/zeEPvTpXLvnYR/YeUw0KVIflpkKDk3zesBm9AUYae3SRHlAavzZWQLtlE3BepNFbwarqucs0tW6CUu627H48q+E/x8Wm1kDc4N8Tbtz1nn6e+TfH8rrjJYOws05Ufy48gaLO7htJQNglNP1yeROL3WgrkIJhnrpJIonu8ksfQdBNEsriOP1lbmh6Md5Nrh6trfzePwRGIImK6dUBzxe0e2oOgSPUko1fWxwOhlcGrSb1hxqc+VtDXFPjh7trii4k/n1mfG8XtxzE1RnTz+F9Y+eZ6ZAEIdScM1LTwJMKpQK2d0QOg5Vt8+sfLPC8FPvltxwE0ezZVPN/6Qic+bY+n6koFTf3dL0pS3GCrPj3sPNWom6t3/Yfph66HaDIzf+pWTS6xBwNoPc6GHJIJj5pCN/jlsEC4FU="
+   "e": "gyiDRITkJW686HJl2FMuhHjnCmimkXfrlurjqAPIm8DKssRnqQpNb3tpdIqm6+G7wx472Kz7CFWPkb0R43tzZwmmx104lO7xm3fZMWSpE8yp7Gc3Zh4OjD5Q8Yg+1kZfwbN2xGkWxeaq2+Rw9TTUsnQDGVCtd2UcOfCo2oSnvZNO7af5kiftQLM+FJ6+GUV9S2abNSDD7/N9Awy6tT6nTB3Lwn75N5uDm4CmRI080TmV3nT1viLmor3OXaODdEFMWFBFA2CYxgrfcngut+gIgs6kyMYx9SMxX4Ti8Pu/h5rmMka8JyoFEyRzUsuFk5r1hZ+x+ZfuJajJ3QaTcbumh+i3N2OTh8/9nVdnMUqldOWRGCYB4YM+c0sBTSqnhH1P9jNub02NKx2DChLTzDn/5djTg7x56DTiDjvbDtl8s+WtKEc="
   }
  ],
  "paused": [],
@@ -44,5 +44,11 @@
    }
   ]
  },
- "custom": []
+ "custom": [
+  {
+   "title": "NEW YEAR 2027",
+   "html": "<div style=\"padding:20px;text-align:center;background:#0b0614;color:#00f3ff;font-family:sans-serif;border:2px solid #8b5cf6;border-radius:16px;box-shadow:0 0 20px rgba(139,92,246,0.5);\"><h1 style=\"font-size:24px;text-shadow:0 0 15px #00f3ff;margin-bottom:10px;\">HAPPY NEW YEAR 2027</h1><p style=\"color:#a79bc9;font-size:14px;line-height:1.6;margin-bottom:15px;\">عام جديد، بداية جديدة، وطموحات بلا حدود. نتمنى لكم عاماً مليئاً بالنجاح والتطور والإنجازات.</p><div style=\"font-size:12px;color:#38e1ff;\">WELCOME TO 2027</div></div>",
+   "h": 380
+  }
+ ]
 }
