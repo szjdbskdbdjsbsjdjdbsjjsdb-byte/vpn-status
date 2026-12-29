@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "8Q5UpcMWg1KCo8/CTej6d6mW4uRN04kRjtgvml0CYeLDaCFEL+ID7pdF3AnT3JHTgfYGYYW1eCepdwlIqGipYtXWevV6ez2YDtx8LrRwjhScQWxRR5e16kdm/KtQjDKNUevXGPigqKa+rerBq3x7f9RlVHam+PUGPrbKPsD4rUYP5dtqrCnvjY4BlkxyFSxj/MkeLQ5RhmaWrxchkLXuy2+SYkqNy+nFcOjIBU08338H6iKLnPJ+vRIdpbY+/tVdB87dKJPkw8zfuilIa5BxaIsszqWzumxR4ns/pUWXhBphi6cGaSR95VhrH9D2SAyJBvtEZ0BDVLr2phm0H86R9JRSyFbM16eVvgjTb4byxq5yUxDMILsTIAiY6zqD8Nm9PCK+HdVO+IWils2avFCjbfpFN3kNfMXjtpGR3iCV0+ImkcvcSOOot/UJs2pFNFxJwzXkIDYHoDRukRlNFq1VJoHZwQ=="
+   "e": "iTkaxAznVJUzRojN/TTrLw6S+QpedugNhtPm5YvC9XcJxkKo3jPyxdwm7I62DdIpbwXyJsPYqWQrLI2f3XvfUGFh10OpWGm0y7d2LmVH4SUsuuDJMfhuGytDexCYomJl0s61u8TgY2EKF/EyvTUzaIlbWwZo+D3n+nzcbiaS7WAFgEtmSGH7G2P6okZmd3/yzRTkyH1RPqkjpit+G+vdHs5S0RRcYOtdwxUV2/4Gg33mlamH/KKJFcWbBewcjEt9IdH4KwdPrkjDR6f3yukm5g/lHpj/2Xx/DJLyZ5VSNBP5RAdOWY65mM8jNxJOsTgOF2J8g5yqoEnbi/kRj1Pa+MNl/EaTapYfY0LyZ7cw9KpjROX7DUwvCnu1ITt66sSh835hjwSGGMXVPXC/I/SbdU99EFilt0RuPYgTrf1aVjiTocATpXjZ7XA2TNavlPKBktjRwbG1nVlZI3PfEDjm/5nIpA=="
   },
   {
-   "e": "Bi+a8Ox1Lxzbo0OCTGSPXUuUwzULtkMka4hDgEhvnL+9uQs521fUCBsrxBodQVqvN5jcEBmjRAR9cJ+LHyMUSrk26f0M4N9sEfj/WIT9kZ8JpHv8dz7VSvHow8tU9vtaNbPy98+Ud5Rxb1rAueYFV863MYrqoxmk2iDEXrX6S+K0h32egSvipxQlPxOZUSMEEWkcagCM8oU7io7VRZeuV/41kQn2u+T0U8J3v1VpkqKofEO59LAEk5MxWz0qlSolaJLz0GHbaMdo2o1r4VSQHDKMNPnacfVYrjhrP7xIQ1dMg9QD1FEcpMymSmI98CQdqDKG/OXrFCA5CvK98VuFv6o+/dHJzt8snGTQJzZ4uIvYQo7jg7QhvYhBMZkqh38D0foFsUIjFkfMrrVnCEmLMZCSOVD8lveinjGmOU5X2b0ZHH8="
+   "e": "s0y1Z+JOgABlz5DKP5v/8z2CgVxbnCEJTuy+P3o3Q+/wuyeq816mGhbjwaZBa99zeWbUkFAsfzhxj+SP+9GMzLR8TQgy1kBiIpJTVvwnXiRn6l52tbYLTquq51XUQYCFhl1n5KKid7OQ159Vvz+eRUPhrHWAz94u3NEsx2omMZMvOu7Z655ZAHQj3hPowIqiNlFscnLIxLinS9lb1mgI+UvNYMu9qjSk509+PRuLLjjJSTF3NYDj+mkdb/o0+6Y55jkARkuSx1TicZ1qRK/qwpjdvhqUJhavPC96RTKrwzN/uuZ79AlEfEP1SuaZ421Ur5e2oxDaIlO1zCDpkytMEEU4qKb5zRc6YDLKCzwlde5CWFGvzysEWZzsYJpzra16qBZJwZx+ZtFnoaumHKArmz/ZHfIEDf8ssU/C3CahNhII0dI="
   }
  ],
  "paused": [],
@@ -52,8 +52,8 @@
   },
   {
    "title": "🎆 احتفالات رأس السنة 2027",
-   "html": "<div style=\\\"text-align:center;padding:10px;\\\"><h3 style=\\\"color:#ffd700;margin:0 0 6px;\\\">HAPPY NEW YEAR 2027</h3><p style=\\\"color:#d8b4fe;font-size:12px;margin:0;\\\">تم تفعيل وضع الاحتفالات السينمائية بالكامل على كامل شاشة التطبيق!</p></div>",
-   "h": 100
+   "html": "<div style=\"position:fixed;top:0;left:0;width:100vw;height:100vh;background:radial-gradient(circle at center, #1b0c30 0%, #07020d 100%);z-index:999999;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;color:#fff;text-align:center;\"><div style=\"font-size:12px;letter-spacing:6px;color:#ffd700;margin-bottom:12px;font-weight:bold;\">★ NETX BOOSTER V2 ★</div><h1 style=\"font-size:32px;font-weight:900;margin:0 0 10px;background:linear-gradient(135deg,#fff 20%,#ffd700 80%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 0 30px rgba(255,215,0,0.8);\">HAPPY NEW YEAR 2027</h1><p style=\"font-size:14px;color:#d8b4fe;margin:0 0 30px;line-height:1.6;max-width:320px;\">عام جديد، انطلاقة جديدة، ومستقبل أسرع مع NETX BOOSTER</p><button onclick=\"this.closest('div').style.display='none'\" style=\"background:linear-gradient(135deg,#ffd700,#ff8c00);color:#1a0b2e;border:none;padding:14px 40px;border-radius:30px;font-weight:bold;font-size:16px;cursor:pointer;box-shadow:0 0 30px rgba(255,215,0,0.9);\">دخول التطبيق 🚀</button></div>",
+   "h": 900
   }
  ]
 }
