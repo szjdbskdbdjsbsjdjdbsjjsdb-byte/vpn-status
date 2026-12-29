@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "eCM69dcj6Nhwndsuv2HHRrVYkiD8A76dn06WhhjDPnN/KRPOMLOnRFeR0Ld7ZRxFW+rxsbLwclpkczhce543xoYBJ4c7E4ibA2dfQ/GmP+bxZxNtMJeTD4NIPGAmflIMIQKlf6ZqOQglO4hIFIHvjMOnSmKPB9uSKVvFMTTrmgGMK/cWZKhKBX/EUJY64gh68Z1cVXKeu620x7ttWinNbeqdetrMbgwPkNvHgZj13zge8paszYeHgePewJB+2CpPwQHcwwQKyPs+mS7MUBJgkxX0qDNW4UWjuAmLNeectOItkR5LNp+3vYaMCFTVIgVs7IjJlvoiksuXy1Kgfgc7vARU81HqQvCcAyIVLSJjQcTtqmP9dKJTv5Bbnls7l0tG3Spl1UkvAwXGDHyF4ryIyI2PPBCAQdNffDETXUv88/2cdSI2JHhsbybYXesBAMcc0FSB7QqccOUT6X6gj4d6vcE2Aw=="
+   "e": "X0mEPLJctdebqtrMHdpk/lZKYgh+L2U/YGxDGKyieT2+CsR4r6AHSOqr5H5NTeXyjl7HM5OVQVeyJF8eptLR+IoOcTfcxnTdgfImfcvc/mfbG98j9WCQk2BZa+66Y0YaL10ieYhPKDooAiMbvtgfZEez5Qa3jhh6bMqw8gImsnW7tC4DglCpAR4oC2jD1MYrFJ8xH4ffMY8vIBIZfeE8yu2CWsZkZ/qlNQ3YM809+W3F66BLvLtGuffaMVJBh0mRQDwkxWOEiXbS31JJv6um0d+MhAJnJK1M73Cmq9nkgThqq2/PkV6KUht1NmCwzhLnJ9dwI6RKAyys67Libh664CAzlXfMqdRA7uCQHWVDnI6Xd2yFFRa6LIuxB4HaM687moileLx8ETrsT7hzgACfEA5Y7RjKTNGLckWRCcvour5v0wWUtHGizUvMRCpvnRAB005QI+CN0sJbT+rTwyW4JmtKJg=="
   },
   {
-   "e": "VzeULnzL4RdrMcSs16NQjYa5cqj/iblcX4Q6C7B+W3OBNC/9TXnB9zMFUwIimlxlo+z83zKoqvd9ZwaajmJsnTm4TxbFTt6DkFG3/7ePiyWHt+c43f+ubtvw5USpn8I+th5PPZHcR+um+7oi0H7tDTG9dPch9Z/v0hXLyFgOb/foeLmT3fkFX7/GdR1M4esSw+8AGhuYL70jtnfcxYLK43NF1PYLb+uExNFt4cbc/9h2cRQWAjqm1N6tcirM26w7pLiUMOJfkD9/iVgm/zHExbmCJ51HVBYJcHARoSQx2kNne+iIZOs4uxijxMMS76X1GE88bAf18cMGm7Oon0JVndp+LGJdSc+TrMEgE2cVo7KUE0t4KwV7WiYC5vGduvFZYAeDYkp3e0Ih1bKkPDEQseQZP5jIXbeDzm7lZIKQ8yd9rYc="
+   "e": "NyB3j7UGongBX20Z7o7XRh7mhzP3KCfw9UltJAMj+RSmBs0+C42pBcliMOSyNTDJ46mD5HxNOktMZmlvoud2sS4+sSqsbJij0sTq+IUoiZR1zMzMpdiUr4zLOuYiY0GbVeSvzxQmLix0JSk8rFW8yEC3GHf0X1cUU87Eti8x+sAulM7iTrd7MzRIRsTnGEtTonScKUYuC3TWOeBx2KPx5dEl7D6K8Bqs91OgT1PYuwbePpPkRuuFw92GK27qdBPGghsMyFEf9kJJQzMLcOVrCzHUsdbeU77aSCXOJFXRZi6Udf43xNSE1OuXJ4U/Eusnq+qbQIJK+tHeo9ES1Fa4QWyCbn0ISOEpbtCehIXKiHccSk+HTGcUqua/NjArToRzlRBiuIKN548jPFc3YwKd09FTHAvr3RpehkN6F9mjrOkb1Gk="
   }
  ],
  "paused": [],
@@ -40,5 +40,11 @@
    }
   ]
  },
- "custom": []
+ "custom": [
+  {
+   "title": "SYSTEM MAINTENANCE",
+   "html": "<style>._mnt_full{position:fixed;inset:0;background:#000;z-index:9999999;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;font-family:'Courier New',Courier,monospace;color:#00ffff}._mnt_full h2{font-size:28px;color:#fff;text-shadow:0 0 20px #00ffff,0 0 40px #00ffff;margin-bottom:15px;letter-spacing:2px}._mnt_full p{font-size:14px;color:#a5f3fc;line-height:1.8;max-width:400px;margin-bottom:20px}._mnt_full .w{font-size:12px;letter-spacing:4px;color:#00ffff;border-top:1px dashed rgba(0,255,255,0.4);padding-top:15px;width:100%;max-width:300px}</style><div class=\"_mnt_full\"><div style=\"font-size:60px;margin-bottom:20px;text-shadow:0 0 30px #00ffff\">⚙️</div><h2>SYSTEM MAINTENANCE</h2><p>النظام تحت الصيانة حالياً<br>نعمل على تطوير وتحسين خدماتنا لتقديم تجربة أفضل.</p><div class=\"w\">PLEASE WAIT...</div></div>",
+   "h": 1000
+  }
+ ]
 }
