@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "pB37McpoblJzT4hYxocvAsIKFxnGl6V9wip2yecRc5o5BJE4o5z/Goc25CYnId2PyzWERzdl4cR+svMoxDuxVizxD5lCkLGzjfV1SAdKnXX/ZNwNbuo5B7AaGqNLn0fMR5AA6M6fYxcbpLtzCvAyJ+YuXUe+qwrppFeyyhQSYxm56rULCWo/F4V9S/c/13ArMLTFDSpmPlF/ZYsGV0/5XYAEN5Wv9aJzj/HkoTL+U+0U6p6K0m1nUUFesXtRBfrIyKPogAVt27DW81rwGiqMmaVAaVWxuXjyXSUU7sVWM8oy1hjkAkB+xYtfSSFZy2+LrePaJwxETlbcFnm/fYGe9n1CdqPGumQjD3/8m+fiwVGEM4oo7pLjFmm/0kByvfLiryUPpJyehHNjeZEHrEhLgu3rOzi/sUyxiirNUb6D19Vn0SAN8jUfkNOcAIb6EMvohPjJyhn0AMGEDQOgRf/h2v6nWw=="
+   "e": "WTBYxsXsiszZ95VkrmOD3VETL+1IM04n9y7X+jPTMrvRZioAEbSmSbDjq0jF1pWZv0H9Qub1nS3/My7G+qp563tfNmbWlSzY0AdtvbxzyL1u1OhcBglesmPUJw5pWbLFCVlOjc57OXH2YZFeNfWc3eua6R/jGWXWLrYQ1QLZlSwTEUFZ/2smG5lHhNBO5AbTQBFPRV2AezbcIYCBBvXsD5cwODfp72Mo1MEiR7o5Ow2thG0p9JkOG9SsUOFAKJN3+JHVraRCdr95FEA96Atcdu2Q124fQcopCE1J8jLLLCG8i+W+KMnRCfQ0/BCOORZ0+bmhmVM9w4g6D+UAV9qtmohRK0gCBSauIEEwbaL55pLTm9c/H5/mGjMyALJA3EAQygJ+Dy99NYZJ4I0Osk4NBQv9349k2A4PK20uzOrBw9VY1tYwWV7L2n56NE/00OyGjWfEQPLcPEqX8qT/iZE6iXqhYg=="
   },
   {
-   "e": "rZM/i2Hbkw+LzjPya5IViJzLtXy8R7dfJhGyu5s1A1/m14TLHbwvk3z8TKQl1ftn4CrhvR6AMgM0srt8A6P4RmR+TKRQi6j1miY6Dnb5cAonM8DYgYcKFuckfvP44eO5/Pp2yqpPOJ/JFp1KLXrHyJekXHnbmJ7e7pdNg6lPo5HuJjuUTW1v0ruHgdGBLL6sSNocAJUrzM5cS70X7XK67oIEWthdbUXrD52CPe32pJqKlUvMr3iCG6hkPpBPEH802R7Y3xpCxO0V+Gz7n9BDUaGycrvL1eQFHkjfOfemU5kfznMK2Y5E/x0SqXWO4P4OvNqcRi+kF/DIk0oU0zbt0rxCsAgy0Df0U+bRppDzvylKb6yRcEUO3ophNs48HhxfFhNCCsVuXh+264HEjP8VBXhtqj1CtUe7hCMWysFjrpSjzjw="
+   "e": "zF6mqPAimyqbH1liMnkTDvmuwvDy+c1N0soW1I9YSXDtQj0yOuEVPwqNVIE0ldNbYMtZionwnMB2iV/fsQv2RY3oP44cgb1SFkBDH6ozf8DxvUeZCfB6+jcj+IiDhhoNIyeukkvvhlv7IGmTYfQd031Kiv2yXBo7A0IaV9kzLz0Tm2uwjJb4eXPDj2PRMGyUng3AOYfzyeC6p4+FRw4XsaY8VyVJML6c04Vo42Z7oYscCgfMvt26uFuOVO+KG89QTrOAwhXqwi5v2XU4h8J0sSOX6zFwBe7LM15JEv8X7RB+CrL8j+H0hflWhovAJVB0k5R/dBGrQDhT6EW1WLVXpLV5DkBlSk6umTRv2R0apZeO+65TEBmXKPIpZvJdXb5AwBggM1zj4x70fIEQyIlx5Dl0d+FI6PzUULCUmi2iDB41ogg="
   }
  ],
  "paused": [],
@@ -35,11 +35,5 @@
   "css": "#v-home, .nav, .top { display: none !important; } #newyear-overlay { display: flex !important; }",
   "texts": []
  },
- "custom": [
-  {
-   "title": "NEW YEAR 2027",
-   "html": "<div style=\"padding:24px;text-align:center;background:radial-gradient(circle,rgba(0,243,255,0.15) 0%,#05020a 80%);color:#00f3ff;font-family:sans-serif;border:1px solid rgba(0,243,255,0.4);border-radius:16px;box-shadow:0 0 25px rgba(0,243,255,0.3);\"><h1 style=\"font-size:26px;text-shadow:0 0 20px #00f3ff,0 0 40px #7a5cff;margin-bottom:12px;letter-spacing:1px;\">🎆 NEW YEAR 2027</h1><p style=\"color:#f4f0ff;font-size:14px;line-height:1.8;margin-bottom:8px;\">عام جديد، بداية جديدة، وطموحات بلا حدود. نتمنى لكم عاماً مليئاً بالنجاح والتطور والإنجازات.</p><div style=\"font-size:12px;color:#a79bc9;margin-top:12px;letter-spacing:2px;\">WELCOME TO 2027</div></div>",
-   "h": 380
-  }
- ]
+ "custom": []
 }
