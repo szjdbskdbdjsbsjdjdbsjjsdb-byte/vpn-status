@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "39b0TW19/LeaFurXDSS2IGXI9O5BqwYhxZ9WELAspe0Xsad9VOlpEwxO/rLAEHkxis3nSFRkI7e/pHw1t8bJJMMIIS/FvTKe13RXs1MVat3kmq9sv/4l6yQ+tv3xdBK7xvo/JaserkPl6GT7INZy5MAILeRk8jGB1Z2oLlgeaI9L7FcJTVfWgUctFrHfrh+H82GG1gpkiIhvKTXOxofEBjYyAV/bHICCvcX3foSFBeWvPOLkGoG5202UJhWKQ8WbJ1VwTWMtkZhjLxMNpBnX71HJsGazXpldPR8OgKcyjiVmlOdxYCjVPJgNBBPYtLVSC8TDDYZpjx+CCcqdTqBWojQO2iim6M8XiRDB4IQ6MPdFtWWARJG2zrlm/y+wUHH0YMCKxs4rEDjcSHdUfmt9SZr4p4Gy/d3dRdqW0MadStBrsm0VqQvU50T2rj7EWVny+CGfIbAKLB5fOaxpPc/XyBPULQ=="
+   "e": "JCaG5XSh2OVYHHm6UkX7MAg1G/Xbt8IUuOlvL+CI0d3Gd+AifxNH7xnFj9LUZi55AGNLsa2+7gjCzQrHyBxXxNl4SmTEmX8BLacFgbPdZL1TWtf7/8xJDXXPSYB7tLfYc8j/iWxjAaQEEiy/rGz2rAmv5vrgq1zQKgyIcHRpYujxTKXQ8hz30g53LgM8tDPEAEkm9C8+pqFaOmdSk5hVVz1HZEjWRvCu56HiYdg0P1eKcjsmp/8S+6dQdz46YOSpDKnWA8Fk1uxeyi1lI6ywbRfSIGQpG1vKq09rA3CjFst4/ip0UwtgRM9T8G+cWFy6wDodCrwCiViKPo6phZhlbMdW7UjBhN/9NbX8DDA820n+jcMt2VKMbMbzMeaR6ck6w/mGEIS2zuZz4Tr6oxf7QIVUOmGiCKFRdV/ZsW3zOfQ02fIQ7Y5MHiTR7AloQsm2JMtdACzIhTB5IrdyfBiS3Fjo9Q=="
   },
   {
-   "e": "AhzZT5v6wdRGJ9zEzN6J850aTVQtzRt3TMRMBhTxd44rpQn+OvTSdC459FbADBfgjtTRO5bZt9PF7939M2CAFTvuC+E6BJM/fAmMOjKFlOIZC4QrhQcLI5gDPEghDsi6tnyDrZcnGWtLMU9/wBrzYbSGSVcFG7cugMdVH9dOX9rwI+wmgxbjr119Q6XrDWiruI536luuHlO5Mbd0Zg06AXNfb5kmsa+Q5kPwZpDdTopFFtFkO3EqYQtO5Urbbyf+qblLjKQ8GC1nPeuNEQVHPv4cjW6WujqTHr1Wx8EJwdO9yOOnN7b1ImTNwhX4/Qi70IaR9dgna4x5Sef4YxPgxX8xSTDrzSmFmAWSbSe5YLyRLbCWPAFzSyEKuPkcoo+Li/NJvzrZJMcE+c4yLgtIg3ifdoVvV/VnYAKILXhTB05ee10="
+   "e": "CEKdKnVQgNizwkOKMHZcGZpWyvOW9f78tTCo/kJcD1SVdzGlBlq/vDjmB5hINuilbE6URCE8WuKS7+a/H6ww8RkatzKHVoXc1+dAJdEfhO4XEjVXuSvvMpCKKeajz1FuVD/HZT1/F8QtLXE1WRjUmGv9sPBbAtwNZYnBtqcpUfohvEam+v6st8++t6UigyP/ACHwU7j5qvQ42nvzsWgmmCPqYoUPwldv6EmoCW++3CnaPCoa2zMQJXgKR2jxzip1KRLGdborLPi5jpS9OM9yr1mPn0AcIE21aLkW63jv4ay+qYdBnQw4jGz5WoNrzWGtV6tnuaOmYzzk+NSZKSxW5AyFtU5lnmKhZ5QG9iz1jDjsSYjGH9B0Y94wunKLJutRr1EDeXVG4tpIn2S6dlWeZ8XrMJ1mOmVXd8R6IRjcMH+5OQg="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": ".pill,#srt,#srt2{background:#0d3b1e !important;color:#4ade80 !important;border:1px solid #166534 !important}",
+  "css": "",
   "texts": []
  },
  "custom": []
