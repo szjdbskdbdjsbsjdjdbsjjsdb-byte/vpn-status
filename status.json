@@ -5,10 +5,10 @@
   "msg": ""
  },
  "notice": {
-  "id": 1,
-  "title": "",
-  "msg": "",
-  "push": false
+  "id": 2,
+  "title": "🎉 HAPPY NEW YEAR 2027 🎉",
+  "msg": "عام جديد سعيد، بداية جديدة وأمنيات بلا حدود ❤️\nنتمنى لكم عاماً مليئاً بالنجاح والإنجازات والسرور.\nWELCOME TO 2027",
+  "push": true
  },
  "update": {
   "version": 24,
@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "Nm6sCmx31H78XxNHmQ12Tb7QVbsVA8v48wtVT4/QWPwG3TBV7j8DTev26N7ezI6BBKaKzfuYoSJy6dhbVO7SlvT4JK5XnQ4KZ/u3L3xXQIdvR21rpqsvgJI6pRFivBa6353W4vANoJknpmgBgoSt8oo6u+WCsnQI1LeJQsv5GOm9TQ9KCoLFFSu3cX5M1QX1RqlCR2nu1WWyQ2vBxs//WGi9tyD3rKdyoSO4iViWOO/hgBQtf46BZ0TuJ3bLXCJfU4mfMcl34Brc19cX4x6pLNxT/pnxc2tpylQXljqN/tbApaRm5PnPSF3cPlP44ZdrucoaRQ2Nc+UJ4usolTVec5yTkD2OmCq3YXJdLi7ghsM51hxmTT7Q1nW1ixmX43Lv345HqLx7qhQgQV8VGpYcCcbjFB9z7IEH+nZuipQDF4+9BpaGzEgmFA0MCwjkZa0QcX80MxKiZChQITCZ6qjqXkogPg=="
+   "e": "ZiPDPJUQHXEHk69ax5iwNokYRUZWlZlmqnaMGB9j9QuwgVAlViO/Ktsyb+bWmxTscLjMpSXcHnNDheU6mEeWlAOp70YjLncs6ZjgUaN8NOUYbKo9eLVvG3I4ffEnh7UuKquFxvTy2fuKKgPaLtjXyD5p/CSGeSXC7fQSl2hRe0uH37Z6nfuTqI1DNulfJtH8OGfB5hgIrrAGTWAKDQgysmkwOXQBA3yF8Lj8LGjoVxGoZXqdkXh6E5G+HB4AlV9sUeSCoSY7ctsF1hsQ/JDUXrPSuUsuXMry/mDz9XWhEHK9LNeDloqoQ7Jtu8YE2dyJbzw9SQLWZevtcsOvuCX2OT2tvu7zlZGulCg2rBiAftL28UIvCTpZosod+WNKPTh8UA8CiydWDRVt57zDPXlmB+TvuJPcx2p6UgWx1sRLI42wt/zduwicOjgeSSz46pnczdGG35bCE7O16uL7j1gKRlIWiQ=="
   },
   {
-   "e": "Go7UsMxA7qZvQ7Nbkffa0FgucN0myCLyvXNJ3m3NL+9y66Bb+Ja8bDQtNPRuW90nOm8by/sbViLlw7hjXtOVuycbei0Lcy6rZHpOTSkFF1tPnff5ivddXpifXsLEXituyjiLilF3vpAZTIxXtUROLxe1oa3BG1SI/+Ro0aE2/Gw6NuUqD1QNVukzIwxXJgSMqlyUguOQpvXXqVavhdLvROHESO19inaAYKuZGIHd5ppmZn0A1/fliWzXrFMtnfoaSOd1PQmnjt9KwPRZIP8owun93IxTkoFYegA5H/3diHaEMux4aPjrLnao6GF+ebZBBk2flFLsQkNk7u2mmzH9XQ+0dseJohxSVrOhNJVLtDqfLcCKI2uM6qkP7NNJxX76B+JtpbwF2eElqlQJ0/fDtZ1OgqMpHu5H5zIvjHCYqQfFB90="
+   "e": "G4hKdIAGBwKCfOcSkJQNACkKnqCIfamFCljGed7dyTLPlavNDcySElfzd9M19Do2wgk41uCcLgWcqSOJ2spE4MhPJF+zEb08+RBsWpJOMKZTxr4V2F4uDGSjb3AvXCfraDE0FPKHzU4HipMEu9iK/qrG61mA/dn+2G1/+Fwnd4i2ZH0TBy7d0+XXXv0JksszFlvVD71Y05KuRFgcoApcauxvRXugg8Zfb6lroKNJab/KRiShwdpT2+dPEbMAivs0kLGN+9hdc3QjCRmoza39wRvbjhuy7sAwc2XEGlOKScbm5+dbdYANfNrwMdKLmsIu9pJY9eJ4uKKKxKBmQ/oeQmFqgF1ltQWoHvlEz8CAy/Gsw3hFd3fX3Sb4QeGrbq+pGD9Voazp3m8OWnYpmKts9376+XtJ/IszsQvPXjK0VsX9bq8="
   }
  ],
  "paused": [],
