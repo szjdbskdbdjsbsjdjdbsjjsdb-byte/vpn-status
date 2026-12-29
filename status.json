@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "5d6qsjS9z1uwQCCgCHE1yeWo2VnwswrqLi48a7JOQ34DbPQgi0biOBcIKqJFe9OE5gtXxc3F91OshYHIBFlOLCxnvqnfe4P+nnNDm7DfBJtKyLyul8YRi2Yi9T0Zs8I8sPp21TLWIu1U0tRiPyDWCfjpob/9X8Jc+49L2J1RBz+fQAFWYj9f/RkRjwlO3AUnuDLiuN2iMyYNNofa3Vkl/g7LOvtHr6S3PS+kjycJ07hrqp4oQuZgDK19evArhgbMgZerODKDstZsiHucddRnOomfbOkm/NBazuK5uw76nO8X8rFeIjKvQY2wsNO7xNQ8Bbv43dNlH8sAcSyUvpVSJ4PyYZ+mBq6OY+ZCBKQWLugeCiYee5NMhehCGwm7oHcU924D1+TA+XHquWBUteFD3cI9EP1/gbgHf9yGSC8qSoVLGK+h2H+dElk6XDiPd2BHtekX5keImP2g9vQEMpByaK5p8A=="
+   "e": "B+cXlxEvbyP6SnFfcP/Em/lwwnvGsZCGN8XTGOLxQdp3ITrg11ShlM7XYuh8NVSia0t5GqmZVHbXkUiGvVC/30wIsql4/aX7Zn2sqiDFAPnWxcokmdGf6FOGuSM4uV2mik73hO+emwT+Jibsvilx4xOn3QvhW+ND9rkOkl9VlL+YEsH9mRjGkMs2+B4yVEM0B/B8tTBtWn+unvVmTlgEjm2qR52t0AvSffV53lWeNVHHJ6fHovfnVC96jHlwEt8cnVhfUaxSZgj6LuM4lT3S2b40FSNYIwNriO/7xHeD9r/xY2/3afHdDurQil5V4Tdy57qbHpMs72n3rW5aLrVqcb5GX1wH9rlBjX2JSGxv0/EiICraEW0chULTJI2bHIZnMYRPm0XTXpdABMpFmhInikbHNfrpwonmmMXT4+OzJyyHeoSZlFp0MAaPo/jliVrc60iH4G3u2sjJqdcEnIuW7jfkQg=="
   },
   {
-   "e": "TYDqFYGNxibarHI+sN5tt6RJySf4ZT08vtp38PmeolJv5ApfYJM4QNQWD2mk8tFN+5MPW7jtA/qi/jMoOPGENoVR7AWiDgtgDAMxU1LmC3HBfqFDFcm2jccPCWislEcgbfZmfw4DXe7DcD8kiKN1PTsNpnWOS1uxc81+Sj/gU1iJTXlgW2mtU6XgxWTv9bOrX+YXO8O6D23PAMlLYipisTqby0yy/ShWoN7c1mfH3nkpqRLv5OGZmC2/QcKOKm2pYCARXS+5c9cxtEzIL73dy8Wae6qU8cY1ExT6EAq0RKJ/m6PdTs8nihft9P1q4QCeyPI3Xm3vhCYLF7Lj36qhuLAVfGXtQYYgNmCOdIOahPyIMC4c06SOfe8NbPTqgz6ITrJ9IH5FBa8kC/OtXdOJDcYXrJVPwGJmu02ap8u1Lzgdh1k="
+   "e": "JkBE7djAANJa0zQ26jDiGsQDYFAO+EXiy4RHtSgr6z67GtxyXRwpV2OglqXlQyb/yKGmxNHPPYyfm8KRnasGD/4/WnZEvpoNEagO+/D//iJ2iB6frU5mwIq1HkdY7pTfw34j6U9TMsBcUwJ7YfdLvd7lNPhTh405G+v0Qp7ty0QCmq6qmFTLQZOOqPJuZYJ0nAuMj9JKvONncOq8gLMEjctLLHNWiL13Bs0iE19nr0uDwCTyn6Tw+oVOXe4YgQXV8zv22H7bVHT4c1lkAUMoXMfa/ekpv/yM8smVO+x3cKyC7B7+fu0WMn+b/E8QXGnl098JoMJzi4xVOrKKVIqpQaZV5UorszhpMmYw6SLDHacz9N3P3eDW54X2ru3HXRIQWyKNBMJKnQdM6BiMhj4G+QhW6PtR8b8YLk4CwQ8/fn/riic="
   }
  ],
  "paused": [],
@@ -32,17 +32,8 @@
   "text": ""
  },
  "app": {
-  "css": ":root{--bg:#070310;--card:rgba(50,26,90,.85)}.hero::before{animation:hspin 30s linear infinite}",
-  "texts": [
-   {
-    "sel": ".bt small",
-    "text": "SECURE / FAST / UPDATED"
-   },
-   {
-    "sel": "#cb span span",
-    "text": "اتصال آمن"
-   }
-  ]
+  "css": "",
+  "texts": []
  },
  "custom": []
 }
