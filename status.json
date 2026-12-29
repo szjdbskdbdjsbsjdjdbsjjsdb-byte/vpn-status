@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "kqcMOHo2W/0hpb2e44MOuvnZNXNf45EIPgoFbwi88K9lY25G7pIYPLJ5sJY7cPYRiwCaCxBMqvfy9/c6fNTVfeSbFefA+mT9YwS/42i5CE+i+uReBwnB4/PDzW4lLqeuCi1Qt7WHwYKZd0O8E9WYgWpey29sY1psJiWG+ptdXfMTD5ov6uPZ4gLWD8CW/sUmfZpVF/U7VahdU/63jHWOF+4Ex+ErjevQRQtfaMeDFqQAwI2kZoOfgZc8siba06vqwEg+UHmfzrHtju8CQ55FIacbPqC6fHH/6rFx7hFI13w8dyUX9I//zlPXQcMJ46CRD9qDfZX/pKE1YtBT5zeM7T6h7a1HPVrYAU88W07+/kIMrVjJNd8Y+2S55tkLbYDfMinkuPr+gssG7j+OuP4pPopPehLRLkke6YEwGQU+GG2rdJ630t7DfLrmT3vgZEEjX0+1Z5lX+X3FngEOn7rdusN61A=="
+   "e": "87W8Po4LqHH+2b7MMiXNK3nvK7/QbJVnw+kp20WL0NGl3j7b3KYO9rm4lCDtKL0p22k3wYOxySDAf+6AXbJiQTsSkT5voCeU8mNJQmk5qAtjYhyoBR538QNP5V6I6dJ9qK67gCkb3M/QaIcT6eqIciG9TTo00K4Eef4NVwhI5xcuXjWdE6OIp8Ze2yMZAr4MyiBtFtMulB6pMwb2OCPLyt752ksRu47fRsOd5Y4TN9UhzM4SQuv3ljCpwvhTJtwTS0zZykFoQIc5YC+GwVymv8+QtLgJDJ77+NJXjQCJ9IKm1zJjjnuc1Vw19dBCQlW2MkfAyOUOwJizSQYYWSf6gfuB6HuuXMCJ3MUkPpGKUVCdIdCK7FPb4REawpT01E9QePx+gI359eMa7NeMwobLSUrRZJdK7R8+hLEWHmi5yeg91HgGOhgM08VB2sgSmMNn5D+AdR0YIRp8bDNdpP2XSxJFFw=="
   },
   {
-   "e": "KbkOy94+hqNX65kDP9bWiCa+BMdY7EpFnTrXD4xVZ7WsK9/QNDRDUHWnok2LlOGlGjgOlpRHsQPt9Pmgt42KDD12OHWo8kRzAYIYHpUoNr7SeCYxgB7jDNg/24wuwMp8cp5jnI0pkmBmAO6FqDhONIO/R8TRzTJ+G+6yMj7PTT0+qj4QnWnXQL+yVVEA9ZUOlTOLcK5dUOTzXivcwoiflv5RKaXRo6v6Q+wlovj5k3ef3QlGiN236Z9uX8DkSeCnbxeidHE51jLiIUxsRNNsS/Q2kWlkGvGMeEs2oLkmDv/jrkuOJZj6L54i83II79PjHCSYfFsEoV03rwY5MUHbR4T/8SYCA8hZtXS2BCdYKbNjhHxRk0A9Vhfmw3mo7ZEY2rE5+WWI957OOGRcIO3nPuRismQm636ndq5c2fUo0LYvYdk="
+   "e": "PBArKRS3LilWD1P9P3KAaddME2Hn9kRPykpMjY08JwSPBjke4TNpodYWNdGboU3BYTBiduAJlsAG1t7HpLQY+mKTc3YGA+4yiaBXWfDant4Che1pvUAYDPGzdGQVYPp50veA7niyzXQB9uTtGLdXKwU2MU9VUyF5PhKKFf1/tSE9UXDyDjp5Kqh8vbnK6+JO0JE2WWU+NwZ2NQYrOcqCPnUNhpIpVAF9PyyTpthtuSYNJcLNXrXEwzYzE2/SO7AOw2qn2oUAwfzAwt/GphBAcQX55MVd3XqNBNlnnRDIM9OCzPx1/0qPwTsjXSkesFYn0JJD6NR2fhnNGFEqqkqW6y2VhNy1NjfLQILbuWiYHRVMXo+wC4TWAOsmF/CrmHiIltl45RlbPyOdvg0rV/6sdmy/E+b6Ad08kqAAT2ZmBU0TUC8="
   }
  ],
  "paused": [],
@@ -32,19 +32,31 @@
   "text": ""
  },
  "app": {
-  "css": ":root{color-scheme:dark;--bg:#030303;--card:rgba(25,5,10,.9);--bd:rgba(255,0,50,.5);--tx:#ffffff;--mut:#ff8098;--pu:#ff003c;--pu2:#990024;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}body,html{background:#030303!important;color:#fff!important}.card{background:rgba(25,5,10,.9)!important;border:1px solid rgba(255,0,50,.4)!important;box-shadow:0 0 15px rgba(255,0,50,.15)!important}.cb{background:linear-gradient(135deg,#ff2a5f,#ff003c 50%,#80001e)!important;box-shadow:0 0 30px #ff003c,0 0 60px rgba(255,0,50,.6)!important}.nav{background:rgba(10,2,4,.95)!important;border-top:1px solid rgba(255,0,50,.3)!important}.nav button.on{color:#ff003c!important}",
+  "css": ":root{color-scheme:dark;--bg:#050505;--card:rgba(20,8,12,.85);--bd:rgba(255,0,60,.35);--tx:#f4f0ff;--mut:#a79bc9;--pu:#ff003c;--pu2:#c7002b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}body{background:#050505;color:#f4f0ff}.app{overflow:clip}.hero::before{background:repeating-conic-gradient(from 0deg,transparent 0 5deg,rgba(255,0,60,.55) 6deg,transparent 8deg 11deg,rgba(255,80,120,.4) 12deg,transparent 14deg 19deg);-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 68%);mask-image:radial-gradient(circle,#000 30%,transparent 68%);animation:hspin 60s linear infinite}.hero::after{background:radial-gradient(circle,rgba(255,0,60,.7) 26%,rgba(200,0,40,.28) 44%,transparent 68%)}.cb{background:linear-gradient(135deg,#ff385c,#ff003c 50%,#b30024);box-shadow:0 0 0 2px rgba(255,255,255,.55),0 0 24px #ff003c,0 0 60px rgba(255,0,60,.75)}",
   "texts": [
    {
     "sel": ".bt span",
-    "text": "NETX BOOSTER"
+    "text": "نتكس بوستر"
    },
    {
     "sel": ".bt small",
-    "text": "CYBERPUNK V2 / PREMIUM"
+    "text": "آمن / سريع / مشفر"
    },
    {
     "sel": ".dev.fx span",
-    "text": "NETX BOOSTER V2 - ULTIMATE EDITION"
+    "text": "المبرمج صالح"
+   },
+   {
+    "sel": "button[data-v='home']",
+    "text": "الرئيسية"
+   },
+   {
+    "sel": "button[data-v='dev']",
+    "text": "المطور"
+   },
+   {
+    "sel": "button[data-v='set']",
+    "text": "الضبط"
    }
   ]
  },
