@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "B+cXlxEvbyP6SnFfcP/Em/lwwnvGsZCGN8XTGOLxQdp3ITrg11ShlM7XYuh8NVSia0t5GqmZVHbXkUiGvVC/30wIsql4/aX7Zn2sqiDFAPnWxcokmdGf6FOGuSM4uV2mik73hO+emwT+Jibsvilx4xOn3QvhW+ND9rkOkl9VlL+YEsH9mRjGkMs2+B4yVEM0B/B8tTBtWn+unvVmTlgEjm2qR52t0AvSffV53lWeNVHHJ6fHovfnVC96jHlwEt8cnVhfUaxSZgj6LuM4lT3S2b40FSNYIwNriO/7xHeD9r/xY2/3afHdDurQil5V4Tdy57qbHpMs72n3rW5aLrVqcb5GX1wH9rlBjX2JSGxv0/EiICraEW0chULTJI2bHIZnMYRPm0XTXpdABMpFmhInikbHNfrpwonmmMXT4+OzJyyHeoSZlFp0MAaPo/jliVrc60iH4G3u2sjJqdcEnIuW7jfkQg=="
+   "e": "tJzBoyk0zuxoFwjjfmuLt2T8G+OEWl/BoLUWcSznKtlDy9rkcVvPJ8UwugIAQCR8TbiNNMdOmbWg0z7ruWurqmRIQQnpC3zIibfTe1oUjIlARfDCKVZF6cvNGD0Zdhl7pT1tVFy/npt5LkbgSRcrx80Mnxwe/Lip8GNPjg6pMEKEXAKSc9o2caIiQlrJjwGfqbl5nYSXbXlz7lLM73EA8LtNgoUeS1HEBHCPPjXpXsn2T0p0b5ljxwlI6HxCRHLs0PsuGsRKbXlguwqa4U8Fy2v3jkHpnIB1DNOlfjQvx4Zs87DTUvtejOSvQ4WUWz6zWwEGdVuZVWH+pLiykqvDG7wE3z/7DR782PO7iIacPUOPxHwB9yRtUttk0f3GFI+C80VTU9bgMmlVOrw5nqxajlimkGEFj5D0b8EwkqghcFZ/CLnzzDfchXqQe4qyUPIzZqVePPAy4qjWBKaFf+EaKSrDIA=="
   },
   {
-   "e": "JkBE7djAANJa0zQ26jDiGsQDYFAO+EXiy4RHtSgr6z67GtxyXRwpV2OglqXlQyb/yKGmxNHPPYyfm8KRnasGD/4/WnZEvpoNEagO+/D//iJ2iB6frU5mwIq1HkdY7pTfw34j6U9TMsBcUwJ7YfdLvd7lNPhTh405G+v0Qp7ty0QCmq6qmFTLQZOOqPJuZYJ0nAuMj9JKvONncOq8gLMEjctLLHNWiL13Bs0iE19nr0uDwCTyn6Tw+oVOXe4YgQXV8zv22H7bVHT4c1lkAUMoXMfa/ekpv/yM8smVO+x3cKyC7B7+fu0WMn+b/E8QXGnl098JoMJzi4xVOrKKVIqpQaZV5UorszhpMmYw6SLDHacz9N3P3eDW54X2ru3HXRIQWyKNBMJKnQdM6BiMhj4G+QhW6PtR8b8YLk4CwQ8/fn/riic="
+   "e": "8yylTObHLGaROqDPrijLmHAWK7ouq8WoCU0FDfdsoed+lbI9XKYqVNnVfvt2dfj4JLyOp8QduoUcF4/qC5/kI82EVpsc+YwPIt0pZ82HzhnAFkfK+PO+K8FjwNC+quey3wSti2C9jLWPCiPn527xSgzyu2L1J81qU2hbrZclYe8oYwio2paJmlzYwE2fp6LSFQe7Zb0+TvBDmv7Bh8GC1F70TMp7mHxxCRitLQUbMcsLU3Yko1jE28lbHXE/V1UXG+12oSxkqoBRPzguHmIJaL0jx9hJHwpX7Qv0RgmUooOSLUZJyu7P5lU5SdC6Q2OKNG8LiNsk/PJTy16BIn2CdA8Y+7uMB0Y13Nk0vzBU5dMwAg4hYUhCCOxyqDThI37THkrVnTaxEiFzmNPcqARLR/TjCYJr1De5SXd1B5knqVh5a3Q="
   }
  ],
  "paused": [],
@@ -32,8 +32,17 @@
   "text": ""
  },
  "app": {
-  "css": "",
-  "texts": []
+  "css": ":root{--bg:#07020d !important;--card:rgba(30,12,50,0.85) !important;--bd:rgba(255,215,0,0.4) !important;--tx:#fff !important;--pu:#ffd700 !important;--pu2:#ff8c00 !important}.hero::before{background:repeating-conic-gradient(from 0deg,transparent 0 5deg,rgba(255,215,0,.45) 6deg,transparent 8deg 11deg,rgba(236,72,153,.4) 12deg,transparent 14deg 19deg) !important}.cb{background:linear-gradient(135deg,#ffd700,#ff4500 50%,#da70d6)!important;box-shadow:0 0 0 2px rgba(255,215,0,.8),0 0 40px #ff8c00,0 0 90px rgba(255,215,0,.9)!important}.card{backdrop-filter:blur(12px) !important;border:1px solid rgba(255,215,0,0.3) !important;box-shadow:0 8px 32px rgba(0,0,0,0.5) !important}",
+  "texts": [
+   {
+    "sel": ".bt span",
+    "text": "2027 EDITION"
+   },
+   {
+    "sel": ".dev.fx span",
+    "text": "NETX BOOSTER V2 - 2027 NEW YEAR"
+   }
+  ]
  },
  "custom": []
 }
