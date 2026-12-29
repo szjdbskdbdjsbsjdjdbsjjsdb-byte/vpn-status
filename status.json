@@ -6,9 +6,9 @@
  },
  "notice": {
   "id": 9,
-  "title": "توقف التطبيق",
-  "msg": "التطبيق متوقف إلى إشعار آخر",
-  "push": true
+  "title": "",
+  "msg": "",
+  "push": false
  },
  "update": {
   "version": 24,
@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "4Zq1Un3D1cFiZx75fUj0wn+ne4kTJCBRaBZxJyPmTtsBoFnaL/3AZCeFWiZVe8gapNzbE6lRkbh/US0bmGmqOXO0sZuluug2VDXFHqy2MRcpI+AjDMMq9luk3szrT9hBiw5gafIuj4E5UhZdGlbv7fhcESd8DBJ/jvdkYf0o9+fbm+evTCPzfdi4hYrDC6ApoYAtZZ/wXRawJxP8D9Y6707RxBCBBWShb9gO9+2+rBU8JlQ0tlbfK3etyjaqxDmFgE3WG1qQKnKS4vlORn9qLI00cd1w7ijJpnreVPZd9BOZQukv34EbIT18g+BDoEcSV/OSo20sJ6Z+ucXjD4YmmSyJsP+8spBunyxtE8f2PdJDZXtFgB1+J3x3J4ujybW5QWJ71PZjhF7DCrYr2vc6xBkD2ka7V0klI9/MY5tAJRXnQ7JsQ+xBVKpSUoIvwQ/B123R/0BkEy8+PG+09NbChuZ2ZA=="
+   "e": "hx5MhAxJJAXVdLQPd7Ez0oK5RixOp7NwX6riSOfYo8KqohUuQvPkiWkK6ZDQRjM79emC0+J06JG1fJM1aZMOSY4SRK+tFD10y7aYRursWmXxRrfSYkzdGy4qi6Off863aQX2E7vdr0JARMNtzFv5Jya59TZTqKWQcgrP+5J51VmDrCNCaEjkMFygW0OQ/hBFR9ucu/xPggD6x8Ki7JSnz922vAzHPc7a7oOd9w3cBgZ0AprvnKQF3qk+zDkd1hvgAE7Jcm2kz/wqrG+qQUDSibeaAjsywx1Z5A+yy93PGlahPpq1zxhR0qjwnPr9sQ1ky3GahEij0G/mLtjBTcFSqYZ53OHJIVIDxStskbYg2iYJt2CCCUmB4UO4mhokXHNyHcQpZuUTGBX/ttT/jdNBWkvc4spF0rpChSfeLSvQniFhFtZ9ofXhj54glz1JWGvI8mLrg0ClL+d2+1lle4ei1zimYg=="
   },
   {
-   "e": "Mk+yG1kI6AzzmqY9DQv6IOESJ8wphXx5X3EOy4HU1MZJO0uz7sCF3o7DaeKpksxsCkLf80OQtxSESSAFPsj/pheUvKk2eC5toT7MrRDhEA8M9NBNtL32Wkj0eXkdiOzDtd8mBMsCV3zyL1QDjlBPzw42UTuAUbtZ6P1Iq4tZ3HhHAd1R6+u+aiigH3UZex3tAtXO8mtKZMYE2g01kAaUYTYFRzxa3lLMcZKR36J0pcR4jWG10hTMe/7R6wEGU8Zc3PqhSF+l8sIKnu1QUpIrU+0qKvqVXlYdja/V6G3y9WRFV598KVa57eCS6rIoV71HsE0T8d1AcQOw2lQH5CJ6oqiThiEBVV0NoJGz/zQoje0Ij+IGcjr8pR263iE5q8xZAitN+o7tbiztYvvLfJzHfbmZRzuGDj0aSNOlHQLiDEm1SQI="
+   "e": "E1Cbaf8blvRffI0hsZpUO/osX0BYpiHrg4FLyoCud988fac+3lyoVPUrirfTa7B/lL0OaxUBYsAA9gisIe3tusleCtxovzagKwXEAWGOL4dwiBcOT+wVReXzia9dK6aAAm0q5voMVVeaptqDxqwGGnEKrcA13SHL1z4wO3GDtbj3HRdwGzJj2uv0knSYrU9WEDwlbvhnqZHnadmDpPZj9s+XDJ8K1of2jh9Fp4J/2YX5fVBgFPciqRAKnUfiiNF0L0h6zE7J92YZKpFHd6kHH69Y+7vWSZNNvK8rIeHcKQZlQgiZY/JbXpxQ3dicDkGg0SPTNdzWoEcL8ofpi0uROJ5xOVbkzDku+Y/iDEvVAELsqUbPm/KEeJctUYGBqMLhksRVMei1U4xS1Y18yEWY3o3xWyIFXP4DYMzj2RtWsGmVDe0="
   }
  ],
  "paused": [],
@@ -35,11 +35,5 @@
   "css": "",
   "texts": []
  },
- "custom": [
-  {
-   "title": "توقف التطبيق الى اشعار اخر",
-   "html": "<div style=\"padding:16px;text-align:center;\"><h3 style=\"margin:0 0 8px;color:#fff;\">توقف التطبيق الى اشعار اخر</h3><p style=\"margin:0;color:#a79bc9;\">نهائي</p></div>",
-   "h": 120
-  }
- ]
+ "custom": []
 }
