@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "zS7W8S1JHdd978exbMn9HryemiJqvbnl7JKCbyMau/YQbmvvYbVqrwS3Z+7lDI/tTqwe7sf3YMezZBo/EFgKgQxjSY5FKGU2AqVcol4YLswHjgVLyVBXw8K701YlLMyR3l5Lg0BN/7MrPbsMfinC3gC434UhMAI+/UKCgNGgEgx7oOGjc+UvFBRq/iJNbyomUF+FKhQHX3/1GcrTKe6e6v7svmDZRNzF/fRgXVb7/eJkM3KmT71Yp35stE822/PcRqoVBbEmdelVTILAL1J/SI6PlL57WNSq6PKvr0uZ/FVWNIHVpLgy8K1Z1X4Y2lGy/nPmXI1ie2LmlLxtcp1eOXbpWkn0aXo4nu6nt5Z2Obh03+T9YBABi689qjcMpvRFMn53awqF3ajYCeXRjqnBrzJwE7+jfvc6LWcbnscVY7hkaHEJWNiHumNmM6Oh9av3Xi2vBaWGfJ0o5nHfvD34fT+pzg=="
+   "e": "D/Db4L5GnmfmOfLPBW1rWmTyOkOXlcXXpejKPy0Bd/Ed22Gj3F3EXBtK6ciMWBd02SELIXGtuc+N0zB55ptk+ArdXt2jycA1On6Fi5DrLvF3pzjxrx7OAc9exU2tk4n3H8VNJzVqbUwEty6/sLAPZtFKU/Y166gOTBJ88YFTYaySmkS3zdyTnuvC3HzsOgIXKdLA5rKkwvvjTLMcCwGcfFM0+d0ZKw4S7xL5QvBl6JQLMv6yDOKfnnQAWVxKzR5fL9sAGwZwbkBMXi6IJyj+h4dQbTKLWDt5QFFoQdXBr+cx4KgxFAFFJTPt+jnGHTXuum/K3P71+1YwKL7cxQjJ0f/I4h0v+H6hA5nglKKi9ahXd56bYDuR2+d6jy2N2/5ISlWOY8h10BfsKdfhUxZY/m1Ud7Pcte2smUgD4KDs7CbmzhA0iHkQENmgQYBbWMDOOf5egfg8XzsvU3TxU1zkVdIeeA=="
   },
   {
-   "e": "gDFc58IT++olecQ3hutApJLcJ9+B2oGjOXpMUB9vtFaMbgNWp05C+1o+EnrAzhAA890Fd6EUbaNN9wZEuGrn1kQZULQi3gnoOeayNEgH+WdopmJFBZOngPpSXv7uijaxKehQepGjbqYr8U6qecXW1Mj8qGrvXHDOOmlKaS17JUCNWzPpIZRw/qiXo943Et7y/Gk6PGJz2zU71Sx9d2RPK2ZJ4C+4Zprfix7MxjwdmOyoFBZ6kdiIkWZauYyE+iqwEZUo7Ptcl6E11yTKqkcPXHVZ0If9WmkstMjSkljWrKQm2GXJGaciTOIKSHIFGx9vtJXigXsU9uz4EGji0Wws+qAoYO9vOJirBoabGrX6DDb92AdIjCaGka9RoAJg/HouXft2dj05n6qyZ11WWPnW+kknFfMUviljVV6Z7oSXNzg+GHo="
+   "e": "4Z7GU/Jrsv8Ks+oC8vLluQIsD10jImD/wq5K+bKSV5VEWHO6qisCZGD3qsweYsUN6mSWWapZyHs//ikYLuJpu4P90J+RafqyA155zqa7jpyFUeUqFG/SK8hAMEjA3LGbB6K4pieYA1m0YIiAH936UaN5wXX0qfUFXw6Wa3rFZSCXAVSB+kPc6/sN2UVMdjuSEiSC41FxmloA/H/1CgR+5VTIMtKKwb/HZy1Z6SP1aeJs3q5gZE1m/vulRPs8yrmNIVyOlVd8IDOav1IjQZ3ujQM/5Pv6Zj2etL12vIjY2Y7ELnjdLM1RCQn0xZdgMDM6tFbJUeESc7zXR5YPkycNkNtHP++K8botN7xFmrTOiWd6OAsPDqvrToTrK/OrqEvfudpTfrZAiYrniv+Im2vXcE2estXHl+/tNaqNINb6SMAe14o="
   }
  ],
  "paused": [],
@@ -33,16 +33,7 @@
  },
  "app": {
   "css": "",
-  "texts": [
-   {
-    "sel": "#v-set .card:nth-child(1) h2",
-    "text": "⚙️ الضبط والترتيب"
-   },
-   {
-    "sel": "#v-set .card:nth-child(2) h2",
-    "text": "🔌 الاتصال السريع"
-   }
-  ]
+  "texts": []
  },
  "custom": []
 }
