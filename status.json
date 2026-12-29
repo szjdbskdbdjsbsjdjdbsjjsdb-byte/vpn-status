@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "9fP2Gg8a7trJsDL6hY+I7xqnVNBnhdWnZVKrG129HI9HgxPSRW/Rmwg/Z0GowDhzYw2jdnRlmt0FYJ9bUBb/WtQXeNe2L9HuN0SoGTHhkDy5kIz8tZ6OpYDYogfqRabaRUlSzrVW0asAM7MLh6W69Tu8mQLyIVAAfEIjA2U2U2l+CBycxV8TIDLMjCJxuuyVIZrpvzyi3KfCP/BxfXyhyVwQBMEaMisseaMZZIEtXUa7UIzqCAQqwdvLGMMA2Vw3FMIml4iT8vQi7UPfPsbqy1UZJdw26RId0tqA9sL9Tis+TYHoG9R2baK18UjVtenQCtBncMczcmEzNZGe+8Q3Qd/RxeQ1U2cty76oSaIZ2Q32yas5YcTDrygu5YkYfrIZo7jnHidIA8vPsv2JmP9BFKUbITDKVxAg7p2tQxs+AVb5C0HAmSWhzEpJwNnLuc9DL8AZEJw2pm13vBwZrKvA8xmpUw=="
+   "e": "kqcMOHo2W/0hpb2e44MOuvnZNXNf45EIPgoFbwi88K9lY25G7pIYPLJ5sJY7cPYRiwCaCxBMqvfy9/c6fNTVfeSbFefA+mT9YwS/42i5CE+i+uReBwnB4/PDzW4lLqeuCi1Qt7WHwYKZd0O8E9WYgWpey29sY1psJiWG+ptdXfMTD5ov6uPZ4gLWD8CW/sUmfZpVF/U7VahdU/63jHWOF+4Ex+ErjevQRQtfaMeDFqQAwI2kZoOfgZc8siba06vqwEg+UHmfzrHtju8CQ55FIacbPqC6fHH/6rFx7hFI13w8dyUX9I//zlPXQcMJ46CRD9qDfZX/pKE1YtBT5zeM7T6h7a1HPVrYAU88W07+/kIMrVjJNd8Y+2S55tkLbYDfMinkuPr+gssG7j+OuP4pPopPehLRLkke6YEwGQU+GG2rdJ630t7DfLrmT3vgZEEjX0+1Z5lX+X3FngEOn7rdusN61A=="
   },
   {
-   "e": "7P+A4SyyrSK1ex4b0RsB0yiArfNQ2ZbUMPmKNPMjspAfVeRLFp7EBvkB2HEAU9vk7DTwg3R5IBKKb3So6Fu3LWYJiEo6weHw3ec0dj1y+n85GN+p8HmBk45+59wiBAYp+R2eHdUk3QJ/94iMVDphU/f/Rkt1aPTHaLKAS7fmuhZ6RX3dBT8oNdw+xN3Bg6RLtqXNC6DRTzpd2YgOWqQHv1Oi3BhyNgMkJn50SC2T2Czz+TbFG69CUcFYeguLpZfLlbo+dHgjskH/NIaajUp7ZmlmvlF2KJ48/9CxkI9HR8WwgSq5SgX75TLQ0+vS6Pmh3VkNrNud47CMpTcSDgVM7rw7zmxhJUhDgxrjc9v+KZ1x90wiEnDOUbn3+XcX+IVzplVJ/vhXFE5eZqJpCfpmWLHeJ/zseTUv29SJWib0v+imx/Q="
+   "e": "KbkOy94+hqNX65kDP9bWiCa+BMdY7EpFnTrXD4xVZ7WsK9/QNDRDUHWnok2LlOGlGjgOlpRHsQPt9Pmgt42KDD12OHWo8kRzAYIYHpUoNr7SeCYxgB7jDNg/24wuwMp8cp5jnI0pkmBmAO6FqDhONIO/R8TRzTJ+G+6yMj7PTT0+qj4QnWnXQL+yVVEA9ZUOlTOLcK5dUOTzXivcwoiflv5RKaXRo6v6Q+wlovj5k3ef3QlGiN236Z9uX8DkSeCnbxeidHE51jLiIUxsRNNsS/Q2kWlkGvGMeEs2oLkmDv/jrkuOJZj6L54i83II79PjHCSYfFsEoV03rwY5MUHbR4T/8SYCA8hZtXS2BCdYKbNjhHxRk0A9Vhfmw3mo7ZEY2rE5+WWI957OOGRcIO3nPuRismQm636ndq5c2fUo0LYvYdk="
   }
  ],
  "paused": [],
@@ -32,8 +32,21 @@
   "text": ""
  },
  "app": {
-  "css": "",
-  "texts": []
+  "css": ":root{color-scheme:dark;--bg:#030303;--card:rgba(25,5,10,.9);--bd:rgba(255,0,50,.5);--tx:#ffffff;--mut:#ff8098;--pu:#ff003c;--pu2:#990024;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}body,html{background:#030303!important;color:#fff!important}.card{background:rgba(25,5,10,.9)!important;border:1px solid rgba(255,0,50,.4)!important;box-shadow:0 0 15px rgba(255,0,50,.15)!important}.cb{background:linear-gradient(135deg,#ff2a5f,#ff003c 50%,#80001e)!important;box-shadow:0 0 30px #ff003c,0 0 60px rgba(255,0,50,.6)!important}.nav{background:rgba(10,2,4,.95)!important;border-top:1px solid rgba(255,0,50,.3)!important}.nav button.on{color:#ff003c!important}",
+  "texts": [
+   {
+    "sel": ".bt span",
+    "text": "NETX BOOSTER"
+   },
+   {
+    "sel": ".bt small",
+    "text": "CYBERPUNK V2 / PREMIUM"
+   },
+   {
+    "sel": ".dev.fx span",
+    "text": "NETX BOOSTER V2 - ULTIMATE EDITION"
+   }
+  ]
  },
  "custom": []
 }
