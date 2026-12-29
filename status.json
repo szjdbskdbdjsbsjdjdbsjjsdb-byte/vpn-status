@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "rUDlHeiQbTSxKg4kkk81ZACVAdSh+/rpuYs4MDjsAUNuvknLDvXYbSrmkTIqF7xyxFceXGixJQ/gK7WupIVhgl6qLfLJyEpMRGDpwV01yhv3oiMocSil/xBpLU8WcycMy/4ufd3FGvfyfiBx7+vQvt60BivlbixUgDXytRz7O7c+bb8SzV48QxlFjSdCn8eyPwjYLPHuVAfw4qIH1R1zUfQfcJGPd8oes0u6SFm5rLUFFDCn1jY+NrxDu/Jppo+UUnKtj83nCNPen8dmMnfBqIiUIaBeqRcvhFD4TQAsQkj/kgRmpbzK8sJTFv4qS7o03U8jUNCg4lapu85VktPNBG6E6AhLSSuhqr1mzQ5hVEQTi26QUhTdojvGUP2b8pcoSl4qSNyKkteWN+MYU5RvzgBiVeoCE49XD9pQZ/rIXkpgLrTpgf32vvKJQqCoVEcaPNvZ4ZsTznzT2+uCQFouCx3y6g=="
+   "e": "3P84TDqyc2nroQtcAPPhHBQatfdyafL6q/Xfew0zuZimFfJpu/MufnWzP6gaYQglPLUL/sP/OR06Q92xjKaCdfwCvZtak4oESFtQdhKCUle6/SuqNFLRq5FB7umH2oajuOK/ePguOgMytlZgXAk+M2UCbmc65987e1KZRFuig8/vfaRnkzuNW1gEhhy8RyD/gvpN8PCc02s16aJIn+Bz3ZibLlF0K8TOL/knWRhTBW26O9Dmk73yMICueVpibF3lu/7eThbBn2x5i6mxsqeBkf+lb7g1OFYv6nkQp6ttJClcCqkSa0aKBowkwWw2Ox5iRL8MUAQzbFBGwVnavyBQubFraVfWgW41SYHS2vJqeE1JrsL5NGc8xk469PBzgPPGpivXacbN+nnq3Le2CajA8Km1vG4bQ5prGwJr+36W4P8Zs1Wod/0/eF7ktrnsTixmDWxMXfmsclE+wm3flLiJBpkrDQ=="
   },
   {
-   "e": "fojrsxSWFpNbRjZLDoe3Z6gThT8/DzAZnH+35iJ9T9iNLtejmdugoszJ1kTM5MLZjTOLNDWedudR5sM0HwMsUCNgznVj1AB3dAi04FiYNQ4uTkCh5gA2HKVE2JCOEYGbaL2EMKTqWZJ0XZAsXx5C9fXTNkdx8AkWDl87yH6e5abgnPqCEAjVRDjIOiLmmCmykRmigC4U7j6Pbmb/pSzl9rFRWiMHLz8k+sKqu9pF8WxVaDCNfRGeFPD4b1Ga99TWOLi382doVOfh7Grxsfx7/c28t5+1ITpxewtKtkLHvsA01C0pVN7EZl5q4DQG6+7yYK4ZCxpiZkSsPzYbR3xLipbvQ8Y0pbohVwue56I5TXDFBzOUDbbxLvdlPvDKBfc/TUVz1p1g4/ApFyjQ9bJkQPBjDxF8ZGnLB22cYf3GJ5GI+4Y="
+   "e": "2x/ycfHs045jXJ6XORS4x51dkU5p6ww8rNzNT0UG4lFbWGueTnB8jVf3wJRJ7mwwsONNVTrp9Pf1VSYewA8QRwFjj1tSgR4qGB7tKuAlWIkRrKJQmxgexzFbXin3Y9XGWluQMPafhrLs2M/KrbUlFh3GuxllIINlvpELyjiXjMG+RP2NZ1L7jlcZ805kihGrMq29SYAVMmsXAHACx1zDqbzwucPJpqmB31gi1RdM3UcedOnGJdBdEd/fBICeQMYAsiZEhnPVN4HtQwdoSwiRfRNxLnLJAtEaMSNTwjzlnOXf7C236l0WFPlrlRqd/30c6mFDb2uSuwOLDxoVgKYYvLS3Ei6ghZPxo2fZpHWpYt3GEeYhIH8Pa8F1Dt5Cc1Tz97Cxt7nhosmHjOx7VJoYA2WI4fCgWpgW/WIofTHOPiHwuFU="
   }
  ],
  "paused": [],
@@ -33,16 +33,7 @@
  },
  "app": {
   "css": "",
-  "texts": [
-   {
-    "sel": ".bt span",
-    "text": "2027 EDITION"
-   },
-   {
-    "sel": ".dev.fx span",
-    "text": "NETX BOOSTER V2 - 2027 NEW YEAR"
-   }
-  ]
+  "texts": []
  },
  "custom": []
 }
