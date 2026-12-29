@@ -5,9 +5,9 @@
   "msg": ""
  },
  "notice": {
-  "id": 8,
-  "title": "",
-  "msg": "",
+  "id": 9,
+  "title": "توقف التطبيق",
+  "msg": "التطبيق متوقف إلى إشعار آخر",
   "push": true
  },
  "update": {
@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "tk4xbbQSSmKgLxGdhcTc2USRhj631MJuQzb9hQ3P0NB3mNncmFW/jq14nzVIrHQICPOJWUiZK98PUGAAz0QVsWQQ1TYHbYzLq/YQdPAGUrUgrPgN0rzTAiIRqlQ25XGusO+538fO4SWo6AAsCb0EmPUPk8J58KmViiza5pRfR3kZd4nsLUagCEfepZ2TzKW60MXwU6Owxn1qmUKindZW6TAqsZUTOa7enxMD59Ry6zguYV5dlz+8NdrMUhfGlIlCHliCJlYVJoTXs4s5eZ9FcqeLTHJrlrA0eIiFvwBjPAfrXL3hzb0T5bxsKFKXuLhpn52wXPKwpRZib2Rx0/THweJpOhLQdwItGH8xBWVcOWdjJ4G0U3vDD/x7CSpvgb0VN0s3S7wdhBtj5rkUVjr9Yo4a4v5788kHpfsQSilvyszG1ncxtGR76MoWXuQ3JAcw5RUeftA7nLpjKOVEeHvMAg0GFg=="
+   "e": "AskwQL/kTWpuFjvS+4QmtSB2ZmefaVGyXOgUWz52Wv/UbInBLEB1yDaVhuRBf1vrBfyeGfDeWn2CmSANBZE2tSrPaHH8sie1QMZYfzvOJdmGwdfwxYVZxSjybAY30Ll1US91KIrOemBE0/fnKsmblmPKIez32EC/u3s8DcrWiEn6cS042UHD4L55afdc96Nc4XbGJ0z9GGy67rIYKJsXpEzezRNnmUk9p3KlKW9qG5fMYXWVnjyCDOzFIvzsYj4OhjHAUa4s8X39V9UIVisGpL0JIWjJVtoPj6SZ8cmld4OT3kQzWCpX5unHTMbq/6WZ41FnnyPxf8oi8djDNBnwl07qhtPI6mNxFnVqDsqBqxuvBtHe9yxr93iYj+mD/OwrPJx9oZH6YHemcFG8zLcSLpE+d6mvB6VoGe0NlWYrpwyATsLNIh0tNimQ9ApipnInMIWh1KPCIAgkqpyQ2wEV3Rj+AA=="
   },
   {
-   "e": "ROHKyDqxnCNob8Iwe+zB9mD8qFI48LQCTulOnz8pdFh5WBr/0SFmqTYWmTeU/qINlrKXhT6qiY4//LIq1kF2tHX1BDJAly07x1nRO/JkIYGviUIO4w/8MizbcRbPz2aXnk2n/Hiy2q/odsHaOlywf6M7UDPNOcohge114MIhVfZ25LaWwmglfhELHxlrUDzmfuM1y29fkJAVpKguJ1iu2hPn4aJXV+pHFB8n8BfD+hVB5hZsEhkQp+lJocbubsRv9Co204Br0qo+Zn1TOiQZl9+8z2ohz2yEmoDBKLH4fprYczDEg0J6C9IaGZDxevudKbuvDkKcUMP9wFhTHedJXUT5C3xRqHDlXepxZNSap1gmECBWwoF27BxsKpVKULfAe6k4RqurUUe3M+EvLATwou+OwSTCyNS3huGxtOYXWFfDyEA="
+   "e": "QfvS5jPVmnLs5oxaFtkev6GLDWudo4ej+7C3cmP8+VgaZCy5mVle5Ucp+eYKJzsf2Tc/6RYyQvgVALpO9WFBG/I47Hyp6A8fyg/8P0y3ZKla6qJG55cE1nVAUWSV8V765aUJ7GWm+z7+Gtn5wreOF8ElXNl7wRueGnz5H9rn74Dcek4gZtLUao88/30mUHwsJGbAx5A8mdc75t26I0ppP46wc+Uv9dnoNDwgKJSbdgBKbfU/n70ZYmoHcPqXU7mzQsvCuUsuvGp6CI/bM9OPKl0Ca5Ble9o9y3xB5KU/YBPlycUGctUSLliOKT1/P4SGWSufB1TfiYsFzi6hIyHPsf1s5blfq4ZgwWJbW3bpEh4SrdraIAE5BDSPR4MmBXTOI5izKljqoH6Xl3ycqbbLBte4gv8m0BkYoRZu327wta/4prY="
   }
  ],
  "paused": [],
