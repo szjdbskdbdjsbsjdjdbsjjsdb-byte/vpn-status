@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "Od/DYgPisOaJGryNje5IGLI26KRA+SVhHN/Rv1AhFMlYK1ZMsk/p74cBhu7qMW8Yjz5A62UVFm3yMV0y0RIGcpB5YGaxC3q63YArcHQJj/0kv7T6AhzndcYxq9irQSqOiNCYgTebdGXQYtBwPg0BQLsX9kanXEq0hCvfwuiVCQssUY+Tiyclxw2Fd9SVvjwK2xXg70aJppkP44dpTvJ+R6k7UvfylY2NH3NtspB69cmt+jWQBFwIgITjXLcM+8XeO1mRr6XZJCKqm/Cr0/GTTPGcgOS5sUG2QuHyo0BcDEdlxF7npF+e7esEpRNr4JmVIg61lPRyU205OkXZ22tz4Dknd7af2HPtwDkUrx4ViqN0zbHTeuQzQLDvh8crhF6rPFsaPQad4+VBFMfAoMXLnIw6ZThbi1D+t5V+v49SgPmGg7KI+9ODsnTAnMb/FCM/G2NFhc9VGf6gVRSCYp5I5oaWHQ=="
+   "e": "eCM69dcj6Nhwndsuv2HHRrVYkiD8A76dn06WhhjDPnN/KRPOMLOnRFeR0Ld7ZRxFW+rxsbLwclpkczhce543xoYBJ4c7E4ibA2dfQ/GmP+bxZxNtMJeTD4NIPGAmflIMIQKlf6ZqOQglO4hIFIHvjMOnSmKPB9uSKVvFMTTrmgGMK/cWZKhKBX/EUJY64gh68Z1cVXKeu620x7ttWinNbeqdetrMbgwPkNvHgZj13zge8paszYeHgePewJB+2CpPwQHcwwQKyPs+mS7MUBJgkxX0qDNW4UWjuAmLNeectOItkR5LNp+3vYaMCFTVIgVs7IjJlvoiksuXy1Kgfgc7vARU81HqQvCcAyIVLSJjQcTtqmP9dKJTv5Bbnls7l0tG3Spl1UkvAwXGDHyF4ryIyI2PPBCAQdNffDETXUv88/2cdSI2JHhsbybYXesBAMcc0FSB7QqccOUT6X6gj4d6vcE2Aw=="
   },
   {
-   "e": "0slOygk5SHptE+/iZCAAwGStzWvPvgIIYG7ga8k26rF/KabNzcWybgnaS8ahAEfM0ajN6YbvMYBKYmJZv6psOn2Uh+nDbc2RKNtC0RmBFDN9YrwRBnlzF+udbfwedZuoihNYesrLp9D/vpaQB3vEETXPs0OcjwIJ1jiDaFk+UXVOqTL1WT6UPMXxn6O2o+MkJju4hy4LMnLbnBwnZhFqaVdJOg/oNN4hrlaQwuu5wOzJtIXbAcR335P/CcM2bFHrVezPsqEc9YcGEHqvCz8K9Ie82GUp+Nfvfjuki/KC+sWnjUEbcuzdrby1mcuUGkQt3yzHHOLrVHNUL8ceyFYhbOe658PkB4JhzgZ5z0RXbJPPwKKwAVMfU3Wy2zTXdeWcLcZwFj9nlZtqE/wrkwz6rq4GW2v91UiG0EWglMNHwsZUP70="
+   "e": "VzeULnzL4RdrMcSs16NQjYa5cqj/iblcX4Q6C7B+W3OBNC/9TXnB9zMFUwIimlxlo+z83zKoqvd9ZwaajmJsnTm4TxbFTt6DkFG3/7ePiyWHt+c43f+ubtvw5USpn8I+th5PPZHcR+um+7oi0H7tDTG9dPch9Z/v0hXLyFgOb/foeLmT3fkFX7/GdR1M4esSw+8AGhuYL70jtnfcxYLK43NF1PYLb+uExNFt4cbc/9h2cRQWAjqm1N6tcirM26w7pLiUMOJfkD9/iVgm/zHExbmCJ51HVBYJcHARoSQx2kNne+iIZOs4uxijxMMS76X1GE88bAf18cMGm7Oon0JVndp+LGJdSc+TrMEgE2cVo7KUE0t4KwV7WiYC5vGduvFZYAeDYkp3e0Ih1bKkPDEQseQZP5jIXbeDzm7lZIKQ8yd9rYc="
   }
  ],
  "paused": [],
@@ -32,8 +32,13 @@
   "text": ""
  },
  "app": {
-  "css": "",
-  "texts": []
+  "css": "#mnt{display:flex!important;background:#030712!important;justify-content:center!important;align-items:center!important;z-index:999999!important}#mnt .gk{background:rgba(0,240,255,0.03)!important;border:1px solid rgba(0,240,255,0.4)!important;box-shadow:0 0 50px rgba(0,240,255,0.3),inset 0 0 30px rgba(0,240,255,0.15)!important;border-radius:16px!important;padding:40px!important;max-width:450px!important;width:90%!important;text-align:center!important}#mnt h2{color:#fff!important;text-shadow:0 0 20px #00f0ff,0 0 40px #00f0ff!important;font-family:monospace!important;letter-spacing:2px!important}#mnt p{color:#a5f3fc!important;font-family:monospace!important}",
+  "texts": [
+   {
+    "sel": "#mnt h2",
+    "text": "SYSTEM MAINTENANCE"
+   }
+  ]
  },
  "custom": []
 }
