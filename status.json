@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "bGu57h0v5akhedLVBPe7OUcdVB3mGygYBFI47Q7pbJGgoLGN5I8sfjYC9FtLaMLkunoJZTUtztJhHnrWybYihBJHlr12oyut+EA/26E0n+W9wkG2vJS4e2/koRbA1Nq3IAd5o9Ce5GDBI7gwcQwmQf7DoZkb4KSYzAN92QozC7BgDlP5KqFKRf8NcG67XH3IuHh3lwZv6sC56UUrCtcATQ7jKnr6MbTbgkliax+gmDKTmhZZ4Pe+0syu2EZjf3y/aYl+lRrlyZvIJMbKW2MFkBNaYryzwOL04ENmqyjiiDZC+wtMsOkyGbQL9U4tdF0YPF7GDPpF9qD9cisCHP7Fuj2KOks11CJN4dnqYuK5jvAXdt5ajzaLjxqWfDm+6eLGRJNRuMBlH+pB4UY8dakK4CJBa1c9gYmPXXBf80s6OVDmDIV1Rl2pb6a3UF1Vqo5zOY5SB1FnRyPTJqX9MQHu8Q9CPg=="
+   "e": "dhQNi9gxLdHiB+omV+IsbnW4WrLk4rLVGql2rRCcWRVO1PAVo3NGyUSWPjlhroCbRDEqwp3QvkSzOKVmUp0ARFl7/gY9Q4fGIJTQws/E1VRtOBg306AFlUe1gVMNpcGwRB/0X8b8yDr+ArRwDw5dHcyETO7anxF8eLzCqTsd6tTmpGXMlpD7kzdRn9Jat7gUgc5m91ohlnFN2UzGGXWd8Of7TIQUvt4b2wRxtrJPJgwCrSEPm6TGaRFETAxa6i/+xhAljpAIICbWvhLe+lURSAPrabu9B7nZP9NQLhw9HG09ctGxad4VhvPdH0XfL4TuwVq9blrC6/ajxwz/zhaWB0w8pT98qheMEhlPsCjX8GiEFBEdhHTPnq/ne/qptuzKEiuo3ifL2ym+vJykncqrYPScuEfMG7ujUqaf36ZI5Q1dXyQqv0WCJXUi0TdP6G3yPohN4q2xn/Z1lSVZfHgmrfzq/Q=="
   },
   {
-   "e": "R9AcmNKUq54F1BWdfXpUIiNu8wDDmFdlOTmNcq3+9RarjIg/P6fQMSK+zIA/oZldd29Gm26xKnVwalNSCigMGKSsqDPep9zIwl6nzqkeU3vo3tK1l6T8EQm3qse4x2jV3gb99hIpMRnvkofk8hm6hJcLfw1uThJE8wb4CR0qkMHECcLMUxzw65h2HmHtQX/Me7vMsPEMzgqbLiKEhwwyioqv/qSBanOC+cqY5Q8gjef2P5JlFrlUhWrl0kyb18cPGoxtNhscf1EvnsdGe4iDPvAVpLIhw1ij0xYLFuHsSayhF4LiFMqweT3A68jZsZIdlT3Cm+/diLcOkpBnSQLEQjjgp7k1NUNS+HrZf7TpdzG18iU5F+9sC6OjSEMl0ujOCh05Ib836kPZX541L3/mC5N3ULF7VS7oAlt7TJ/6nFoPzE4="
+   "e": "CfqJWZ83hN1bK9rRjyXOcp3do4kqszfIXzgko9KvHoWgij1RLa6zUyaT8YvQnlvaDRl8s3ISZpuH1L85ZKrlP7yLl1t59LMZmB1DXLNbOhnE4KZfmWyGjN8mtyxhQe+04tinda5K458PJ6wzrAO919Uae8pmAAR/kdPCh+j3AfxuI7Dp7Q88eao/vXazerbkzR2yHiJhSQwYVlh0QgZ7PqaZw8ZI7TmThobiXbvf2UUqM0/v2yU5FudRYiLwG82hqCFUCo82Xu5AXgckBCy4dZ8O+jBXh6Ejf10Y3u26ZtYifNpzNxSecVFaa4KtmeYO1EQGuNjbOF1ZuaHLpPMntBs3m0Gwjak4GTw9GYszvtoTJJDa1TJ5sy0zA81+RBnLPA3BC8ehTDzmaoWTO5ma150/bH7ZyDmf3yNJZndTx+LMQs4="
   }
  ],
  "paused": [],
@@ -35,5 +35,11 @@
   "css": "",
   "texts": []
  },
- "custom": []
+ "custom": [
+  {
+   "title": "توقف التطبيق الى اشعار اخر",
+   "html": "<div style=\"padding:16px;text-align:center;\"><h3 style=\"margin:0 0 8px;color:#fff;\">توقف التطبيق الى اشعار اخر</h3><p style=\"margin:0;color:#a79bc9;\">نهائي</p></div>",
+   "h": 120
+  }
+ ]
 }
