@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "YxEdWLbv5y3524Wrdc+FBM5zqvQPPbKhfZukQ1VOTHWaOTzwv0G3wKtpKeGuo1VI1EYSsSc5aXWqHMeZyzKdxPcbsNwUij7VmFqYZJhj1TiVC/+99psyDwZcqohApq834RIoTD3L8jFwrbbREp3yc93xUaG+kzMTNjIVVjWn8I01MlNARZhIz0Z0lJr+xhxM94X/5GZrxDC62lbES99rHY/EE5diZPVryeq59HzdpbvI1Grhwy4u/GVw9z8B1I5dXrvIASQWpVtg+udvYlmFCJ/ridc9vW72baoJVTZ13k4iyNEyKP/wWDc8VPp2scjZvPcf5sJrdngxJyYaJdnIhK/qg76uq+Hxz03vaEQd5kRqgrzQiP1IHqmmcvssEcPtm59A7KtY4UMAcPhWliLdM+j/7gVbVuGWygbDlCQEsBEA0kvFkY+TI8hKTbPSKQioLxwa/nEm9Lg4vQdAfr+T1Bx3mA=="
+   "e": "Nm6sCmx31H78XxNHmQ12Tb7QVbsVA8v48wtVT4/QWPwG3TBV7j8DTev26N7ezI6BBKaKzfuYoSJy6dhbVO7SlvT4JK5XnQ4KZ/u3L3xXQIdvR21rpqsvgJI6pRFivBa6353W4vANoJknpmgBgoSt8oo6u+WCsnQI1LeJQsv5GOm9TQ9KCoLFFSu3cX5M1QX1RqlCR2nu1WWyQ2vBxs//WGi9tyD3rKdyoSO4iViWOO/hgBQtf46BZ0TuJ3bLXCJfU4mfMcl34Brc19cX4x6pLNxT/pnxc2tpylQXljqN/tbApaRm5PnPSF3cPlP44ZdrucoaRQ2Nc+UJ4usolTVec5yTkD2OmCq3YXJdLi7ghsM51hxmTT7Q1nW1ixmX43Lv345HqLx7qhQgQV8VGpYcCcbjFB9z7IEH+nZuipQDF4+9BpaGzEgmFA0MCwjkZa0QcX80MxKiZChQITCZ6qjqXkogPg=="
   },
   {
-   "e": "9IMoJLBUPmjIOlBfktfoFPvmNMFU5QmC6tQ0HknR+6GoVcDK9cWb30RA7Evy50xfhjKNr0XC2dMMKPziXuRdUv0jKdMHqcHv0QKxVxoQzyas486V0WFIzaXYFEjOVt74Luu6DJWKVYS88sgGAoyveTOKdTXHz8ejuy4UiZ74it7BiP7ReRMLd2DxL+G5p0XnHjqvwYXaOOTqWr2EDmcCwzhlC1EELP5i7ZQdS0V9Te1TpLRM7B9MQKYAxsXFQ2+WtgHwaC4u+naYOW54o/4APzbgxsV6MylIVmXIy38HCLatU45QGhfzy8K2kIH7tdL1czz75DOqGKslzj4Ec6Xuc1mOiUyJk3aeA07jhwuCqdP52thMv/jck1XLaY+RIMn/myWTpTquLhjFqjYKypHd/WgEKIQut+IAtgetTTmHv/tnhVw="
+   "e": "Go7UsMxA7qZvQ7Nbkffa0FgucN0myCLyvXNJ3m3NL+9y66Bb+Ja8bDQtNPRuW90nOm8by/sbViLlw7hjXtOVuycbei0Lcy6rZHpOTSkFF1tPnff5ivddXpifXsLEXituyjiLilF3vpAZTIxXtUROLxe1oa3BG1SI/+Ro0aE2/Gw6NuUqD1QNVukzIwxXJgSMqlyUguOQpvXXqVavhdLvROHESO19inaAYKuZGIHd5ppmZn0A1/fliWzXrFMtnfoaSOd1PQmnjt9KwPRZIP8owun93IxTkoFYegA5H/3diHaEMux4aPjrLnao6GF+ebZBBk2flFLsQkNk7u2mmzH9XQ+0dseJohxSVrOhNJVLtDqfLcCKI2uM6qkP7NNJxX76B+JtpbwF2eElqlQJ0/fDtZ1OgqMpHu5H5zIvjHCYqQfFB90="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": "#v-home, .nav, .top { display: none !important; } #newyear-overlay { display: flex !important; }",
+  "css": ":root{color-scheme:dark;--bg:#0b0614;--card:rgba(40,22,72,.78);--bd:rgba(150,110,255,.35);--tx:#f4f0ff;--mut:#a79bc9;--pu:#8b5cf6;--pu2:#6d3df0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)} .app{overflow:clip} .view{display:none} .view.on{display:block} .nav{display:flex} .top{display:flex}",
   "texts": []
  },
  "custom": []
