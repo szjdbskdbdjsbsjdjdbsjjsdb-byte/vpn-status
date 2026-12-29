@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "6h0ViozVr5178iFsU2+JAkzdyTwemNqCGDw5GHiGrPPWsLjBMUyEQbTtfjQ8GYV0m8mEXV07WgNnkYHBzLgVo0qwsongi03eLivQyce4kAcfATBCJ/G8VHwKc3VH4aMNJbgmTp43rMi5ifh+vyRxmDaayCmBbnMaIiZZ9Is6/+2F8l0IVljLxA6Gn3jrqAhGDYwUwPwWL2YiMcmNvZ01IO5ZL61BM9LOfOc9UNRRDFzJSup70UUroBiVlLSKT5SLgI0uhhVLAWMfV01fGvNB+Nvtzty2sP7/DOVVNjVeg+NMx34h4i0U1pRx8UyaJDPNMossUfpDcrWpV3ANc86RneZIPwTTQbznbSmFeTUapRcoGQuPtx5D+W9GC16/c7jonWQ0q5MgPZ2VxKT9OWyeBPu30QykI2KD7wIbRT7WYu/BxPWNmkZC2OWFc+iwYtGdJK0mlZi9q/NsnTofBopdSwJnPQ=="
+   "e": "vPW3No60jCrrIHF7Xjp226W17yUyA9b4FLa3hiNYX6NJZxlC1fFWRu67jrjlpsCemcH4X7IrJVO44GhOtp9Q4Uw0NIBS5uCxHIAZYsMUiYV1awiMAgI0VymLo/DcuyOgxLrT7gC+nZUt9XKcimDYf0yh26zFkv+okKVNJMeN2jEpbIZE7DjZtiYonuH7JmD132UTKizPyLUjXgptL1NVm2DFqK2TjBY4H/VVc5PO7p38A6SCPNcPTRFpqOSaBLMIYJUC9/UrPMOJN2SgbLqgLXEWV/tSY6xDMfT4rPnXG5/ZpJGzdPJN8O89I2US2kaH3Nd55uzc2SfcukoHI+avYjkaVBnJcixuE0sTjFq8iPxFiCcxa5o+NBDLONkZoernIK/HPwcjXkvPF/7apaO5ucdxUn1Y4kxUjXCeZE/4eAo7qUUHhhOzzG2UmRrXoHMF26l8iLhh1cgnVKifanAYZIKxWw=="
   },
   {
-   "e": "C1o/oCAcvL/HIyqTUK8vRSF6N3XvD9spx4B0d5iZx8FYe4xrvHXQKDaUoj83wJo+PiBBSdx8d3qcMNfDlVpZkCvZHlbbJqxzEKTFF40479GPuSNqGKC3cltMz2zWrHm17FVPHIX3cOeOXOEu+dXDkc2mCVIUrQnJ5O/rNBV0hlDuMGkVm8sHOXh9Z9lrebYwOFdporkjxJYPbSfHtFL2uOCBDZXOBZisPIKhEKF/PSeJaUZ+8PJnh3ET51cLLSSWxCfr+AAyI6osm749JXe2AYXNUfMZal/UStnRneZgF7rdJnPm78qjcE8G9De+SnVlzAEBNY2mwQ9mHUQvrtMZuLyjSYETYFC2fjOpqKdT9Yvp6niN1Ns8qlxYrtIZGpI2kVOPrPyOzH4CJYWMPcuJ1vkhocYIOslAIzcxrEOFLkRLmGQ="
+   "e": "hDvK2Eez3QJC6P9+OpkdaztG+D5zRxmM8CxfV9pkSK3vKK+Em8hgI34e4ngTOZXTKVizXWbNQFv5Grik0o4XXJ/bACOJD6OT9Ev+nxh6xqteTUvpJnkcl4zga6JBVGJ/9U631/QQ1JA271DwKQWaCuCJeFsdBANUHz/6unHEk8meqajmfglNiCcsD43fUoxZiDpmbm1WVsvoClY1ZxTKWVpO5dIuFBdHIvSZyT+YZNAJmXuy7M07fBOcCvZ9sMyq6ZiPikSVDwbENLs8GGYo6CocWq54DSlznOI92YPUs5JUjuxU8imUl0J305vfpma1IjLSpcgtTyjZgXB6uQMVAb+HadNMPvue8g+T9nna+/UsVg8Fi4A5pP9F1gYOZ2rpWM93HNr1TOCCrynzkri+jT9oW0Cm2Q2GI5BXwdJTxzFxovo="
   }
  ],
  "paused": [],
@@ -35,5 +35,11 @@
   "css": "",
   "texts": []
  },
- "custom": []
+ "custom": [
+  {
+   "title": "AI Command Center",
+   "html": "<div style=\"background: radial-gradient(circle at 50% 30%, #160b45 0%, #050114 55%, #010005 100%); color: #e8f7ff; padding: 20px; border-radius: 16px; border: 1.5px solid #00f0ff; box-shadow: 0 0 25px rgba(0,240,255,0.4); text-align: center;\"><h2 style=\"color: #00f0ff; text-shadow: 0 0 10px #00f0ff; margin-bottom: 10px;\">⚡ AI COMMAND CENTER ACTIVE</h2><p style=\"color: #a78bfa; margin-bottom: 15px;\">النظام يعمل بكامل طاقته مع الهولوغرام والذكاء الاصطناعي</p><div style=\"display:flex; justify-content:center; gap:10px;\"><button onclick=\"alert('تم تفعيل النظام بنجاح')\" style=\"background: linear-gradient(90deg, #00f0ff, #a82bff); border:none; padding:10px 20px; color:#000; font-weight:bold; border-radius:10px; cursor:pointer;\">تشغيل الأوامر</button></div></div>",
+   "h": 260
+  }
+ ]
 }
