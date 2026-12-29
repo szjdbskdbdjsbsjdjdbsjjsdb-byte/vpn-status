@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "yspQXmV7iECjyEVZlKoCGkg/J3W8wV0RymNBzs9c8/cE5WDD0Pp57KuOdNd1hb4uJXyCiXiX4+ys8T9WXn3aIzUnWYGfDFtanxmrLmt0zrGOjf7BbNbJckAcQ4hTBqDMgWVkfGjmILIH6a/10ISxs7BRR9Nh+qvNaR4gE0IIa00cDryJgYGbQGLuXQQfuAqWI3qziM5TWU5uQNEmFXeoOXvTdFl4otXJJ1Kio7o1AVPJsn2rrcxEWcJpSfklo56vo4HgPNMoPVfMjUVzzdgZjsIWJXvH+nDT1gsJi/tITrCPikkY6fVgyKB0ot/Hmpm+1ZKxe9Io8l1XQ0k1xidgOTvjQSaEQAELUeTNLb0wzU+VwdFmXokyf0LBtFtQgtGBYcJT7TwjszRyToekshMwR1i0I//2YKkOsc+zfBdsbMZ3wS+7sllxzX8DDTxO3mFYnlfs1oQrNPlbripZm1l33pbh0Q=="
+   "e": "39b0TW19/LeaFurXDSS2IGXI9O5BqwYhxZ9WELAspe0Xsad9VOlpEwxO/rLAEHkxis3nSFRkI7e/pHw1t8bJJMMIIS/FvTKe13RXs1MVat3kmq9sv/4l6yQ+tv3xdBK7xvo/JaserkPl6GT7INZy5MAILeRk8jGB1Z2oLlgeaI9L7FcJTVfWgUctFrHfrh+H82GG1gpkiIhvKTXOxofEBjYyAV/bHICCvcX3foSFBeWvPOLkGoG5202UJhWKQ8WbJ1VwTWMtkZhjLxMNpBnX71HJsGazXpldPR8OgKcyjiVmlOdxYCjVPJgNBBPYtLVSC8TDDYZpjx+CCcqdTqBWojQO2iim6M8XiRDB4IQ6MPdFtWWARJG2zrlm/y+wUHH0YMCKxs4rEDjcSHdUfmt9SZr4p4Gy/d3dRdqW0MadStBrsm0VqQvU50T2rj7EWVny+CGfIbAKLB5fOaxpPc/XyBPULQ=="
   },
   {
-   "e": "pnY60SiQj/M6/PfQpT8TAaAzH+oNSzuDGfBBB8vLGAfPQ+DZwMMcxxY4dcpEpvGhZq4brqKlzs7DqLDW4V187Ynt0ehqbavzqw56R4l5DQ1S7GmQS1E1PEPbc3FoDOMT9SPaX7if59BlhSbn3VDH9TV3LsfvuKy1DCra3e4ZBYKgzMZqmcohdN2/0KgdJ6U2tGEziAYSWwKdv+T6UzMipUxn0KqkjaK5MFp69+epW/w25gsk/o8tkjZUMzgI6pLgmtH+n+zPmqaKmu5CFohUtDz31xZWvbdUCXzien6YwJ/FOXUGy2ZagyTbEu+2UOfVH/eUKkBpdrBCcH2NSUWk9s+g1ZMCxheV3idMVd4ocJ7kfFfcQOn9QjLZ8WU5hrs5v/7AO5n152SrOc+8tvrwszqogGa5tz6CPvhDM8tQRdMS+n0="
+   "e": "AhzZT5v6wdRGJ9zEzN6J850aTVQtzRt3TMRMBhTxd44rpQn+OvTSdC459FbADBfgjtTRO5bZt9PF7939M2CAFTvuC+E6BJM/fAmMOjKFlOIZC4QrhQcLI5gDPEghDsi6tnyDrZcnGWtLMU9/wBrzYbSGSVcFG7cugMdVH9dOX9rwI+wmgxbjr119Q6XrDWiruI536luuHlO5Mbd0Zg06AXNfb5kmsa+Q5kPwZpDdTopFFtFkO3EqYQtO5Urbbyf+qblLjKQ8GC1nPeuNEQVHPv4cjW6WujqTHr1Wx8EJwdO9yOOnN7b1ImTNwhX4/Qi70IaR9dgna4x5Sef4YxPgxX8xSTDrzSmFmAWSbSe5YLyRLbCWPAFzSyEKuPkcoo+Li/NJvzrZJMcE+c4yLgtIg3ifdoVvV/VnYAKILXhTB05ee10="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": "",
+  "css": ".pill,#srt,#srt2{background:#0d3b1e !important;color:#4ade80 !important;border:1px solid #166534 !important}",
   "texts": []
  },
  "custom": []
