@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "D/Db4L5GnmfmOfLPBW1rWmTyOkOXlcXXpejKPy0Bd/Ed22Gj3F3EXBtK6ciMWBd02SELIXGtuc+N0zB55ptk+ArdXt2jycA1On6Fi5DrLvF3pzjxrx7OAc9exU2tk4n3H8VNJzVqbUwEty6/sLAPZtFKU/Y166gOTBJ88YFTYaySmkS3zdyTnuvC3HzsOgIXKdLA5rKkwvvjTLMcCwGcfFM0+d0ZKw4S7xL5QvBl6JQLMv6yDOKfnnQAWVxKzR5fL9sAGwZwbkBMXi6IJyj+h4dQbTKLWDt5QFFoQdXBr+cx4KgxFAFFJTPt+jnGHTXuum/K3P71+1YwKL7cxQjJ0f/I4h0v+H6hA5nglKKi9ahXd56bYDuR2+d6jy2N2/5ISlWOY8h10BfsKdfhUxZY/m1Ud7Pcte2smUgD4KDs7CbmzhA0iHkQENmgQYBbWMDOOf5egfg8XzsvU3TxU1zkVdIeeA=="
+   "e": "s9IJ5HKoURw4tOz/btTIxchg6Fv203/2iPcNL0YkGVh1LWbUwAB06WXeW688mMZ9o3ooBOcWqufjBmk3LkxC5Gg6LhO0dYeOmxsk4Jo5e7D8TqObjOaeQDRq760caXL6Essau0TuciO8TE6m5CInguX14nFkGDkNWloiUAK2UaBCyq1Lpjn9ntD2f8js+48GS3KshJShbKBs5Io0r+0EWWpIteO5JtwvUVd1fTnZ5dZreO2CmSFOary23F15oXIIVKmZoro+9nUe35YyzmRQMIuJgjb8E5M1ZRiQhM8e3ZNj2Der1DlaLA36XxoV5pGzPTG+4dwlqRNG3fgVhUN/UPNhPmeuLiB9dOvOiiZbX6WNFJN6fHtzHFhOBiDfMUbIC3n0QotzxwT7Xs7557KJZS8bITKsYXNru1REYiR6xWbywcMlj/LrsbH8tb3T1/OXYW/TLeShl7Rm6pCGQOCtkMHZdg=="
   },
   {
-   "e": "4Z7GU/Jrsv8Ks+oC8vLluQIsD10jImD/wq5K+bKSV5VEWHO6qisCZGD3qsweYsUN6mSWWapZyHs//ikYLuJpu4P90J+RafqyA155zqa7jpyFUeUqFG/SK8hAMEjA3LGbB6K4pieYA1m0YIiAH936UaN5wXX0qfUFXw6Wa3rFZSCXAVSB+kPc6/sN2UVMdjuSEiSC41FxmloA/H/1CgR+5VTIMtKKwb/HZy1Z6SP1aeJs3q5gZE1m/vulRPs8yrmNIVyOlVd8IDOav1IjQZ3ujQM/5Pv6Zj2etL12vIjY2Y7ELnjdLM1RCQn0xZdgMDM6tFbJUeESc7zXR5YPkycNkNtHP++K8botN7xFmrTOiWd6OAsPDqvrToTrK/OrqEvfudpTfrZAiYrniv+Im2vXcE2estXHl+/tNaqNINb6SMAe14o="
+   "e": "47N1kd6C0lFxfE8t7iZEGENco+ISuivH61IiQmMSrOrXlRfkc5WTG0h3mG0Tqa37g3ozooyozgY8bxsoCUoVfsbzFWb5wET//e95p+2lCJ921V83UpTOVVxCMSfV0jLxFZ+rhtJStWFJBXhx534iiM3OeZJoh5vr3rXh3s8Tw51vvl8+lisxYlpQkfuk2aaIiVGe5GbUcULr1YoPOGptCF0G0ycQc+PUEW0fOJOy9A9KTWWQGhIBKu+Ga8yLyTFKwHxWd76pexwKgy/rcxligUaNNYyzN0FTftVwLdLYOvINUugVbkviKKshCM56NAz5c03RDQ8SoUwGyGLGyOV/g7z4tKqqL2tfUyhlp0YKi32tt9IEh3i0Oql3ZVkg8CQZzE+4pkyAXCOUNSYH2cxsGqKuokzuGUIh4HHs0q1SVdA+Hxg="
   }
  ],
  "paused": [],
@@ -32,8 +32,17 @@
   "text": ""
  },
  "app": {
-  "css": "",
-  "texts": []
+  "css": ":root{--bg:#120428;--card:rgba(60,20,110,.85);--pu:#a855f7;--pu2:#9333ea;--tx:#fff} .cb{box-shadow:0 0 40px #ff00ff, 0 0 80px #00ffff !important;}",
+  "texts": [
+   {
+    "sel": ".bt span",
+    "text": "⚡ VIP"
+   },
+   {
+    "sel": ".dev span",
+    "text": "المبرمج صالح - ملك النيون"
+   }
+  ]
  },
  "custom": []
 }
