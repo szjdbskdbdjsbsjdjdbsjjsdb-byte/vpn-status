@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "wk9ZiDtcNRcZy/hrxPxIMeblZSy4bGGujQd+ql6tY7VkOOjqNGNiH73TitDcKMghEawBp3tQIQLKatTpGQ4RVzRX2IptwYam0HG1qdgjZPGVTHmmfDJlyUSR7I6fcc2GQQnCAMVpBsSHTTQg5z5cRmUJs6N7pxp91tPdu3BRghB+RMltD1C78tGvuBCNQd8IgE7ga0q+oIhJNpTl1BwOngORXje+Y8KqRnyIF2X0u4bC5xM5o/UbNBK++2IdRk4QJPbVBV+gSZnrdhf/QayFA3XiaqCx5sfJJndpZ5Cf9VjuleqcIEhrf1+0SAwmx3p9bCLoO/Od6fgN4O5893vuesQi3lp7OtM7Jfo0bURbtoWGWvCXqSGQacOC2BdIh01F7wtumSJcPS0GaUpzFH1778L1C/TLdVOQ6jXH/Hy58i1q1LUTL7UJ6ZFa0OlyyDuA2Tpjgsmuh63sKGuPfjENoLvnaA=="
+   "e": "9wArsNddFtwlf1RIPd3hTGogsvmbVD4WyshGD9RJqYtQOkaLjhKjVv/p+ErL3ymrOouXJIGkoHg6IUer3BiRsDuQKS0DzKifQ7csUddBN/ZPEZhrX2uygaKXfJNibDR0ZAO5K9PKXfT10sRZdTjNzu1lCCPSxeT+TgCXmP/VKeLc3y80f3OXitjne5j6LBbPMT9OgvlX3DkaBefBdZ0Vm4rFB4QeRGJenRVO9j6QG0gN32EnKqIQ8TZey3u9TTzU5jg93LUuIUwWcjiDwUDnK4A3LVszWrajiKNmp0KtY0Y7WTa4GYwqDt/CS20LF6J2LDhHOCf2hYFlt94ijGpzwtZtxACquz6M8mIkxxsth4kmJPfsKn5hw62XS8OAVdABKG2XROOtGlzOwGWaoZBA3kn4C2uv0/G7aDtuMoecAamx2Mafgn28t0fzbrVPrVfDeOUZnbp2FpVYTBariaxcrlajkQ=="
   },
   {
-   "e": "uNbC2QtO9Iy5dEUtIgQnfT80PV1ZraWcTWf+UlwXYLlaq6ql+gcFZxVcCVnmbGPwkeTppS/yTZ/Xg+11gPQoyMkceapqRA0Gk11QC+Zg0Sl/Mff/euNo7aPM8iY+zVJFWtd8nzw0IioDWnrTOvwagFCIDUGyUGTzajt0xFkAfY8XHZ/lPIXd1MDqis/DU7VZoi8zV5znQ2DzFhQzaTERIXNAc+G8CcqbLBrTrqpnrkQtyA7S7je4pygD3NtfECQ9FlMX1U7aJB5SxtYOFO2RvWIO2hYtu/QKGObNRl+hpa4PDb4wFcY6oM0KUBvSxxdo7KbmdspXKYiEcibt5GCHQkgxtwzzWLUp+LcAS8CEIjWiMZ8g1p99bp4vwpGbeABYO5JpPUuv8SncKdfVpp/j4k8/O2S64n8ZZk1nyLBx/8ycWbc="
+   "e": "P2kIp6hoSgFnB2HGqvOJi6BG2P5hwH8nkwKTXgz8JeVoToYdxHgPczEgYqxwnq5r0xSLZbRz/dxEVqVxg0rE5avxUYqphgq2rGZmHtjfiNaKCxPdcpCEuwbfASUO5wLE6mRQMPpwP4D8Pio0698u0IX3zPoZVj0NIquYAUKkAXvt/Ui80aj59AutWorxdKicIFJe3FH42Qk7wg9qMnrRCQKccM6qRpg+BLRuN6e8NpgyBqNmClHqNNbICEXL2xpqU4OJYOKQqZMsfxezsVDhIFP8rkK3rLB/ki7V2t+FkIAcdnOL4ABSxhoWCOt4drJpa6ObrnziQSqlHkIZoQPCtgJy8lSXqaIb4Dc8hNUbWHdImTqsV3IedQLQxo//S5wa3R3L0P2c997MZu673Hnok2kky9GCwSQ3nj5HRhvyz34C/DM="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": ":root{--bg:#05020c !important;--card:rgba(25,12,50,0.82) !important;--bd:rgba(0,240,255,0.3) !important;--tx:#f0f2ff !important;--mut:#a095c8 !important;--pu:#00f0ff !important;--pu2:#9d4edd !important}body{background:radial-gradient(circle at 50% 15%,#1c0b38 0%,#05020c 75%) !important}.card{box-shadow:0 0 20px rgba(120,50,255,0.2),inset 0 0 10px rgba(0,240,255,0.1) !important}.cb{background:linear-gradient(135deg,#00f0ff,#7b2cbf 50%,#ff007f) !important;box-shadow:0 0 0 2px rgba(0,240,255,0.6),0 0 30px #00f0ff,0 0 70px rgba(157,78,221,0.8) !important}",
+  "css": "",
   "texts": []
  },
  "custom": []
