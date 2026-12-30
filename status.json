@@ -11,17 +11,17 @@
   "push": false
  },
  "update": {
-  "version": 26,
-  "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v26/VPN-service-v26.apk",
-  "msg": "تحديث تجريبي جديد متوفر الآن!",
-  "force": false
+  "version": 25,
+  "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v25/VPN-service-v25.apk",
+  "msg": "",
+  "force": true
  },
  "servers": [
   {
-   "e": "hZqEfcLjfKd8N7BoqJt7LaiYtoFJXl8EJHKK1bgQuSDaR7ZOIXg5Fq/DDEsWiLMVpjP+gPbkiyLuXWDByufrCySbo96xTXwuJU1OeQ42sTvPlFhVSOD9KFfWFZw9mwmEia9umkMe9JZTpvHo7sNzq3OPdgIRUA7vX5yMlt6TgEXH/OWnz99bKGKiMQOmUMYdeQCPG0AXIN56d7Iac6Q3HDHzSxxRI/hIZcy0/ygoPV7wxVE4V7bTY0TlYpzTndxQ29+6CMU4KGHAf1VaEk2Hj4G8qLYVyp+XwiCy0xWMXpV5WAGC3qJTbrdYCkFWhyY4hihNql0BG3e6g2Ke5f18DKHuupzhFRFR1+MZ0vE7z8Z6wiRvkuvZ/okISkVOmZEBbT6nj1L7bUsdmTN733GWg2eBJzuvsqfOqvWuF9qHNsgH1CWf3JsRu0jEWDPXFlOeAWDxwIHXrNlLGcIHHmgVQ0CPFQ=="
+   "e": "IcP5TCojS+NeYweG6K88+g6BaNqGIBF2ggJX30MyX3IFmUj13Uq/4ePuEfpy1R+cThIIRwxHrjUkhr6A+EkCP06CXr0xae/UYIpbH4l6jhfROYwp5sf7f4xYpo2LiYajzT06K1FHuTpjAX3zA9MGgNj2oLK4jJBlGZIpu1Cc0bFPxEZrlIsBESniT1eSrthbKzKEDAtpH8hTeXEFkY8onIMH06PoFHRCaha60cjxMbJmzMGfSC/UTXRwl5AgTSo1Qfz8bimLsE7Ai49R+rf4N8pCdQGyKgtAP6RWnrcydPjaSZzoszUiJ3YR5snWiV9Nl7sVcZ+O7yktzFYdW+Q/3RhHNWu4n3Gpj/nBsKhyn9kjGnNoGgl6ykNa4zAKdgNY5KtvTIlY2nyyoG8a3lOiuTmMIgg9zz/J8aMwmjbDdOmetCXkjcpocNspB0qX1CHqtYvsnBHt09IpeVK2erXRiaS6Ag=="
   },
   {
-   "e": "8zHthjeznfN5XCxgBOpKZnJj4sZdUl3cDTwWwuDRxnfTG8aOFWf76p1LkXTtaweLC2hooDhEA5RvTyGCFauDxB6Bfr4Zdly2l3cgbLhbBrabPFIahy2o1L+YnJPEhnBo1srOlokMCPVWyVioZkBxomrc9KMFA98hN8MaojAEOvtc/cwhreW0Sn6753uTZTWzkF0aZkVqZwq+sGaplzGGY1IniOHCe8R3xawLRrczqJJWB5UGxrdoOFO4rTtaAPSKn69ME0gM5zAETkeRFtT4p6M+SvcWeIZnqfgIJ7pjKkvlsWkwqXxvOQT+tpdiOBRQ+Ny11Tk1RJdSgAJExBPohmBs/ot/rmKItthziQFjYLLjZRjxKAKZ6AaevnDj8sJDZ+mB7+gbEVgjVuFOcM3tU89/T9m7zRzS/oiJUIrrI5DiCQs="
+   "e": "jBvw7DA6IOoaPxGw55pNoVsW9QGNgQdKGFpSLg2ZlhkX7rnh+daWrE7qFwSyZ0yqnMP74qbzN6pxTRbOv1Ax8/EER4qyozYJRGyv5I//J2TIRT+dnmpEBPg1f3ZVnePhBq1FaxxmRN0pBfZhJ3unbHhT57+QF8ohEMNxCv4643PV/knyNjaCXj7o+UBZoy/c1YU0zhZPnvLc6fe3SKYJVOaUIMTdJv1Fv0/Vqedspr2PkEKJMjrHcgY+ceQsOv8MS/yEP9DG1LKL0soLw1CNq9gwJcAY2zK4zLmXS63M9ZUiIroKvdsVONr2bc9uNivy9bJ4JpyFXSU+GKr82dnabNo9+YIP0SfRtzAGKmkJzurl3OOjC/ZXOUEDgxVvIv7aZfMHlHzwukYIHPCUHFXvRL7I20fNMbM5fYK0TZQHlTk0wEw="
   }
  ],
  "paused": [],
