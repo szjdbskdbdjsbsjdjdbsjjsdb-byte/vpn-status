@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "+O0wKiI8/QxhxUK+816BaL2cHmQTawfY6zTFxk/WzD0O2r8JUyO3o6A52poLswSPc2UQkLLk+jtpEXnPux0a2GIvoZcEteS+X6mOymZEq47CHIl+KW6nuuRaqq3tRCQONRV0R7FBUg6NFYjkHkEeF0/vbKSH4sxsmi7aAYoE3/VFzXAmiqkc4e8nlPZV9Dx6VK8sg8+mIsb8TPoZ7pbR0wAz3C1g4FF6nqLtX1bODzu5q51Dt7OLZzlhBX6OEwtq5q6gsNLUN4p6wXcrCvZMDcWx8SDTcFGFrZVoA2wI8i+ZoluIBOCXqif6wfhvB7/W3vtjnWMpQs+8vLU0rr05LcxMvComLfLBd/WNKRJYm5baQu0Fc7N2GWBrKgeNpFRiuwF/wEGJgSw8QccwL0WtR4mfM+HV11uH+aKhb9/I81n+ccoTTOtiW07O9+ynXCRXJStbHPiXaQ+YvafbgOc46ZjXhg=="
+   "e": "gi3ii2UEaQOSLq15r5+lleWux6v4iBTY9bwp7Qgzub0WKPR/bQLfmtkEVFL2c9zz54vJQyLaB4s4zG4l4jI9VE017j8cEcdX17M4J1pUUL1GNnnHREVr1cdnI50tihUPmpnpmubRgr0JMNL2fK/FpsWFLzaC8eyggGTG+SvXfD4W1lywIZbKhGkNsh0BKDxKu5eGhvhimZEwDMsXyXIGuwFlPwatsjmod6FsFLkjJgbnAJharkX5cabo/Z6Fi4YGJGJc23uW+445EAR5UbLnPhoc/P+VPOJlhMc7E6jtyLrcpdFDmPqM4aX8JJmGlPjWN7yVbqlOg24Lve9NmyntBOCuaDTxf+Lez22vY8I+/txgB3lUScVMiNEEMmw7fTb8vUfvLUGq9Vv3xL3x7waqSmGDigVp6yOYgcGrZR/Od4194DkGRGkSuKIrISJuN3XQLxWgWi4uJHxUmcViNjJYHT1BeQ=="
   },
   {
-   "e": "zt+/So5XD/kQ33AEx02G5nth9J/OdYdU2ROpkNLKT4TEw24HTVvj2mHd62JPEjMB+fvhTZE+lZXxfJM5haYBM43EiX2RFB1f1RiVQ82FJ7M5hRY7WXHVYyaYXpD/lgeWc6H4kp0puI8sxse1i3YOYSaUF5MH6/LFgUyUVpjOoiw1FERmSjB9WXEyXyeqHZ6HNi1IdKCP3YfQrxUwQGOgQJFbzLrGe6BDEq64MD+1mq48MiqkIEyJtvsrBoK7ocjDG7MUHo99YlvWbbAXFKNu+Pz7n48kkerU71pvxkgoRfhPj8KiSOE1VNVHRdF5ONbTSiryFw3RVIKxe7p6P/TaM/VYHM67/h1YzPHF5SJIhQ7kvnhdo+oVYFzV+YDcmrLPmta0SMhwpvJhRjZY5HiwMhkweeehMxg/DvC4SXizkRx7jR0="
+   "e": "z/z/9BQv2Kbcv/KVBe7XN3BjE8raQal+Z2+r/eQBTE1S3Emus5K9uhz4QkkvpJWwpuwq02HGcgRzQmeuyBNz9FcoXy2O+mAZFyWO3RROCnMiB33kfvdkTq2BF+xt5y2iWnxG+oLatX9Q6QPETtFMkL10cyLDC0JQQ0a7VH3NnPG2urGxRMk5BwnN1hY015ByP6cE857vYu1gbgdp7yG3KbOjKDkpxjmJx4cHmADQtES9GjhNU0vZ6ssh1ZDV7Z3t+HciYOMOmCNflJJ81FiA6Aq+Pv2zLKNRdY77V6x/4vbdVz6xieBxLdVo9m731GxiUOhyUJsrEENeANjuYJzhIuYZw8MxyKyARwDNXgyOacNadxwYGGD2kWEb78DM9LO0vjuacDuqeIEz7WqMEi/2/LxD8kUDTseL1dZW4bKvmHAC81Q="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": "",
+  "css": ".cb{transition:transform .1s ease,box-shadow .1s ease!important}.cb:active{transform:scale(0.95)!important}#sgm i,#bd+small~div i{filter:drop-shadow(0 0 8px rgba(0,240,255,0.9)) drop-shadow(0 0 15px rgba(176,38,255,0.8)) !important;animation:glitchNoise 1.5s infinite alternate}@keyframes glitchNoise{0%{transform:translate(0,0)}20%{transform:translate(-1px,1px) scale(1.02)}40%{transform:translate(1px,-1px)}60%{transform:translate(-1px,-1px) scale(0.98)}80%{transform:translate(1px,1px)}100%{transform:translate(0,0)}}",
   "texts": []
  },
  "custom": []
