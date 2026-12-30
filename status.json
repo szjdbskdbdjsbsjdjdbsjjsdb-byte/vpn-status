@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "4hibZfqqMcGHVg3tAW1p7Mu4QHJyZEUdbJK8MDGe/zCHL1ywsSYElxCV8gycSQOQYyYiAkpLT4ufVRtP/eKPHa2cbYwzGfXqNOZApWKM72NzVgeiVfe/DKkpOzLeuIDASNLR7w4ucHV14VOSHZ86jDUleSn+2jq+LDfHjrZwy3dQcdmGMkOydiEtZrzzEwpy5pGQzUj1ic31SLb07cn24NZaZwmgnrrnxixhyIzSJkXw8nldeHtV45VRwE+M9ZI/6OKKQFl6m7nsrWsfVRvw1BHzp94uVMrWpi+qsJUAbpVYSTR9qiukfUdNcMFhrDqIAd2nQVO2ZB6GdGNO7jmHePAsKZQofFCjMpmt0k8kEyE0abFkklxgv9fOR3rNC4uK5iORvcMYVAFexmegUmFPH7k+KlyCDJ5/lGJfN8NeaI+ctlXWKHv3lzKIp9mxZuMGM2ex8A0TUN6slUBzZoZR56cPEQ=="
+   "e": "9AjzUNcPgzWpL8BqEMGSJXhwaaBhiYoDu2WxVlNx4lfDy6c9k1e32gzh8q6UUR3cn/C2nOYsTzwHWL+DXppwq3UwRsCXyTlBawnh33cP96ASl5d0B6UB981Iuj3excfseHHfMA2ljOsT7Fs4ld+n5v76gw24FGafl40hrugYRIWyTG4SqXmynIVb1rH/qLg+A6xuN5rVIdRzd0GeWGJjoU12w43KWe+s8ML4/ZfoWOGGM56E92Qdlfjr60gysy6LdujpBre3a4yKOGhlYcVQ3dZ6GC4Dt5UWydmyz1UXq0/SxIsGIsKLvBP13gtgs5E1dVDtsZXd9ZTssTiS52YwNONpuDlynXHd5/VQWphAQABUnWmiVs48+TJvufHX90YdTXqvB2lp/DFGXIX6Bn2PFS6ape5W5dXSEdNLR06CFiXxxhWyZ00TukmkX1dLk6hfoirOex7xaFOyr1pQKcoUiKLxhw=="
   },
   {
-   "e": "k3u00RguD90WV0zid5FYlU2u0h85IlHP/9Ju9l0NedPflDnpOqawns8mKCPDCFbk4QYBAYO3pHxCJr633JxnHLBqhtECABhBQ4/vm9Bq6P2/RE4TnpDo6Rdh8EXdLogvjUJeuVpW/a0h+L00HTpRGMKud52tuX/xxaNczdr6sDYBaQXbbBVmxEB1Urwht+iqXfWJHxxbJt6sBK8aI1JAlX/XXEiysQrEUD6slC87dL89HRhQFzttn0z37koD9Mun8yleKd00HMlpVXADamUYjZaggAD/KpdPF+THLH41MJlGGPtPYdTCZODobtQS1DLcdTaDw0B8AJ/+oRVWoZhrT40c1JD4R66DeiL1w2EbrFXw6CrNm6o1mpmBP5ktrDMyXIwW03IH6k6WkWINhYvQw8lMpBtHkdDTkQbe7z7Qn2VXbGA="
+   "e": "yqoDuMAGksPfOqjmgmVUhoHgaN8JZA2jvRi7Q6zg3N2loLot2oCUYB2iUEaTKanVbXsyDfZHCuLHjOv+JVZt39Fgk9xZ38QvXEqz5vYx7aR0Z4yJqbveIw82oC75006UM9f8R1TpoCInYf8aOgmI7EqFEi7j4Bk8IQfX16J4CGa9Pz4yMEscBrcvJDTL/PDZwMMYUgNAFfETt0evLa1oHqtMyOSbN00P9R9GbuqSVo3kTuO57oJcrZ0qS1F/gjl8iV2fBavdvi6PH8PA9FDFUKkvj0flRG4T/+/8J1ou0vB+QkWvzfaIDGEfvliwpx2PxhoSDvuStCmWwgJ8jpwZj+VsNf090iG7j7fdIZjLGNYnIYbLWyN24yqxZQkB0HlC7K9BuKPrwteXIX8cGihRqih6JJwWEd+uOcCaTv5KYe4iqGE="
   }
  ],
  "paused": [],
@@ -35,5 +35,11 @@
   "css": "",
   "texts": []
  },
- "custom": []
+ "custom": [
+  {
+   "title": "Aqua 4D Maintenance",
+   "html": "<div style=\"position:fixed;inset:0;background:linear-gradient(135deg,#001f3f,#008080,#00e1ff);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;font-family:sans-serif;z-index:99999;padding:20px;\"><div style=\"position:absolute;width:200vw;height:200vw;background:radial-gradient(circle,rgba(0,225,255,0.3) 0%,transparent 70%);animation:rotateBg 20s linear infinite;\"></div><div style=\"position:relative;background:rgba(255,255,255,0.08);backdrop-filter:blur(25px);-webkit-backdrop-filter:blur(25px);border:1px solid rgba(255,255,255,0.2);border-radius:30px;padding:40px 30px;text-align:center;box-shadow:0 30px 60px rgba(0,0,0,0.5),inset 0 0 20px rgba(255,255,255,0.2);max-width:380px;width:100%;animation:floatCard 4s ease-in-out infinite alternate;\"><div style=\"font-size:70px;margin-bottom:20px;animation:pulseEmoji 2s infinite;\">💎🌊</div><h1 style=\"color:#fff;font-size:26px;margin:0 0 15px;text-shadow:0 0 20px rgba(0,225,255,0.8);font-weight:800;\">صيانة استثنائية 4D</h1><p style=\"color:#a7bcff;font-size:15px;line-height:1.8;margin:0 0 25px;white-space:pre-wrap;\">نقوم بتطوير خدماتنا لنقدم لك تجربة مائية وأداء أقوى 🚀\nقريباً نعود إليك بصورة أجمل وأسرع!</p><div style=\"display:inline-block;padding:12px 30px;background:linear-gradient(135deg,#00e1ff,#0055ff);color:#fff;border-radius:50px;font-weight:bold;box-shadow:0 0 20px rgba(0,225,255,0.6);animation:glowBtn 2s infinite alternate;\">قريباً جداً ⚡</div></div><style>@keyframes rotateBg{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}@keyframes floatCard{from{transform:translateY(0px) rotate(0deg);}to{transform:translateY(-15px) rotate(1deg);}}@keyframes pulseEmoji{0%,100%{transform:scale(1);filter:drop-shadow(0 0 10px rgba(0,225,255,0.5));}50%{transform:scale(1.15);filter:drop-shadow(0 0 25px rgba(0,225,255,0.9));}}@keyframes glowBtn{from{box-shadow:0 0 10px rgba(0,225,255,0.4);}to{box-shadow:0 0 25px rgba(0,225,255,0.9);}}</style></div>",
+   "h": 850
+  }
+ ]
 }
