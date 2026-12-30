@@ -1,8 +1,8 @@
 {
  "v": 1,
  "maintenance": {
-  "on": false,
-  "msg": ""
+  "on": true,
+  "msg": "التطبيق تحت الصيانة، نعود قريباً"
  },
  "notice": {
   "id": 9,
@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "AUP471XiSWdC2vZzI8LAUrC8g5md0bTeoc2wB+gorjrDX7A9kgm2yiz55QtgmkXTXFCkMXVKjwBJiwn0uZ0sHO18CBicf8y1krQu09nI4XADm6WvQR7gbr0169su5pyjEUQh0yowZtI4UnSmBo2TSlHLCFQ5c01JVl2YSKMe+6/zWRP8nPLYDGPml/jNiH2PuOnSOEw+YWFJwJ75QN+sV3z8Cm8ihbQxxUmiPEa7HlTd/Vzc/sTO3bT+oJGo2CaIRnx8F+R7CohUWBNubXmQwj12yZI8B//7j2s/KK5J8zt8yWxWKAyMJe/ppZgy8/UEPzEx6zukc4VJcuOANkJ7Q+7o5KtHFX8yqALV4t84lMcj/64m/eAvwakEZQQhjM/DnSYGglkmIuYxeDXmuluue20LUeIsAGf6U+y00fjHFc/9y2RJUibrRFkN66yxof8OEluM1kYblnH89cA6nAABKJ2/dw=="
+   "e": "GUPSziZTnbTKmmhKLbKKf77ylpyYfz05v08hi13kXb7FMWsQlYxOn/jhf+RUY9rkDOznpDxIEzBIjmkfIXJhimdEY65ZXW/wmIV103LuR2fPZgfBmhr0XgPDFqMp9qVcbdy7nBbRM7Xb3GHG4l8Z+pog6GB0k8ngUdZtoJKvbOFMa76IgeDOTahzFjkpqmtjljUD5c4KZbboTU3I7k4iYFxlhHo40fW54ba8Fx1kJo4fjGSLX+LLcAByu375uygG/DA/i/6tkek2Fgbg+5U3ahv9etZkbxGRKrkErAPb/N+nrHU1gnr8xyez0wKWPkLdns/Fi1vVZXHhdt1LrVzHj5ZZSYrTnp/QxPx1E+RkLFuip42xye6MdOwKVoFprxb/ajMrAm4sVFVXa2piXaUu+zfuJUExq2BfpXJTrtmCRakEG/o4a5dUZHbhsHiS9/orw2end7rPitOJHFf59AfzMqk+gg=="
   },
   {
-   "e": "tc8Dj7RfiBhHzHRVwDiERcIV4t5N+Ksi+Ih5v+JAj/xHKSVnUpJdsTjL5VVmYRKN0SS1TXgiu6Oy8t/UEnoxzGNKGqct9x7o3K5DWlWHgU7Ss34TRTMtJRTcDhmTX8PKxCvUKCwRXiLst2Opml3CDWfARm5MtGIlP2Ge9W52dMcT33Uhds+1zYOprh+d6UuZs/viWhnvIugeFPM7RQzOW3v6ZBS4Gjjtou4wxIZ/xPDYyFE/niL53jf8wFV2bVnh01euE97LJJ3q1vESALSJ0NVlLPwU9MPjM1Wk0ndpoQ7PAvcDL+KvG0gtV7Ntzxv4npU4Spt6IE5VUMPsb0Pf8B+DLvP+JGK1qNBgo0gY/vaoeBJMqsrpQdmDV201CzkDhPk10Iah5BsywNJegxwEU84MKlzmMIKLD/ie9cmhDtREU2Y="
+   "e": "mS+/j2nrnnCGgn2rQFdsRAsWGX4+3pWtL4rmEOMby68oZtf4tRx3w7XqkhOrzW9LeJ/Ei+Ss6/GZKeQOkGbX2+pMFNKpKwW/VRvLkPz1KGYv1ircRxUbGUIfBNatk8O2ZEXXsYWwQFquEIOw0s/tpUqFPEpcLF1xp1ivlIuWTtcEEj7KmXAhQku8zkV9kjDtqSR68KlTCDjpIPmkcpC7LL4FT+2fGWIkTHMSqBr6jtmkRxbIRt51xUI8VqYNvaCw50+Mc3ieJOf3wUAnX2GJZ/rfIBitQ4ZA9F458F5X7xfX7GGqRBKgOvlMoE3DhFsdrIIVBrnRz2r9ODwoxDPk1Hu8u0n4QEsLIll08S6qE9n1AIrLtv2rZwd2jlXb0rrwfXIcp1bXas0N/Z/pyStrEIVmvzQDYMaOeSc8A4m0x3i2VmQ="
   }
  ],
  "paused": [],
