@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "9OHazwkTddpXrNDfD2/J2REKr74i+6rwnBO8IrR7o/ATEZ5/L96NmkvaivSqe3PDpkogqcluO7wzLcRjs7TiVdZ5+PZiCnxJzvCSNQX8XJA3dkqjXRKUySr54/C3/WSy4UncVm3S4h3aMpt5nZi7C2tMc+OaJm/UQW7MGBDSu41g2Unh8rOj+TNpTpPUKrri7YD2OpbAWgefJ0oqKjcKn+kOrtBKIe2CTWr1h0xMWV6IKpqAcBQ9A1V31KZ6K4GXpRdlb+ZhVRvJrde/oGWg/Iv2s/VyZTovUCPhyoBV5PwtQosLVi8066Ju1k782VZKJirIdbky9dmg/a6FfCY52ILHeEOPX0oL5vwP6qJ0f8EL/MT+FOcH3DddruWNhga19gz9kBq3DwDxvkA1WGbQxSqNFvJnEkdnQYEaT6nbn7pHW7d9c1SItvHu/OZMOexHlZbQVjUIBnUKchdSzwm1hIPh2w=="
+   "e": "wk9ZiDtcNRcZy/hrxPxIMeblZSy4bGGujQd+ql6tY7VkOOjqNGNiH73TitDcKMghEawBp3tQIQLKatTpGQ4RVzRX2IptwYam0HG1qdgjZPGVTHmmfDJlyUSR7I6fcc2GQQnCAMVpBsSHTTQg5z5cRmUJs6N7pxp91tPdu3BRghB+RMltD1C78tGvuBCNQd8IgE7ga0q+oIhJNpTl1BwOngORXje+Y8KqRnyIF2X0u4bC5xM5o/UbNBK++2IdRk4QJPbVBV+gSZnrdhf/QayFA3XiaqCx5sfJJndpZ5Cf9VjuleqcIEhrf1+0SAwmx3p9bCLoO/Od6fgN4O5893vuesQi3lp7OtM7Jfo0bURbtoWGWvCXqSGQacOC2BdIh01F7wtumSJcPS0GaUpzFH1778L1C/TLdVOQ6jXH/Hy58i1q1LUTL7UJ6ZFa0OlyyDuA2Tpjgsmuh63sKGuPfjENoLvnaA=="
   },
   {
-   "e": "RC3rb12ZBoy4JL0aYNiTZMWkjWNVWKu0bLzquxaL/imu7LPak0ZaZPnD8l7Nd+U7WTaKZ3eW3kG6eblIuFwXwkIEWitNkRe4iXhf8Rdhw9rBaVOXaBGSMHoyKo+ALR5V/1R9YBMh4UcAeTyMZQjP1UgUSNwo4hG0L9BzZXhYofNplA84Al7Tl+H0SaqbqHgQ1/B93gR+wU2z8bCOeCCks2Pvzo7HDyAdFYo9v6GF+ZS8J6a/oDIUh0/0h7+3ZoezNec8DppfcB9cg0uPCyIAQSExEXMxsScqcTqrzWqZxA+u4uN4awXys2g6s6QSHYFiOb2kSfTuLDjiPBgMMqE61bBA/jIC/vAqFK1yQeHEjfQ7jYN/1wHN3cpuje8+xyosSd/v/dBqXDl6q6Sj/9gfNEmVN2qPFJ2s0+P3KfAOGFA9IKc="
+   "e": "uNbC2QtO9Iy5dEUtIgQnfT80PV1ZraWcTWf+UlwXYLlaq6ql+gcFZxVcCVnmbGPwkeTppS/yTZ/Xg+11gPQoyMkceapqRA0Gk11QC+Zg0Sl/Mff/euNo7aPM8iY+zVJFWtd8nzw0IioDWnrTOvwagFCIDUGyUGTzajt0xFkAfY8XHZ/lPIXd1MDqis/DU7VZoi8zV5znQ2DzFhQzaTERIXNAc+G8CcqbLBrTrqpnrkQtyA7S7je4pygD3NtfECQ9FlMX1U7aJB5SxtYOFO2RvWIO2hYtu/QKGObNRl+hpa4PDb4wFcY6oM0KUBvSxxdo7KbmdspXKYiEcibt5GCHQkgxtwzzWLUp+LcAS8CEIjWiMZ8g1p99bp4vwpGbeABYO5JpPUuv8SncKdfVpp/j4k8/O2S64n8ZZk1nyLBx/8ycWbc="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": "",
+  "css": ":root{--bg:#05020c !important;--card:rgba(25,12,50,0.82) !important;--bd:rgba(0,240,255,0.3) !important;--tx:#f0f2ff !important;--mut:#a095c8 !important;--pu:#00f0ff !important;--pu2:#9d4edd !important}body{background:radial-gradient(circle at 50% 15%,#1c0b38 0%,#05020c 75%) !important}.card{box-shadow:0 0 20px rgba(120,50,255,0.2),inset 0 0 10px rgba(0,240,255,0.1) !important}.cb{background:linear-gradient(135deg,#00f0ff,#7b2cbf 50%,#ff007f) !important;box-shadow:0 0 0 2px rgba(0,240,255,0.6),0 0 30px #00f0ff,0 0 70px rgba(157,78,221,0.8) !important}",
   "texts": []
  },
  "custom": []
