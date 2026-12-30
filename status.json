@@ -11,17 +11,17 @@
   "push": false
  },
  "update": {
-  "version": 0,
-  "url": "",
+  "version": 25,
+  "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v25/VPN-service-v25.apk",
   "msg": "",
-  "force": false
+  "force": true
  },
  "servers": [
   {
-   "e": "SXCfAKOTayvyEm25cET/ZrBa2mp/a8xLYx6xDo62jTaKo9dq76S1tf+TTw/AJuEihTpToyJ0MXIF5Zu8qGcJVgNM4+QgdqIXCkjxXzLJTHb3PBQ06dxlrRc8kxCeavMEewtmveex/iBYhYf1J5Qw6VSgotvKxk3zR2Gn3dRwQVAZz4a4EZ8Lym/BBEHREI8AKpMcz+zFOwCqBibZnGfBLkpu42UL0j0iPS9byOPrAsB6PDBNM2bw+wfxTav4a3gOBctTARVwwdaV8p6OGU97uoZqMwuSyYngpb8B/5bZYKjsBskY1LPyWDFlwznaJz/RToWOL+DeFhKKWFjSSrLlM3TrzvG1UhaAb9/0SAxx2k64LpMG/peb4cuttWCaWLKPgg2PTNXa/CU1Zlq/GBbC7gNF2Cr8QynSwpuL2IsCtQ3T1jLOwRy6AKYquVMkqynMeCQa+cCxRcNeUUBb1k9Bu3NTOw=="
+   "e": "/v9YbP+F+H+sULs9UpyEeM7ajTjoTcsK4QHymY2QGIAeFAs5B9a4QyTxnxOtAZVTP5OGYEp4K4PkmWIcYPFqpQO8ngSsGAhGst42gDDnHWMOU1iJFcFyz+7tjGZ0oyHeqj7QAaTYXay9yXrhPIAze0kugOounJpgUXyIcPUYxrKHAcePaqlSyZOrtPAjzI6F8zymXFPQaTzXT+d5NnvvXeldWIWMXcCdp2PJ0Y9OrwehHy8L8Ls0w7mbA//hSFM4o23cjbHvI9zsawwW9pSLfOdyvF4pwZvr9CcxnO1dXm2QyPn43cQD5ECe4LHsVGchCIogWCTRTg+WGVPaFtMq7HHOzakofAf/Zil5qcLkIoaTcaGie5JkRHzoQL0U8n/jXSETlGibwgCb1Mgd+fdHPFkGxoZ3gnmxixR773a6Dh+UGNMzTk2aWQGr/Z6HJOO+hE3vyXJrMfFXnSbkkmWmc1sggw=="
   },
   {
-   "e": "XdkQ+j60FQN9LSZKe7qCXjIAH/VdApeA3dXuZYDjKwvwbR6y/7Mx/5yUWlwbI+JXS4ucxb0Vr2raTflqymVQm63JOoI2WrH/0WVaqO1Vtt7X6RpuhuBRBdzM1LRMtngLxH7HGH9qymX0krFVCp/WPlVb/XDemG3iafsdKXovQ7swOBJn+yhSzKRUjVZc2hmdfCQHZEptskSwxTEjfUUGAp35hA5xofJDeVOybJ0o+ilirGDYaFB445rwMM4+lBJAwyggI4bj/5nOJBh7IcqP79tebET1mA7/OlJXHodbDGaRomAwHdFaXrFR30XyBMtUvGRj+5Z5QmYLgIJEz0VBbXzJCK1anectZdRvc6Wpj7dVUC/BLJG92KvPP2cOY1+7IqZuifZ+iN3h4x1616WY+jOvOyyN2ttJGlidLfA6Cig1TJ8="
+   "e": "p+6k1N3u0K3XyQ2WZ8qeQGO1E5uQ0SUQpP0qrgdXuwctu6AIo3O2Meug0Yq1oyenLBdjyl5/oSTHBnjKSVLTLuE8aeDN8QL7JV7sCK77LYDi7het32VqoQ/K3/7dRE7S4YxP1HIqRHIjHz0Dbq7RGS51yBpmsILuAR4xU+yKKQQHTelNmdcQBXax+qkhkIhcwEFJf6j4rj97lWdBEadvLgAHLVu5u7gcfuH4g8aziOoyxKm5gwJ1+iSRgN1Osq50XzOydbbcpNvMLKeALKvOgPZAwEysN0GsGAqVsCnOG70F1P7G/8K9A/rjNo7k4iIx/WzVAHHqkYmIkpbcgAAe42zdysji9rV2yGfncUTlRDrbJ5eVuwcIqLVJ6flGv2z6DMokv7du+0spdjtwqVwOG57re906KpURycu+QspjQcKnprE="
   }
  ],
  "paused": [],
