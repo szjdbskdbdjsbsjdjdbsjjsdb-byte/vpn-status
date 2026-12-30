@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "ijRs+wuBIzHM7A/CHd9cn2m3rxfeOVKc8CNaSQcsPO/Pwo1eUec7d7TfVTjJEGSgEv+75FpEaWtoo0N1bd687Ph5wDrcoakquUksyZuoxRy8CkbCO2+vr+DNhjujbWHAJ2tQYBESL6hsODkdX+Hg2VqIFfJiAehHCCI/+7f5nIFaUXcRSDGobl30xUzSFXQou2hJt7kZUthCoBenG2R8d4ZFEkOzUzR2H6BX01zJK8i+19dMsI+ZLlMIveGNO7OM8qaDrd32H3KIpzu4jXG1TFQBFmojGOX9OUDcbb5aGipHVbHbwBl+ZXVFwgHR1AB1e1dNrR5pYNt9Lf4xknELscBPjLuB6IW0upmCJgYLLj/YmU3nLSbNYmoZakESQMT3N9OKW/HqsCE/wCZAgME23Ckj73OcBHamMpcpsMM/aw8KzqociJzXNm8dOO9AeWFkNZDI5fQlS7SCOqI2EBzrJiHQVQ=="
+   "e": "As4A+yKva5csiDs3cSdBzYga76mXVQRQeU5KDkN1U3ztb89rrl59Ax+VNfiQhw9e5PFEdpAWl4WqCrv5jpzoPc/CyrdN7enobx6vyDKOOUoJrBQcxGpX8xc6MnJdKmAuBNWcvTq0rahZAWZTpoNwkndxPPBD8BdE5JIB6DpfAdLHsfo4OZlmPM89Iv7mLl/ypVigA+8b/qke7riNJlMpg2zYzTT15G/mDwKsORp6ocgmE0PEMT1hTuE6ylO8vGVeJTNortZ8xXXoROcn6yrp4YimHe95pX/JVTStNPvZE3iAJchG/VatbdUD1FnDFp2q3qk0q+QYZk2Z8qQTWTkE3b1gKormWEcTX0b4LMS2hddGJKWoTic0hRgpwlNi4oV1+7XPCOown5lMyDgQ/vSpCQB7isIox7IeV1xd403Bx14ACIH/FvCKQwPDqvPwygvUYIbpOOgVfnSspa4nXfb/kjDKoQ=="
   },
   {
-   "e": "tyM+a/SFiArkywcODgzfOHp+21MycmGfmoenFVp72+mTTuhm60YwFqk7D20n3crgPNlH56341M6LZ9uGY3uqa1UW7YG8PjvuNoIMo/FIfIeXMruO4F7aBJFthAIy1KHtiCXoOdyisV8wEtXmnNkniGNNTFYyj1/AN30p0pdqiGQNDlo5fQ8r/4dNatTJYLLlFwNOg6PXPo7a0Tafv3/zAY+Pg0/X4iG7Y2kGTL+9muRePgjQHdCQgq2y3lFdcyRMlkpRXruR/thtpZXG1O0qd3PiCWAnkadk7Z/HmQoT/OSEM+VnAzXLV90QHGt4kv6O3bCT7qrpAqO5TLCOFAWasEj+966Wq7pvGE/NZkPF+kGVNveJ02edguTdFHv11JqHVYw9F53mczz/XlBMxl3guynF1WTVtGCIib1/x8zmCD41VXA="
+   "e": "qF36zXXy8YzMVmdbZBdobSjuTM+7BukPI0fgsYcRjxQ2x6Nizgzsh1Hc2mWBAlvgBeE5VrWvH+OLszj6m4XCX2JQ3vu/l2FDViN5FW4retUzlgsMB3b1lmTSIprdb58sHA0uhfxMezyUvS3dki2ESTPj9ZWAXxzOcXIz8jY0GHrpO76aGq/B2gQUApWM6VHUvuFSyMPPJqziUzaAgZVuj67VZvTzB5vwLAR9QTPoh0JNErFnUfv91C0rxg2ExI9pXVj2wq9Y76TR3Tmb6G0bTCUoc+A1ElC2derEUaj9HAeI8LGLSgRy7180h2rD++nWJHTmzG5L0Wdp9IGuo88sIP3PhL8ORcJfb38BWe9qPhV/KzND3pzu8dF5sWXJZGAPV/meV+vl3ZChqgk2fyj2tR1PdUPOwRHr6b/3BUm9MJVkl4c="
   }
  ],
  "paused": [],
@@ -32,8 +32,17 @@
   "text": ""
  },
  "app": {
-  "css": "",
-  "texts": []
+  "css": "#mnt{inset:0!important;border-radius:0!important;max-width:none!important;max-height:none!important;width:100vw!important;height:100vh!important;background:radial-gradient(circle at center, #001f3f 0%, #000814 100%) !important;display:flex!important;align-items:center!important;justify-content:center!important}#mnt .gk{width:100%!important;height:100%!important;max-width:none!important;padding:24px!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;background:radial-gradient(circle at 50% 30%, rgba(0, 255, 255, 0.15), transparent 60%) !important;backdrop-filter:blur(20px)!important}",
+  "texts": [
+   {
+    "sel": "#mnt h2",
+    "text": "🌊 Aqua 4D Maintenance 🌊"
+   },
+   {
+    "sel": "#mnt p.mut",
+    "text": "جاري تحديث المنظومة المائية وتطوير السيرفرات لأفضل أداء سرعة فائقة ونظام حماية متطور."
+   }
+  ]
  },
  "custom": [
   {
