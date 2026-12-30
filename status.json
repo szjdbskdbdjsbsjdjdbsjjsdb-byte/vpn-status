@@ -1,8 +1,8 @@
 {
  "v": 1,
  "maintenance": {
-  "on": true,
-  "msg": "🌊 Aqua 4D Maintenance 🌊\n\nجاري تحديث المنظومة المائية وتطوير السيرفرات لأفضل أداء سرعة فائقة ونظام حماية متطور."
+  "on": false,
+  "msg": ""
  },
  "notice": {
   "id": 9,
@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "1XwfGsBH1WTAFNC5HvIAEUTc1J4WYZzOdM0fyUeufuRPErrpSrBihCc1FIvZJW3xWvNu5hHyutmOTMxLZzizfgN7g8JF5P3F6MzMqWVFW/penIt9CCIpJNcjjVvYkP1Fy2b6QsBPSnaxZaO6WiQR8GW6b+7MnPGc2AW/5kv5KcJ/7dikOrSQi2gGKhdC4eoaBy3NQYgmNEHAY7UsUZ+YE/a/nxNXrrWg7hAMxGqIlPyYx6iRXaUDoms0iu8K2eHXtpE4HFLU9sBccLrvd+/MCRQmm6r0/b3LFxbtC5yyLte8uQQj4Q4ji7Mr8LMKcLPPrmE94Q7N/nbA2we4Z5Uhf3IQxrMh5ImyJi72k+FJvm75IkZa7YX7iBWPSyY80Rl53mXzb302wIc/F9XBW/KS+2IDgeI8bAS7DLEirDL+uVRrdtfhwdRTjbuRLI+mbhPTDNptVZ/7GgAv6FD8OaPVvItnhQ=="
+   "e": "aeJYEZ72WGdAh8lgc6MbV8kLDpzVlYUIhPhyheAuK8b+4Zm0nOdBHjCMC7Fjkf8K4A+KPZKxs1enN+jO/1vrBHWTnX5EgjCgk2726LO1qGavXtNJfiuVfT6q4POOfkZIS5e7M99e4/2WheIiegozHT4a2Jl+Lstw/uGovvShSQi+oJlWTR2myZOVgBtB5NpT7nuXZ/lbL5E4/JJoluxgkXTEo+Gr4tcyErlFmHrAYTLxlKMLq/iD/yrshuLfQayYXQkwZkxN+xBAeKN/cmMyVuHVzbp/TxbIUJTUeLol7d34AER9UJp7prjs6wIK7Z/7hhhaY/QyYxBViMdAg9r9IqXIGtCgp8mTi+bqaWZd1Nh0InPJ34WiwHH5VPSnw8z6A080He8Hn7D31ZPiiXKnYNBwgy4pk2yLXyR+D4IhZ+RrXukFM3fObcQKF5boTjFrTNcMx4uaSsymWrrzLW76Owdhkg=="
   },
   {
-   "e": "TsK1NlwyKvYgihZNphZR0r5/e+GZoer8KlF2aUEyfPCPrmunA18aMltjaJVJoJNQV+puy8PfPdDwmjmiGLKgBf/MbBrwnT6My2pjIps3GaAZb6KB2h4PR3Ub3FNGafCUZe4dCopCv2Bj4J8yQKtJWTNtyRh1SeM4iYqPxDKc/GXO+RQe1k52IGPrpYAR+ztK4mMkoBezIRt8SZ1f8PHCckrfo5tGd8KWxAKGcnLZ5SMtammrzjbFEAGHP8Lyl5Y7Dhd1NY4ufx+MgUe7j4NaPjM+jXJtuf/G+7gRcqqmf7bBscc3wXnXtGK1AduszTY+tZgIYCqK69PFKkva9df5afY8aU73u8Cg+MsPVJmEU55BVzUx5xz4TbCHrSkdUpHY9L2P60rYf6g0xFSv9lUJC+mVQu1guj4O3eHWJ3VBHwpbq98="
+   "e": "hZ0JU/LKR6KhiZIuSD6sRltLLGpMCVLWWzf+iBJMbxm6OyGDu0ZtQwcIQIrscDSwl+R+7VkjWj7ucBPXWBNKp1N2/AQ0qsUH1mrHf40oSAaCcm77tGqAMY3Av9tHETklXY0AHRI/GfP0Hpr/LI0+Ub0DTr2AFxtXjkgIkVCb/ZLZG5cAQgC8OdMtsQ1fySzgg1EdBp76fObcjqMj28Qa5cu2gExmr+dLH10wG/nN4tIi8mqMHnElmnC76OL39/FufFFfFUgDb6g6Mts+Z7G5Q5GQbuIvMRNFEwlPyYlG7p1TeIU07WFRGewFQfUJzZT/SOYKzaZzIXPpH+z2o4Nm4Flo01kuRvZMnqZzM7vmlmUjqRISGmJYOpKyKo1/ll4ChbXB1SWnp5hhMKuBiFyiy7DR15m5naHGGugt+ouFsXv2SxM="
   }
  ],
  "paused": [],
