@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "mneZgNAqhiQd5YLttNYBMoD1QtQ5ojW8xLImWp+alCk6zGiRZehGRAk3i5E/zl6+yodAXpMYSrd0ozpuDO1Q2iRu3LoU2tg6JCg0pw4/hYYgcflpUgEq1LR50O11xuwIJZ6S2Z95MHwCgd5pjDnAS098NHPOrOzpk/BhGw2i2Vk4rmdMNqLKStMReDFaaZ39YcjdhpLeiQfDpEMqNdghDOJRLj76RnCK4xcm78Ia1x0RijCHxw8vXyMj1zoSLeH07yHa3J1nl4msdZgQaL2/eht4FPLiyKcl+24ofUaFW2moH0HMQWqOlIM3dzvFa5HCxlFJpY2qumgSyrbyVKGUwQcM3bLBOf7Mx3TOlTzdNWyeKewnvMh/mK+HyE3fkZI0RO5PlWArFlqH+HevL0CsOrZUMq+uPS9B4jCARaLtOIjDEDFddIqbYCarBSQcPRb+t7kbeBxKUFJ+xSXzazswfD+oDQ=="
+   "e": "iNN2ZE7BpbKyB8H3SW6Gt31NbvF1TuZLLddeDwSLcZhAxYm1SO2u8Tubn+Hmh1RSy0lkZAi9AX1EIwRlreyMzZVlzUI2mRAGX/YzkJ0ihA8dSOri38MZwXLk4dubbHej/4UGDKC62M7TmpBrvxELnw9/3GA6kZHCDrC8cBxdjPNJDA+OS0aOhYdwXar6vT581CyCZJ6gjwDfMnhq1UrHSMUOX6HYZeEzuddMdUOBCa5O754BIwC/CGeY8TMcVeiJKovxcJltVw1gvssYQEwelNnC9uB9mNdBql5tQ/glgoPCsOfBT6kRw2UPvxN6rAUVq38yqVmNdhZvUpOUHhlx4TjzpbIlHMCKPIT2Qi4CjREPLOop1BtwtcHUyxCgdwSUMjD7+6HolAQ3mWmfTshL7fvv99nEGKtKUrkSI8C9wdEq1ejym5UjbvZ85B5954UsrXXZoPsCNDU0p4Tk601nGQYYfA=="
   },
   {
-   "e": "6i93L+yyC19vQgCt8LrEtc2Cm+QCQI5My1QoiWSm9oHe4R86cTlLYwObsXIxCXQh+KkUnWjkKCOywgZ7Q8b6kbhfb3tXVsfqYgWbHtwfcKucovUifuCfCOc6RStaTPAB0c4zFKItKfMRd4RBaDKaAYH7PovUPXDRVGfY+Gv/LMMJBY4oQJqNlJJ7QuuNddicyBoLr/qHWdzRXUV3G5rDN9bLSDNc5k/pul/6VMDSesDmIbIirflb2ZBkdGMbrzhvLcmpGNqHVkSHzq2Rpmrr/cc7Gf0PKFZvZx4V3HMPR2+bl6D1dymD1EL2YrL4c93U5xiO8Uz4merUknPDntiMHDaDAtvTDvujvJMHVMTO0SK1eWgABM2rlO3izxTaQPnf19UgmTGysqK2w0mLVK9krS2tgrdEDNM3nH8+wPTvbjw0nVE="
+   "e": "OWY7lDpa+P1oiKHTnWcNNhdUb9ucox2NhZNNNo5OVdk8eqZUk+Sx7ZAFoEDdYhSqcxg9NVQsxn6PwCDopy++3Ly3fuF5GTscP+I3yctiCkLpSAHMFwORkVpECFqQxyL8HBlsEoyZroc8uvMXcmUHW1C4p83WVEXARc9VxrLtsor6kSotuAx8YwzH3neM7Dafv3Kk9rZ7nYGjVQunlVsjfFm2Te45JeFL2epcdsOma1w0gmX16EUd3NUKQirPsQmDXL/QlWoxRL4ri1eNjieWNXNChMDQuYUplxtUz1PPZYkx3oDT4zE72xRIs63v682KTe/I4b72C680v2qDViz28WhgINp2VNOL+JeoQXcgdTB6u4B30eHH8lEvYiHIIZgGiCtCBhEQHNw90KQA3koEZX0IapoDbuhiVxqWRCTfVFUqtPQ="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": "",
+  "css": ".hero::before{opacity:1!important;filter:brightness(2) saturate(1.7);-webkit-mask-image:radial-gradient(circle,#000 45%,transparent 76%)!important}.cb{box-shadow:0 0 0 3px #fff,0 0 40px #7a5cff,0 0 110px 20px #c450ff!important}.cb.on{box-shadow:0 0 0 3px #fff,0 0 40px #22e07a,0 0 110px 25px #22e07a!important}",
   "texts": []
  },
  "custom": []
