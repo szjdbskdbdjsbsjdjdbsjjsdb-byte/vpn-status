@@ -11,17 +11,17 @@
   "push": false
  },
  "update": {
-  "version": 25,
-  "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v25/VPN-service-v25.apk",
+  "version": 26,
+  "url": "https://github.com/szjdbskdbdjsbsjdjdbsjjsdb-byte/vpn-status/releases/download/v26/VPN-service-v26.apk",
   "msg": "",
   "force": true
  },
  "servers": [
   {
-   "e": "/w2/sKeKyJOXY9MFkk1sMxzaWxg/MuALiedDpCOL6YdC2zGACxavALrTD0VawxQiIAf2AkFvlJwf8TnmcNPPzwbXICvSFH/w3p2IzHVqMt5E9JjYfom8th4reR0ZsVIyxIswsofx6BHEABTrFTP+sqQCNH6sQ1f3iCAPCPF6gyv31gMn4xPU2YRUTwNZLKzIPIRYlBTG06KE/6iMJNYK7AvCg6Gl5uZj6uC7+MzBvBeZhV6kOIFiMOMjSlTuYQ/ssjYqvSaf5XnfMqKMAp7KAoSAQYBuEFY6gHreFXu1id/jrrkLLsLzhRzHGnybYXVGgvAgGKQ7cNPBaiP9YNw99TihOrbq3LpainvYrhizS5wk6hyc0+7LLwQyClC2bj0dFEtc91i8DFvTWVTts+3SuDQtWbREmzVYYHyaF43t7ugCSn/WKxaAoyU0BBXslVZbXHPyEWWU0rkZi4ZlWr+TZBgOoA=="
+   "e": "/xt1DRQp4wYySA2YDGvLXEZvDEf1gPpxgkxRK2MrqLcYQghsEgGKm/F3uXFfTSG1xjeiKvClcqnLSMvBQH9VOPKGoe02TSVjxkJGXOfIGGXOpjlFUaThGnywdurnIQK/os4jULcpzZQ6jGuSZ/TiQvNLBpPuNinz46Y/9hym73pHaSYRY3BlxUTlGzkdcUABs0weIR4owAGtJ1m+DfaSgDzKX5KsOcnrakuufTzuRN7soWAt/LF7NSilJRZDEi4byMFxL9bUd0b/xjyYM4FIAooKXJKh29OcY6ntNiTLmGMWmDmwc5Gk9dHi+jwe3EA98tR8KNSyQ0bt/YRf8Xlnm5IvYQRGwSw2VFvomiq9i3j1z2+mglM9A2Qy7JsWVa//083jlLwUzN+bk1ZiXurEaWBLprHjeNF7NcMxSWJZl6tclJNBH6ecNo3Xb9BJl5/SlKmnhgU2Qib57oQPnOfkID0mpA=="
   },
   {
-   "e": "t4AvynD91yuvhzMX7uG8q15pVVqeOpYDp/qTmC7yrO1oDxzjTTD0DP3yhzR3LkozVXCiymkVb0Sqsy3MA1MKIbVYfbaHhl6R61t17TS3GQJFiRXyopiz6SBZUKwnrt+JWxliQXsTmHehjA53WfvJ+vhex8zaZGsLFQEtu1N5Iw1M4D2bZJYlwZwrO+DizCJKXh5RWcBQlR4jYaDka5jXXmdgjsSSxSiedajN76xAk2lqBqfBkAsMFPxnmQE14DUGkI/aGjXl1G8q21WFZ9AGH+e9zAGQlfGC3GYMWl1r1ucuXPPiteSUu0Mm9ABO0/UYkbVKx2TAMht0pjkLCnap8SB92hZ0C4kVlOUjU4x8cAJqAMk2VnWKFOZVZvscf4vDvK/yJmyqrMfTWehFreFzIDszIXSqtTgpZ/BhVNMol55UG7E="
+   "e": "h0wRozyz7IRzBeCcZj3o1zQYA6ahEn/n0JCOteacgs9bnfRy9SfwtpSJMBxqwaX5WAlThrxDB3KRpKLESrVJb8gysMbPN4i/fEjnxs4GujK2DF4P3rgB1wDl9b+dh3MVTN58WcKRLlA5iVL6cIXaSJaBdA2gOX6dKUwBvTGqw/C4sYwFjU3ndpCUsJC5aoW24d1df+jzgTtEdH5psL9HE/aMNflE32VpBA/kit9ANLLDLg8xRqFflgJAtVJ//CRWanW8erwaYX7Fn+qizEy1m1o5qdi91AYwoDsDQBIX4e5aPZAW49Qv6SokNPBcjTAApQI818i3LtGntrh3YjARsvaZf8p0CEjywW7rigWCQnEJ63lrWLUDFb2EDe8XPBxfLwVeUKlwxDg86hhPDcFpEfbZai6vojTuFmW2xvdSsAEmIg8="
   }
  ],
  "paused": [],
