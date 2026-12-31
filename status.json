@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "sD+9G+lK3j1BJn522yznRYcry3wKQ7Zcfh7vkx37EP4OEu8p3CFqHhK6gz51b6V6QnlqwGrlFtGpNjsGt+7WXPt6z+18kj9ke9vCmDf8Gy3LBfFCqXiOZH58BahGVAaftVJnBK+9XeJJ6expGqpz7fD7m6JAfDFcAKald3mSgScL9nETnDg07OHZu7gM4l13rjIp6aW0WkuNm1RAGSquEJZFErQT7n1UmWSXdt3sIpYF+Hy95kRVQF2ttFsMF0RoVUCD9XAeqf1mv+yvNg3MfRbPa14WRKXzA7rcZSz6+cBgt+MV4XlHbc++kbvVvVH380zGEIdVjrUCt0qmw5zVOwGSUjqdRiB/cZj4w364uvMyzBE/2m+UgY8Rt3QM0pwLqVMC96qPl0/L2bbPb1t/Ns53t1h8vdAMtzAsNNCVmSAbnnKNG10jkuJ2+KiVkDa9aofX3uZDY3QLqWrFLAJaeWXLrg=="
+   "e": "Eyoo+NzuAokndb3caqVI8s+3Pa5KZnqLhlkSKlvDiRq3PWlqCyyyWl+TEGaQEkFOWtaIhXrbsfUllgl5T2+oqV0FNwDZMvhwXEwdPeE/WPeikHaMrKxZjx+y7k9DxLS4qyj7mrXKXAznrB90j8uQQifOC5n+3ajX2CzGhwZut1IS174bDmcTr6jvW2ForiMdr8FO5svBTiwl5nOac+sLtlC01eYV/2xuYioI8sIR+n3Jrd6TCuvJbahau9vB1lExkhsoynBubvhFDWY3f6WjJqjiwBkjuTeLdfNunahW5poy6q9fEb2bTPQcqCX0o/DAVnEsCk19X7mzwaF3NghYqh6oxsZmeO6lQ1S9BTLn2CQk50ZHmtlyk5wdWmkfEUyAdBZe/W+E6pXEM8EAGOeEcck/rTTcfeIKo4xm0GzXmuNGmazfdxOfm47poJZfDauERkZ69rfied6xP/TflIb4JWqV9w=="
   },
   {
-   "e": "Z2gymh8vMudPt+PenawHR9nvalLzdZ4GuXL3XKzFMiXJeypGkzAR9AoOTQHOxT1A+dOf/jfmPTMIpTdHEshi5HlFMqPvcdG7YJEHct98YOJQuGXmC6nXtHEKFR8FD/n0joYE7Cy7hGnYqKQgkqlJ+prBxui7BNqDZ6TU8904MmbB23sZ9Fc8VOYV1wzhwGJu+sWMbAGp63quvRdmZ3lK3XxKaz6IaA5XbJxuu9GaSppy24IfBo7Xbo8P2sSc9uefDWh+AxAHWYFxR6tgSc7OKDtq9cD44XhFAIemIogs1isPqDShPxcm5ybefv9rJC51ldyh+c9Xi7tXumwj7LS/+mWoCmg6BlbuT1+Bf0U0v/sPolz6j8RSOuzHtfWLPnD1b2sLT9aOal7grKmrgy1oow5nGC7BOECfHU+nlXNcKkCmWDQ="
+   "e": "NQh+x/FlaMgOoP6ylJQfMYhqe+WZ/Tkhr11Wnc41f97MI/SvtjO6VkAL/cVpY8YoMxX4B7smY/9SSP9ZgA+PlKd4t7De1phqqtR63uCp5HdIYB16pfc3BMxS8zpV4t9QP+gblRFiHn+baE3GZu4SVVpD4SsqHKQSlm8eA8JM9WB4dfL+TcmamAq4WxLlbP6c45Bv2jjnA2Wm1LbaJPBkNW4iVSycPJ4VLWNGQYPLtIsIK3XZjEEae1JnIRKsc4jTs8N+xj4T6pGMbgGlH7O6nfowxZbyX6hRJEJ6Csi+FTlMeHppGuiq9tb55FlVKWiN1RFkgdSVyRauMMqVplXZRSM6zLwiEjt8ihnuUBTmJJFHaCw+2SrhD2otp94A/jMWw5yPymfX3KiamAraNrUKOTQkAAvmeqFFcROi+JBXlp6/t90="
   }
  ],
  "paused": [],
@@ -35,11 +35,5 @@
   "css": "",
   "texts": []
  },
- "custom": [
-  {
-   "title": "🎉 Happy New Year 2027 🎉",
-   "html": "<div style=\"text-align:center;padding:10px;\"><h2 style=\"color:#ffd700;text-shadow:0 0 15px rgba(255,215,0,0.6);margin-bottom:8px;\">سنة جديدة سعيدة!</h2><p style=\"color:#f4f0ff;font-size:14px;line-height:1.6;\">نتمناها سنة خير وبركة وسرعة نت توب وتطير بيك على أحسن سيرفرات! 🚀✨</p><div style=\"font-size:24px;margin-top:10px;\">🎆 🎇 🍾</div></div>",
-   "h": 180
-  }
- ]
+ "custom": []
 }
