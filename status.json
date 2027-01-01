@@ -5,8 +5,8 @@
   "msg": ""
  },
  "notice": {
-  "id": 11,
-  "title": "تنبيه مهم",
+  "id": 12,
+  "title": "تحديثات اللوحة",
   "msg": "تم إعادة إرسال الإشعار والتحديثات، تأكد من اتصالك يا بطل!",
   "push": true
  },
@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "HDKVaoOzz4EwwrTB1APzgT+eZVDVtpwNKI0ceUHwUQwOPAr920jAT3ongoi81jBfBWq8GTDJ3XBwNFFU2Qn/jRdjYMxTdLQmp2eBa13df3Hxb0kzVJiiium8weB5tIxQt4xSE7CP9pSJ2ncbmn2wQrZcOMPy96ItAIhqxAZgAPaQ+L6rDfotUNwoKsjuM3vROv4HpvXThS21xln3X5I33a8JKyVZC8wECnCASZo6N+Bkm8xedMqOhyceRgq0gnLWejDMSGSAVsvDSI95YCKiFNh0QMaAwOZt/M28Rprnmb0xjW9uL4HMfoa3t69IqTHvgRy3BfB8Qm5pMBDA849nBRZZjtlmCRUqd3YXDZI4A6CMTrlOSFfer1kvYz6wAohNhPuq/Ten+UqokNyl9mnR6IH8xKWege247h/M/XCNw0xngUzONh2t2HI4vaqi8LXJaMdceeAGyjrhAx7UhiyCAQ+Zpw=="
+   "e": "roqZOZyfuH6CVfn2IG2NAsErakicTswghXE1fPVea3m9lzNal9VDlOpnAHl4kC+XnhPO+KQql+JotualTgTsKBsW06Kq7vWet+Eu9C2M0ppO06LG5nfaopJTznZz3gl50GONqMR1fYcfGYJfxJFWHU7yfIEjk0vvOm2PlHquFctAEb6STRTzy9UApkPHnlnD2n92YyjT1KDao+N6osJOip2KwjQ3ij4iSsaW/AgU/uThaR2QpgBe4h43zG6ORO84fadQOmHvmjepbLShxmgFCJVV91PutbZOsaT08Kodi2kF74PU+6s+6jbx9+8T1mz76ZO8Kbes2aE6j/P7qTYpP4UNQelEatzRo7VnocSYOrG5mJwW85gaFLK22/TMTqet5xWx6h59tqyVsSuWHcXUAuJoEuoaaEqNciLvSfJFyxtB8GZZAYqETVZv7jiYor2SVKsI0SjJ25VCLumUbGBorm8Iug=="
   },
   {
-   "e": "5gOcxQCck05RZNxjgNf82nCPrYmrJvF3YQMYnj8NDqM5jxM674NUOBMQdr+AuSSlpXKRj5ctMnxrwPyByql0kFWWpeUIvrepHDQ4iXFvWiFGB9wdTU4sapGDK2HuCkdOX+h8WtKrRJhX747XFCb6ys5if8HkUsd8teSqCiukElK+XFb4QeIw2Kd4CwY0nnDWKUOhVrDQV4txR4/RiI7d+lq9gHytOhRodBb2yor6dVzACP6rlCcBaZb5obho6ErL4Qv+WJU+DXoHhxGVAzpLWrYsnDahW4IbPOYAFfBDCPv8QeqE/aZZiFCDbDng11w6FqtOOlDpLgI6NJS3FMSxpds2YWlWRxvZ+ilp0ay5ECQ3I3mKO8x0PHhbJgl8NvqbTqgqE5ZIivY+BKxu4izZa7TIEigcXgl1Upna/fJVOGcYMhU="
+   "e": "uWrqOWKhMQk42JoJ3kOf8F0VdDouZtP1pTnEnOO9JoOu63jcOaMAYnm/fUfCkQP+lejRdHt5LGicuUf25pCG4D7odBLTUnbe7U12Qdr9nZAK8O7OHNeG+NqLBluOsMEFgnhLrzjMgUeavIMVwQeTVAr1tBBjBCOMdobH6e4/WGt7MN+BVERt6JHYKKOX3j/SfZgo4w9UxUJqHcBxTdUPDBlEH8oTUIRmEgB5dZSF+StEnjidAiKLquAhiWKRV2p3wwwg5Hl4Lwgz+4TC0kKuYm+PnsuXUpB/cw5dyQgSaNhroqexydenrU7/fBYDo9IC+VP/jSM6uvC9oF2Pf2Pq6OJBDpR37P1xeYmrbgDQ71kLImLHqbC1vm3TanKt5sS8e5VZaKe2UdEAaeFTzgYobp2TOeHOP4SkKhZRQh2BaM0WkE8="
   }
  ],
  "paused": [],
