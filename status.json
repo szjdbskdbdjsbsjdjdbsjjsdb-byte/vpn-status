@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "VfsB57HsNfBQXqEFaXBSWZ/XP72s+WYt9KFcA/dUATnfOvO9qh8NX6MjkQFv4m2YK8HuxbhQ/eNCERqLNL0cl5+Skh9STwH6ripLz4ixmAhiBHJ/V7DVC0kNN4hNYLNE4LA8KLK1y2JifpLO4WTVgxR4bFTiopxjSySgu5QR3ca6xNDykuPib4G2k6ARAsdjMpEmOx+7vqBtUsjeDzEG3SMYemqpa0sxgQIe/8y2yR+Oi13kMczdtWEgz8MbBcyeaRDFfh2/5GwZQZxc6nXEHqFS1SlhowJ/VbvbVsjAjkrmdLL0TwMH2r5oDUGzhRvvYfVd4N0tqgAMtHvW1BFyGNHS3pDQ+9ipW1NCKqxlrjrsle5jzBuARc1q+hLukERthOaxP6mdPDIhqHdWAtK2Iylw7MpydvC70i7/KWWscx81vnMCFG8cV7hvksNowBaDs6kCZ7z+i/5va6ujoXHU5I+yHg=="
+   "e": "QAiZhkloE7fkSv1Ofi5pa5pk4dGGiC2GKs5T8i4b6dRrBPXE2RiIBkUyBR0D9K853AkEeBhrYkmtjtJu70GtpqM4MmQF/ngyd0oHYqHaqn16Ent1hPxE3lgqx0omuYyAzL8HfVzd+MgfN/B1XbljdwMglo9vDoMfyrC6qgtaA2nJMmWxQBecyE8TgpWhva7RGmJRPIhGcqeW/kJWMOCh2HXfc+KLCfZf0yd3mI9Cn5U66zKrmSgcAzOgM///9utupZ8ZQWwJVTBAHd1ydTLWIj/+LoECWU8x3MAhOgYYiqa+gerJRgCVWNN+TDKleO64YeCwHBj76GXPwWBhXCR80zdmQtwtdIWNoES6yQP1y8FQdR4RcDnWUdHqaN/A58B2hob2XCDgx3J/qRYQ/Ma1bJoiVyVrePvZkHd1GL4ImRgsc00h2ycav768MUlrWVvxACFaoGKFRxgui4B6M8A2Jlsezw=="
   },
   {
-   "e": "t9ynkSxEW52LAw0vp9K1qnfpff2ANzBh4U3yhQ5IIiLU3CsAbZacYf5bbFty4bLaNB1UotsdNVbEX7QzD11hYnZuWZM/XEHgJxMw0rihkSSCJo637g2qCK5hTfe8JgK96ByLYpd8ezj5GkNRs2alSI6IZmNhlkwciGB+XCpfEgwYAPUW/tz9ttiBYZCtpax1IFa/oOVMXx9nazZJL/TyRuIxQVnsecvFXThG37+fqgNKPMnnHdIMhcQnq5Vam9ev/nHaDp5nSv0jYfC6Gubjd736BGiR8yTUDWHxWD/uTOMhtIHRt7iNe5L/GRijAIrc+igVNRiQrY32XRcYXzMDvlAoz+UBBOs5E94NRGbBcJnydpO8dzPm6xdqWHjbQ1upA9o6C5Wm8IA9QB0PiQ9JOzDB/HjaYWTSvxhM7O9WwVZglMA="
+   "e": "BOEOqYfUosEIti6xkvEm37ta7o8UkHaqCPuKfQepXK6sGe389iJKhCdNNQigZn3A9JFhaVwGlnZ+zao/B/GHjI52eNkoFGatcCDUGiXryZiqqrxS0FWZPEFwvOTTIEm3c87juhFGsi+bgaEIZQaA/9+CSK/Sag4BVXJGtXpuZKleCEJ4CWLesTnRrxcxHXyJy4ewhhw6d/0qkJubSU6z3YhyaH5yEG0WQtZHBntIlLE/PAF8fSA6eMZFOPIBO8fpROviJzz9rJrXCs1jreYG6coyruoRDltUyc6ytxKQ0/hw5r0/1DluErVkkPjMKPot97OHCfTwBoNY59CY0r9DwVHumEcrK34MlBhK6JyxcGhuBvzE3e2V0xS3nX18MuFtGfZgdV3+gx2ZQ4F9WeMKXOYb5BfGy3POklYY8NYYvSZkglY="
   }
  ],
  "paused": [],
@@ -32,7 +32,7 @@
   "text": ""
  },
  "app": {
-  "css": ":root{color-scheme:dark;--bg:#070312;--card:rgba(30,15,60,0.65);--bd:rgba(180,100,255,0.4);--tx:#f4f0ff;--mut:#a79bc9;--pu:#9d4edd;--pu2:#7b2cbf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)} body{background:radial-gradient(circle at 50% 15%,#1c0b38 0%,#070312 70%);color:var(--text)} .card{background:var(--card)!important;border:1px solid var(--bd)!important;backdrop-filter:blur(16px);box-shadow:0 0 30px rgba(138,43,226,0.2), inset 0 0 15px rgba(180,100,255,0.08)!important;border-radius:24px!important} .cb{background:linear-gradient(135deg,#a29bfe,#6c5ce7,#00cec9)!important;box-shadow:0 0 35px rgba(108,92,231,0.5)!important} .nav{background:rgba(20,10,40,0.85)!important;backdrop-filter:blur(20px);border-top:1px solid var(--bd)!important;border-radius:28px 28px 0 0!important} #sgm.on ~ .hero .cb, .app:has(#sgm.on) .cb, body:has(#sgm.on) .cb { animation: neonSpinGlow 4s linear infinite !important; position: relative !important; } #sgm.on ~ .hero .cb::before, .app:has(#sgm.on) .cb::before, body:has(#sgm.on) .cb::before { content: '' !important; position: absolute !important; inset: -8px !important; border-radius: 50% !important; background: conic-gradient(from 0deg, #00f0ff, #b026ff, #ff0055, #00ffcc, #00f0ff) !important; -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0) !important; -webkit-mask-composite: xor !important; mask-composite: exclude !important; animation: borderRotate 2.5s linear infinite !important; filter: drop-shadow(0 0 12px #00f0ff) drop-shadow(0 0 25px #b026ff) !important; pointer-events: none !important; } @keyframes neonSpinGlow { 0% { filter: drop-shadow(0 0 15px rgba(0,240,255,0.6)) drop-shadow(0 0 30px rgba(176,38,255,0.4)); transform: rotate(0deg); } 50% { filter: drop-shadow(0 0 25px rgba(0,255,204,0.8)) drop-shadow(0 0 40px rgba(255,0,85,0.6)); } 100% { filter: drop-shadow(0 0 15px rgba(0,240,255,0.6)) drop-shadow(0 0 30px rgba(176,38,255,0.4)); transform: rotate(360deg); } } @keyframes borderRotate { to { transform: rotate(360deg); } }",
+  "css": "",
   "texts": []
  },
  "custom": [],
