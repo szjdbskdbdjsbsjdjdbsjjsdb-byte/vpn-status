@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "+IQcQS8GgQdp7YwZpO5yWM5MGaenEaaVxKdzypS5FyGAcLetFdQ4QRawpYUzOCM6vHped+b1HJ9St0gViWBu4Re23mW2qDbMmP8anp6lUcK1QYNQhcb3nHAEJRkf5TkwavhmsW7ssOL/vuViVnZPevKYn5cJik2T5vNyS8livBFmR9HIhRPDrQMxKumaVLd6IMIXzp4+u54pgGLJnVAb4qFRHSWLc7J8+HuYiEF31trhB89SIP5ckVXtM5ezBuJrgFQ/pqytqHMybK3BvGiShBsrvYCXbh6EBWBQwRPW8XI1cigceCxLB+E5FrWY3bxeT2NXsMKY0gm09NUfNmQcIbacXOR4cVLs6+gIhl4cafXG9lGqrmwTEL3XhkeQOQBRz+drMUb72M4kPlH/JvnAcUoqOdXTf/n69bferTY2UZpQm8dvA4YZvf6i+g8E5rYbgFR4AXP4gBuk2O6LzVq+tYYvYQ=="
+   "e": "g/LoqiH0z6fppQBudwDvob9caObAx6JaXm5l9YpteZLXqEz4olCyrqPXyeFZt4TQjM1N2+kuYIfUl0u2eStvAIuBXcVSEY0CPW5aLxUBgCiSRZiWgcIVZNdScCjVNmZVS6+7NQrrVgJ5q6+16RZRcDKHvOQEVz3rPaPacW8nr2gxN6d8/iVZnzITEigxdlont77vIUXgmaXlr4wtab11O3lRBUW2rrvucDdrCQTem9zd+mPwgDuWwn08MkMXxRA99Se2Or2GxiP3P5Sd1hLqL+jHS5b5dirlLwamdkloq5hzSHLibTfIUZ0m1iUimhA4ZBOpvLddInQc5jIRo3zOtEM0nvjc5sQj/P7ODw0z5Uj7uK4hv6p2o7P7MRncfUGJCcf1Tm/SNe1QQBZxazxskYggRwOGBaUniJ7wLU2APo3dyYCk1RsOw5dy4gyJNHaeQPiEtf/sm5YrIIE50++q6Z2wxw=="
   },
   {
-   "e": "XWZiaPn+qgu/hnwuHmcUOp5OmiYz8kzRZw2qzZnVPz1phW8sxwTiuBUBaTIp7Jvc+YjZjf+BMFKvFMu/LKBPkMxwxpfAv7FQOCXnmoUo2czfXPpPtlNU6CWxKCaiITFdx7gejvFzo/Xd8xdLeqUVinlFf0tfW5SIu/Ui9WwhkwylFZSX0KTPVzu2z40ritvki2CR9EgwH5o7HP+Cqf4Htfzwwi3LqxyO2iof/sqk9fuhw3uSV2ova0vNwcMQiuucfMD4Eoy2ZZ7qcaMuXJ0R+3xZUNuV1QJSu3IIIrMhVdBICq6Cnlsi5xpOIZ6CAGIVwZ8cQq7+ZnRGK/ZOPQEIsjBu+j2niKvtuZiZ+8MwMb59mUEWqfldvViGeXVNfZkGX9y3g6hsvfFk4taWDma8GJ0jOC4ywb+crAlVS8/m6cj2HqQ="
+   "e": "I6aeYUi6nlD8Wwq/TY5bdwDdiwf7And10l3hBlc2rVFJ//4MazXtnS5JN5PZ4c20clPCWNst/LaJFj1UA7eODKsqZBXpLycc0Wg5D9MFVoa1kOf3llavfDnNvNTngTKJBJPcn4mvdLMI0WnJTzIoIMd9Ax6qaoBjiV15GoaDux+/I//GKevLP1oo2muCSViEiZZBzN++goaK8I/on3i/Uj5ao+Lpq/tR+WlfcYwTxxc67CJ0BqnbG5ND0kId+h07O53qI75Dy03nyEgEeZl31NOdymMWJ+j+JMC/PblMlsDiTR8Gr9Hh6sEBEXuMel7Sa+4w//P2yOSNDUh/qXxJWYvn3QsDK4m9xblV2qRttAfxD9OA730XPyuyW1/EMEWbKHAuKnYFeFnXvNHbztoY8h7FAueTOH/H8VxzsNAs7EGAD1s="
   }
  ],
  "paused": [],
@@ -35,6 +35,12 @@
   "css": "",
   "texts": []
  },
- "custom": [],
+ "custom": [
+  {
+   "title": "🚀 NETX BOOSTER V2 — 5D CINEMATIC",
+   "html": "<div style=\"text-align:center;padding:12px\"><h3 style=\"color:#00f0ff;margin:0 0 8px;font-size:20px;text-shadow:0 0 15px rgba(0,240,255,0.6)\">⚡ تم تفعيل الواجهة السينمائية 5D</h3><p style=\"color:#eef0ff;font-size:14px;line-height:1.6;margin:0\">استمتع بالتصميم الجديد الكلي، الخلفيات الحية، وتأثيرات النيون الفاخرة!</p></div>",
+   "h": 140
+  }
+ ],
  "party": false
 }
