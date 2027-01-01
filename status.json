@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "C0pLsrkgJvCj77Qta78B/j1YB8ohVFNNOAEBpzegKW5C14+GcQmvZPKMT1L1duokTGccUAmQFW5xt+qmgbc3GoRPxezDvGVT18ucg0HWs7vmmlVM3i9xY6bv0P21pD6Pi7j1QZ8anu3zrOJ+5G8M2ejkOPxzs/B8+MBR5W17fX7yJtkLZemz0Q7O/ySUuXpC8DvJCfqKn5thgcl7A3bMM8/tW8SMvkESQGeE/kLl+fhQ7gYoDVpX8rMsquegBGRt03wMKWFrUYL8GwrQTrpwBFnBrTUaMFe5AMVGqGu1Zd8dDS1K9651KOxtHZSR4ae73THZfGMhR74xGz/6vi6h24AaHcgXcH7Ya9n/LHF8hh8bt0WJG33EyJYc4kg6yZJ4JJpiLP0iqpMSAMv7n706elqzlM8/y4lg9P7EZL+h5bEbQEMZQRN+7At/YqtKH1BuNnw77XRFu00Ncu752pbQwxn3jQ=="
+   "e": "mLUsbNDvj97m46Y7WFRMYOHp9JcwM/TJsXzJ8SLxq4CtasNH2jDrMLtwqUfWzJtHXbiURl1vb4SemaRfiY6pYsOcDYPWQ2Xmye23StSe673n1HPhzhU7eBRXiDlb3+m3DSo4rGW4XrsV/GHQpOiHwf/g+tz4YjBDEZVx7mJcSm3ZAsoBHbGfnpfgnp6NbWVMjYcj8Mc7AhC2bRlHQez8MqKE+ULyDGGg814Cmj0xK+aufjB6qimNy+8er/rwF2wrt0Gwx7pM+jiAb1U5+w5dsMoFsSvJkyIBn2wlhnX6oYhBslx/zpzfMYtx/tGe2HFqUzb6zr1xlxHlRK5gHUTv42b/LOTSq+VwuAYjUYsPw8aJ8oN0szxOsxXmVdzFVjwxygqkzp0Cxogkzuz6cE2rLZJ762dkF3M5fbzXB5v6TnqIsrdw4JmDytwqVpGbovDUyDDWQZjo5bbVtj4002DC+a4V8Q=="
   },
   {
-   "e": "jxusFaEiAJfSd52AxI11HaZgg5IsAM99jyOD1OHsGCV6qo2e4CZPqhiCs5UZhRodsIRnKtpRva0ErAZp7Hpdvd1SloiHOqXReRwCMjmwdaGuvE7piczcScovkEiv3p/aqaNMyZwGpCHKi9H1EoVs0I/MNRXqhwnq/gkHP9SdPUyoCTIcM291oBS0DT3RDLM+Se0f0BEgAnlfBG+7evBa1lf0amg73D5uMzXqCJHsY1Vcape1dvnC4DZHPxHLBmb6z/U6ZloWfG+JDGWFpnkadeU9Ijnj6aMMaMLkjWTs/XoXe7+UijNNmiIh1UOuJI7tO/Xg/q3M8yv+kamDrBvT3I0QSBW228waqXsTW6d+XAWJOreGMjMXZJK5aSGcnTROncLouMUb3XV90KjP2VpaNuPohYTxxj0ZxX7DSajNGNBU3eE="
+   "e": "hCYW5OSzs/IXNFMbb8JTjvP3K6+5Zw0eLUe2h+7v3rkfdztoQYOhbsU0IsInhSqAujbYns9ZRPRfKHSArsJOJGdSX2yQ2AVpmj9VXQFyyGdT1iUQZXR0bu130ne7U6Xq6crRJZ3S9dPNTXQqPwO1a//6gPKDE0EDumgfkt1mB5OQ8o49iKymtICpQPE3kYvR2xIhcHKsimtEZNCb9WTLab09KRsqh65es0wlKcqTZ/lsj678NW5e+1AgtwY8h2bwj2ipHIvOkKUzvug5NM9F7tKJIY8Jpv+DGsIKcg/iqFWv+b8aF7CHj3L7ECm8uOO4h/C0jBR8sJob63JyW8VioBKSu2GaByLJlyFa/i4KoUVPEY8Bo9br4gxUFTVv3Ei4RemLlA90NarXnIVe2UT09I0Sxh2jLQJ0EdPL62DtHKzyybM="
   }
  ],
  "paused": [],
@@ -35,6 +35,12 @@
   "css": "",
   "texts": []
  },
- "custom": [],
+ "custom": [
+  {
+   "title": "خلفية سينمائية ناعمة",
+   "html": "<style>body::before{content:'';position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse at bottom,#1b0c3f 0%,#050214 100%);pointer-events:none}.stars-layer{position:fixed;inset:0;z-index:0;background-image:radial-gradient(2px 2px at 20px 30px,#eee,rgba(0,0,0,0)),radial-gradient(2px 2px at 40px 70px,#fff,rgba(0,0,0,0)),radial-gradient(1px 1px at 90px 40px,#ddd,rgba(0,0,0,0));background-repeat:repeat;background-size:200px 200px;opacity:0.6;animation:starsMove 100s linear infinite;pointer-events:none}.moon{position:fixed;top:60px;right:40px;width:70px;height:70px;background:radial-gradient(circle at 30% 30%,#fffae6,#d4af37);border-radius:50%;box-shadow:0 0 35px rgba(212,175,55,0.6);z-index:0;pointer-events:none}@keyframes starsMove{from{background-position:0 0}to{background-position:-10000px 5000px}}</style><div class=\"stars-layer\"></div><div class=\"moon\"></div>",
+   "h": 0
+  }
+ ],
  "party": false
 }
