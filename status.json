@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "mLUsbNDvj97m46Y7WFRMYOHp9JcwM/TJsXzJ8SLxq4CtasNH2jDrMLtwqUfWzJtHXbiURl1vb4SemaRfiY6pYsOcDYPWQ2Xmye23StSe673n1HPhzhU7eBRXiDlb3+m3DSo4rGW4XrsV/GHQpOiHwf/g+tz4YjBDEZVx7mJcSm3ZAsoBHbGfnpfgnp6NbWVMjYcj8Mc7AhC2bRlHQez8MqKE+ULyDGGg814Cmj0xK+aufjB6qimNy+8er/rwF2wrt0Gwx7pM+jiAb1U5+w5dsMoFsSvJkyIBn2wlhnX6oYhBslx/zpzfMYtx/tGe2HFqUzb6zr1xlxHlRK5gHUTv42b/LOTSq+VwuAYjUYsPw8aJ8oN0szxOsxXmVdzFVjwxygqkzp0Cxogkzuz6cE2rLZJ762dkF3M5fbzXB5v6TnqIsrdw4JmDytwqVpGbovDUyDDWQZjo5bbVtj4002DC+a4V8Q=="
+   "e": "+yvtwo60sWqKVH2MQP33E70Vp5g8uc1kiyYAu5NKKs6axBkQMy/N7EDmw16fPOUB1RaT1kCMfOP5GPfdSBZUUxuDHaEDJtuoOwkMTC8CdKmXM0/SX+Hjuk/Y6BU3llMBoY6IiGG5++UiCVFahTN2Zo2JMx2uqRlfmR6fr60yynJLZOPHuGBwv0PWT31P0b9LLn07FhiVPB2ae9dBgmLTtb80SM5x2i9Kh2mnhxi8sefkopOuyK/qwWSVoNZgOwKZfHrikXcfUn5BdTSpJkar8+h3a8HWuiYAcXE9OBan6jnS+Rre2EoE56ybFmE6sVlQWkceVTxRnn0XxYcWrr4ystJgGYBqpsx0ouNstvIbSPIWyKdJ5jQDRNor2A7eg/5DXrle2m+LqvwYRGbIrczyssxR4lStUfnOa6pDdUZPatRFhw+U/jW1exhyK0pNweOCzNytdrFj26qZiaicUdyKI7ukZQ=="
   },
   {
-   "e": "hCYW5OSzs/IXNFMbb8JTjvP3K6+5Zw0eLUe2h+7v3rkfdztoQYOhbsU0IsInhSqAujbYns9ZRPRfKHSArsJOJGdSX2yQ2AVpmj9VXQFyyGdT1iUQZXR0bu130ne7U6Xq6crRJZ3S9dPNTXQqPwO1a//6gPKDE0EDumgfkt1mB5OQ8o49iKymtICpQPE3kYvR2xIhcHKsimtEZNCb9WTLab09KRsqh65es0wlKcqTZ/lsj678NW5e+1AgtwY8h2bwj2ipHIvOkKUzvug5NM9F7tKJIY8Jpv+DGsIKcg/iqFWv+b8aF7CHj3L7ECm8uOO4h/C0jBR8sJob63JyW8VioBKSu2GaByLJlyFa/i4KoUVPEY8Bo9br4gxUFTVv3Ei4RemLlA90NarXnIVe2UT09I0Sxh2jLQJ0EdPL62DtHKzyybM="
+   "e": "2erDxGkglMW68l3gzKcDExvwbn/WRxuPei4A9epX3ZJ7ryIdZ201gK6MghFqsCJpch1G4DQWweoajWRslscMpaOz0Wyp3TW5gNQvNIpux0PmjSh/yc8YKxl17wNgo9SpNFf3zhSKdNKUwRidEePiwz69aiscbCr4g6lPX6rJNDvflhP2wRzgq9fS5S4x8wiG2BZK+uEDp/1Kk9i15hEfFr0kuVfI4RIaY5Lsefvm752KzTHk8xkf6DH9JJ4fAYtskXJXkOKMoKfdKOq/X7NBc1f1PKvsxlVSEIQvi/zG78jbI87BwVUQW/agx8aQcFUKcKLU849VbXOd2FGYYb2kPjAj/WS96vLlCrEcQdrve13N0p6/SxgZVsxbGGrY7Oh6m3VDit8iFd3Z0XxcpYtUIxd6n0K629FKV7oWSQFPIFHRqRE="
   }
  ],
  "paused": [],
@@ -35,12 +35,6 @@
   "css": "",
   "texts": []
  },
- "custom": [
-  {
-   "title": "خلفية سينمائية ناعمة",
-   "html": "<style>body::before{content:'';position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse at bottom,#1b0c3f 0%,#050214 100%);pointer-events:none}.stars-layer{position:fixed;inset:0;z-index:0;background-image:radial-gradient(2px 2px at 20px 30px,#eee,rgba(0,0,0,0)),radial-gradient(2px 2px at 40px 70px,#fff,rgba(0,0,0,0)),radial-gradient(1px 1px at 90px 40px,#ddd,rgba(0,0,0,0));background-repeat:repeat;background-size:200px 200px;opacity:0.6;animation:starsMove 100s linear infinite;pointer-events:none}.moon{position:fixed;top:60px;right:40px;width:70px;height:70px;background:radial-gradient(circle at 30% 30%,#fffae6,#d4af37);border-radius:50%;box-shadow:0 0 35px rgba(212,175,55,0.6);z-index:0;pointer-events:none}@keyframes starsMove{from{background-position:0 0}to{background-position:-10000px 5000px}}</style><div class=\"stars-layer\"></div><div class=\"moon\"></div>",
-   "h": 0
-  }
- ],
+ "custom": [],
  "party": false
 }
