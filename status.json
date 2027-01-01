@@ -18,10 +18,10 @@
  },
  "servers": [
   {
-   "e": "g/LoqiH0z6fppQBudwDvob9caObAx6JaXm5l9YpteZLXqEz4olCyrqPXyeFZt4TQjM1N2+kuYIfUl0u2eStvAIuBXcVSEY0CPW5aLxUBgCiSRZiWgcIVZNdScCjVNmZVS6+7NQrrVgJ5q6+16RZRcDKHvOQEVz3rPaPacW8nr2gxN6d8/iVZnzITEigxdlont77vIUXgmaXlr4wtab11O3lRBUW2rrvucDdrCQTem9zd+mPwgDuWwn08MkMXxRA99Se2Or2GxiP3P5Sd1hLqL+jHS5b5dirlLwamdkloq5hzSHLibTfIUZ0m1iUimhA4ZBOpvLddInQc5jIRo3zOtEM0nvjc5sQj/P7ODw0z5Uj7uK4hv6p2o7P7MRncfUGJCcf1Tm/SNe1QQBZxazxskYggRwOGBaUniJ7wLU2APo3dyYCk1RsOw5dy4gyJNHaeQPiEtf/sm5YrIIE50++q6Z2wxw=="
+   "e": "1B5Pp+OR6W+qd/RwaK3o6bYskKsA+ZDya9sGzV85XH9W1sQna9jwcF1GCneWjTXUbbis3MwFpTH9GwTRBTHLzEerNet5lHToVSG5+Rd93ABtx8/BwT7joPDLFIrFImS2JHnP/Nluxt+8HNNoY8d+1YaE3FQ4ZUA02gVSFU62Z2f6ZGykiVp0FmFNjcp+NBHiDO5+NV4pGmAjfZE4yP14xDbEehca/x0iH8EbMC0aZWV1L5+PiUVJy3+QcO1r/ngmJElzLtcvw/czFluYMYgHm5EMtzk9ChLIN0bB28reFfcFoiyewzkqDGc+p++ZVcfJuXqrBNpLECZv5wDkCJOnS1Hd9qBv/nxFH727Qadjs9JJCgk0gpRMiqbFkBXHuv6O6s6yWc84TyVjfwnCkXz8dQk+7CHnPlOZ/sIfTnlTw3qImw2uAyAF+TPgSEq0Qa43IXoiyA+Mg7HUxnXUtLYwgy+pvw=="
   },
   {
-   "e": "I6aeYUi6nlD8Wwq/TY5bdwDdiwf7And10l3hBlc2rVFJ//4MazXtnS5JN5PZ4c20clPCWNst/LaJFj1UA7eODKsqZBXpLycc0Wg5D9MFVoa1kOf3llavfDnNvNTngTKJBJPcn4mvdLMI0WnJTzIoIMd9Ax6qaoBjiV15GoaDux+/I//GKevLP1oo2muCSViEiZZBzN++goaK8I/on3i/Uj5ao+Lpq/tR+WlfcYwTxxc67CJ0BqnbG5ND0kId+h07O53qI75Dy03nyEgEeZl31NOdymMWJ+j+JMC/PblMlsDiTR8Gr9Hh6sEBEXuMel7Sa+4w//P2yOSNDUh/qXxJWYvn3QsDK4m9xblV2qRttAfxD9OA730XPyuyW1/EMEWbKHAuKnYFeFnXvNHbztoY8h7FAueTOH/H8VxzsNAs7EGAD1s="
+   "e": "R0SVjh2X57D1cZc7HsMXARSkT4zATI9QEY0Yz6zD5bT37ceOnxJ82+E6y1HV4qdjZTtsePN1F0Q2Gd0UIOH+ynSA58Agkod/ztaIFk61OvqhoVdsNY34jzR8MGybTQS5XiCsIcZJHiV7zx+X6bCC4OKUC83hDL8WhnGCHYMGnQ1Xhwqn5xO7T43qwTAfHWofCgURNEPVifNSGXvcQkqFBcEo/ULzhzcUrWmBZhEriCE6Gl5TYEj1ZmeP1Qgd2rXkJLA3NDYG3EwMBxZhEdAhIyVTc32N3U7vvp4QIW8HeVin4mirqr9ZBZmxSCApwFWWczFNcMsPkTw4eoVQfhzTnVFEeHJjgUXQm+2A4UnHgsi6gOws8GM8vVwNbgJuXqsObkavAzhko4a8csW2ozPjw2xyQ/+bTeDuz1lLoqO0cQgBF5A="
   }
  ],
  "paused": [],
@@ -35,12 +35,6 @@
   "css": "",
   "texts": []
  },
- "custom": [
-  {
-   "title": "🚀 NETX BOOSTER V2 — 5D CINEMATIC",
-   "html": "<div style=\"text-align:center;padding:12px\"><h3 style=\"color:#00f0ff;margin:0 0 8px;font-size:20px;text-shadow:0 0 15px rgba(0,240,255,0.6)\">⚡ تم تفعيل الواجهة السينمائية 5D</h3><p style=\"color:#eef0ff;font-size:14px;line-height:1.6;margin:0\">استمتع بالتصميم الجديد الكلي، الخلفيات الحية، وتأثيرات النيون الفاخرة!</p></div>",
-   "h": 140
-  }
- ],
+ "custom": [],
  "party": false
 }
